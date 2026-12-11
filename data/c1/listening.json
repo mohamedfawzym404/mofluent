@@ -1,0 +1,433 @@
+{
+ "level": "c1",
+ "tracks": [
+  {
+   "id": "c1-ethics-committee",
+   "title": "A Research Ethics Committee",
+   "setting": "A committee reviewing a study that would pay participants in a low-income area.",
+   "accent": "British",
+   "minutes": 4,
+   "lines": [
+    {
+     "s": "Chair",
+     "t": "Item four. A study on mobile money and household debt. The design is a survey plus a small payment for each completed interview."
+    },
+    {
+     "s": "Member A",
+     "t": "How small is small?"
+    },
+    {
+     "s": "Chair",
+     "t": "About a day's wage for a ninety-minute interview."
+    },
+    {
+     "s": "Member A",
+     "t": "That is the difficulty. In this district a day's wage is not a token. It is a reason to say yes to something you would otherwise refuse, and it is a reason to give the answer you think we want."
+    },
+    {
+     "s": "Member B",
+     "t": "The alternative is not paying, which means only people with spare time take part, and that biases the sample in the other direction. We have had that argument before."
+    },
+    {
+     "s": "Member A",
+     "t": "I am not arguing for no payment. I am arguing that the payment should be smaller than a day's wage, and that the consent form should say in plain words that the payment is not conditional on the answers."
+    },
+    {
+     "s": "Chair",
+     "t": "There is a second issue. The survey asks about debt to informal lenders. If that data leaves the district in identifiable form, the risk is not theoretical."
+    },
+    {
+     "s": "Member B",
+     "t": "Then it leaves aggregated and with the district removed. I would want that written into the protocol, not promised in the meeting."
+    },
+    {
+     "s": "Chair",
+     "t": "Agreed. Two conditions: payment reduced, and the data handling written into the protocol. The applicant can resubmit within the month."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Member A's main concern about the payment is that it",
+     "options": [
+      "is too small to attract anyone",
+      "could distort both participation and answers",
+      "is illegal",
+      "was not budgeted"
+     ],
+     "answer": 1,
+     "explain": "A day's wage can push people to say yes and to give expected answers.",
+     "explainAr": "أجر يوم ممكن يدفع للموافقة وللإجابة المتوقعة."
+    },
+    {
+     "q": "Member B points out that not paying would",
+     "options": [
+      "bias the sample toward people with spare time",
+      "save money",
+      "improve the data",
+      "end the study"
+     ],
+     "answer": 0,
+     "explain": "Only people with free time would take part.",
+     "explainAr": "اللي عندهم وقت فاضي بس هما اللي هيشاركوا."
+    },
+    {
+     "q": "Member A proposes that the consent form should state that payment is",
+     "options": [
+      "conditional on answers",
+      "not conditional on the answers",
+      "made in cash only",
+      "delayed"
+     ],
+     "answer": 1,
+     "explain": "She asks for that wording in plain words.",
+     "explainAr": "طلبت الصياغة دي بكلام واضح."
+    },
+    {
+     "q": "The second issue raised is the risk of",
+     "options": [
+      "fraud by the applicant",
+      "identifiable debt data leaving the district",
+      "language barriers",
+      "the survey being too long"
+     ],
+     "answer": 1,
+     "explain": "Data about informal lenders carries real risk.",
+     "explainAr": "بيانات المقرضين غير الرسميين فيها خطر حقيقي."
+    },
+    {
+     "q": "The committee's decision is to",
+     "options": [
+      "reject the study",
+      "approve with two written conditions",
+      "approve unchanged",
+      "delay for a year"
+     ],
+     "answer": 1,
+     "explain": "Payment reduced and data handling written into the protocol.",
+     "explainAr": "تقليل الدفع وكتابة التعامل مع البيانات في البروتوكول."
+    }
+   ]
+  },
+  {
+   "id": "c1-economists",
+   "title": "Two Economists Disagree",
+   "setting": "A podcast clip on whether a minimum wage increase costs jobs.",
+   "accent": "American",
+   "minutes": 4,
+   "lines": [
+    {
+     "s": "Host",
+     "t": "You have both read the same studies. Why do you reach different conclusions?"
+    },
+    {
+     "s": "Guest 1",
+     "t": "Because the studies measure different things. The ones that find no job losses look at a single city and a short window. The ones that find losses look at regions and several years. Both can be right."
+    },
+    {
+     "s": "Guest 2",
+     "t": "I would put it differently. The short-run studies are the relevant ones for the policy being debated. If you raise the wage next April, what you want to know is what happens next year, not what happens in a decade."
+    },
+    {
+     "s": "Guest 1",
+     "t": "That is a defensible position, but it assumes the adjustment is fast. Firms do not close the week the wage rises. They postpone a hire, they cut hours, they wait. The cost shows up in the third year, and the short studies are not designed to see it."
+    },
+    {
+     "s": "Host",
+     "t": "So the disagreement is about timing, not about the direction of the effect?"
+    },
+    {
+     "s": "Guest 2",
+     "t": "Partly. It is also about who bears the cost. Even in the studies I trust, the cost falls on the workers whose hours are cut, and they are not the ones the policy is designed to help."
+    },
+    {
+     "s": "Guest 1",
+     "t": "On that we agree. My objection is to the confidence with which both sides quote a single number. The honest answer is that the effect is small, uncertain, and depends on the local labour market."
+    },
+    {
+     "s": "Host",
+     "t": "If you had to advise a council tomorrow, what would you say?"
+    },
+    {
+     "s": "Guest 2",
+     "t": "Raise it, and monitor hours for three years, with a published baseline. Do not announce a number you cannot measure."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Guest 1 explains the disagreement as a difference in",
+     "options": [
+      "politics",
+      "what the studies measure",
+      "mathematical ability",
+      "data quality"
+     ],
+     "answer": 1,
+     "explain": "Single-city short windows versus regions over years.",
+     "explainAr": "مدينة واحدة لفترة قصيرة مقابل مناطق لسنين."
+    },
+    {
+     "q": "Guest 2 argues that the relevant evidence is",
+     "options": [
+      "long-run regional data",
+      "short-run local data",
+      "historical wage levels",
+      "international comparisons"
+     ],
+     "answer": 1,
+     "explain": "She says next year's effect is what the policy debate needs.",
+     "explainAr": "بتقول إن تأثير السنة الجاية هو المطلوب للنقاش."
+    },
+    {
+     "q": "Guest 1's objection to short studies is that",
+     "options": [
+      "they are dishonest",
+      "firms adjust slowly, so costs appear later",
+      "they use bad statistics",
+      "they ignore inflation"
+     ],
+     "answer": 1,
+     "explain": "Firms postpone hires and cut hours over years.",
+     "explainAr": "الشركات بتأجل التعيين وتقلل الساعات على مدى سنين."
+    },
+    {
+     "q": "Both guests agree that",
+     "options": [
+      "the effect is zero",
+      "the cost can fall on workers whose hours are cut",
+      "the policy should be abandoned",
+      "the studies are useless"
+     ],
+     "answer": 1,
+     "explain": "Guest 1 says on that we agree.",
+     "explainAr": "الضيف الأول بيقول إنهم متفقين على النقطة دي."
+    },
+    {
+     "q": "The advice offered to a council is to",
+     "options": [
+      "do nothing",
+      "raise the wage and monitor hours against a published baseline",
+      "wait for more studies",
+      "cut hours first"
+     ],
+     "answer": 1,
+     "explain": "Raise, monitor for three years, publish the baseline.",
+     "explainAr": "الرفع والمراقبة تلات سنين مع نشر خط الأساس."
+    }
+   ]
+  },
+  {
+   "id": "c1-consultant",
+   "title": "Presenting Findings Nobody Wants",
+   "setting": "A consultant briefing a client on why a new system is not being used.",
+   "accent": "British",
+   "minutes": 4,
+   "lines": [
+    {
+     "s": "Consultant",
+     "t": "The headline is uncomfortable. Six months after launch, the system is used for about a fifth of the cases it was built for. That is not a training problem."
+    },
+    {
+     "s": "Client",
+     "t": "We ran four training sessions. Attendance was good."
+    },
+    {
+     "s": "Consultant",
+     "t": "I know, and the staff who attended can use it. The difficulty is that using it costs them four extra minutes per case, and their day is measured in cases."
+    },
+    {
+     "s": "Client",
+     "t": "So they are avoiding it because it is slower."
+    },
+    {
+     "s": "Consultant",
+     "t": "They are behaving rationally. The system was designed to improve reporting, which benefits the organisation next quarter. The four minutes are paid by the individual this afternoon. Until those two things point the same way, the tool will be avoided, politely."
+    },
+    {
+     "s": "Client",
+     "t": "What would you do?"
+    },
+    {
+     "s": "Consultant",
+     "t": "Two options. Reduce the four minutes, which means removing the duplicate field and the second signature. Or change what is measured, so that a case handled in the system counts as a case handled. The first is an engineering task. The second is a decision only you can take."
+    },
+    {
+     "s": "Client",
+     "t": "And if we do neither?"
+    },
+    {
+     "s": "Consultant",
+     "t": "Then the system becomes a compliance exercise. People will enter the minimum, at the end of the month, and the data you get will be accurate about nothing."
+    }
+   ],
+   "questions": [
+    {
+     "q": "The system is used for about",
+     "options": [
+      "a fifth of the cases",
+      "half the cases",
+      "all the cases",
+      "none of the cases"
+     ],
+     "answer": 0,
+     "explain": "One fifth is the figure given.",
+     "explainAr": "الخُمس هو الرقم المذكور."
+    },
+    {
+     "q": "The consultant says the cause is not",
+     "options": [
+      "a training problem",
+      "a design problem",
+      "a measurement problem",
+      "a cost problem"
+     ],
+     "answer": 0,
+     "explain": "He says explicitly that it is not training.",
+     "explainAr": "بيقول صريح إنها مش مشكلة تدريب."
+    },
+    {
+     "q": "Staff avoid the system because",
+     "options": [
+      "they dislike change",
+      "it costs them time while the benefit goes to the organisation",
+      "it crashes",
+      "they were not trained"
+     ],
+     "answer": 1,
+     "explain": "Four minutes per case, measured in cases.",
+     "explainAr": "أربع دقايق لكل حالة والقياس بالحالات."
+    },
+    {
+     "q": "The two options offered are",
+     "options": [
+      "more training or more staff",
+      "reduce the time cost or change what is measured",
+      "buy a new system or keep the old one",
+      "extend the deadline or cancel"
+     ],
+     "answer": 1,
+     "explain": "Engineering fix versus a measurement decision.",
+     "explainAr": "إصلاح هندسي أو قرار في القياس."
+    },
+    {
+     "q": "If nothing changes, the consultant predicts",
+     "options": [
+      "staff will adapt",
+      "the data will become a compliance exercise with no value",
+      "the system will be replaced",
+      "costs will fall"
+     ],
+     "answer": 1,
+     "explain": "Minimum entry at month end, accurate about nothing.",
+     "explainAr": "إدخال الحد الأدنى آخر الشهر بدون قيمة."
+    }
+   ]
+  },
+  {
+   "id": "c1-zoning-lecture",
+   "title": "A Lecture on Zoning",
+   "setting": "A short lecture extract on why some cities became expensive.",
+   "accent": "American",
+   "minutes": 4,
+   "lines": [
+    {
+     "s": "Lecturer",
+     "t": "The question I want to start with is why housing became expensive in cities that have plenty of land. The answer is not land. It is what you are allowed to build on it."
+    },
+    {
+     "s": "Lecturer",
+     "t": "Most of the districts that are now expensive were zoned in the 1920s and 1930s, for reasons that made sense at the time: light, air, separation of industry. The rules limited height and density, and they were applied to whole districts at once."
+    },
+    {
+     "s": "Student",
+     "t": "But the population has grown since then."
+    },
+    {
+     "s": "Lecturer",
+     "t": "Exactly, and the rules have not. A district zoned for eight hundred people still holds eight hundred people. Demand rises, supply does not move, and the price does the adjusting. That is the whole mechanism, and it does not require anyone to be greedy."
+    },
+    {
+     "s": "Student",
+     "t": "So why not simply rezone?"
+    },
+    {
+     "s": "Lecturer",
+     "t": "Because the people who already own in the district have a strong interest in the price, and they are the people who attend the meetings. Rezoning is not a technical exercise. It is a negotiation with the people who will lose, in the short term, from the change."
+    },
+    {
+     "s": "Lecturer",
+     "t": "There is a second effect that is less discussed. Zoning does not only control density. It controls who can afford to live where, and it does so indirectly, through price. A rule written about light and air has an effect on who your neighbours are. That is not a reason to abandon the rule. It is a reason to be honest about what it does."
+    },
+    {
+     "s": "Student",
+     "t": "What has worked?"
+    },
+    {
+     "s": "Lecturer",
+     "t": "The places that have built enough have usually done it by allowing small increases everywhere rather than large increases somewhere. A little more density on every street is politically survivable. A tower on one street is not."
+    }
+   ],
+   "questions": [
+    {
+     "q": "The lecturer says high prices are caused mainly by",
+     "options": [
+      "lack of land",
+      "rules about what may be built",
+      "population decline",
+      "construction costs"
+     ],
+     "answer": 1,
+     "explain": "The answer is not land but zoning.",
+     "explainAr": "الإجابة مش الأرض بل التقسيم."
+    },
+    {
+     "q": "The zoning rules described were set",
+     "options": [
+      "last year",
+      "in the 1920s and 1930s",
+      "after the war",
+      "by developers"
+     ],
+     "answer": 1,
+     "explain": "Most were zoned in those decades.",
+     "explainAr": "معظمها اتقسم في العشرينات والتلاتينات."
+    },
+    {
+     "q": "The mechanism the lecturer describes is that",
+     "options": [
+      "supply rises with demand",
+      "demand rises while supply is fixed, so price adjusts",
+      "prices fall over time",
+      "builders hoard land"
+     ],
+     "answer": 1,
+     "explain": "Demand rises, supply does not move, price adjusts.",
+     "explainAr": "الطلب يزيد والعرض ثابت فالسعر بيتعدل."
+    },
+    {
+     "q": "Rezoning is difficult because",
+     "options": [
+      "it is technically impossible",
+      "existing owners attend the meetings and lose in the short term",
+      "the state forbids it",
+      "land is unavailable"
+     ],
+     "answer": 1,
+     "explain": "It is a negotiation with those who lose.",
+     "explainAr": "هي تفاوض مع اللي هيخسروا."
+    },
+    {
+     "q": "The approach that has worked is",
+     "options": [
+      "a tower on one street",
+      "small density increases everywhere",
+      "banning new housing",
+      "raising taxes"
+     ],
+     "answer": 1,
+     "explain": "A little more density on every street.",
+     "explainAr": "كثافة أعلى شوية في كل شارع."
+    }
+   ]
+  }
+ ]
+}

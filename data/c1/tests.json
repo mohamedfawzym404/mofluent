@@ -1,0 +1,280 @@
+{
+ "level": "c1",
+ "tests": [
+  {
+   "id": "c1-test",
+   "title": "C1 level test",
+   "titleAr": "اختبار المستوى C1",
+   "minutes": 25,
+   "aboutEn": "20 questions: vocabulary, grammar, reading and listening. A score of 14 or more means you are ready for C2.",
+   "aboutAr": "٢٠ سؤال: مفردات، قواعد، قراءة واستماع. نتيجة ١٤ أو أكتر معناها إنك جاهز لـ C2.",
+   "passMark": 14,
+   "sections": [
+    {
+     "name": "Vocabulary",
+     "nameAr": "المفردات",
+     "questions": [
+      {
+       "q": "The claim has no empirical support. This means it lacks",
+       "options": [
+        "publicity",
+        "evidence from observation",
+        "government approval",
+        "a clear author"
+       ],
+       "answer": 1,
+       "explain": "Empirical means based on observation and evidence.",
+       "explainAr": "empirical يعني قائم على الملاحظة والأدلة."
+      },
+      {
+       "q": "The rule was never enforceable. It could not be",
+       "options": [
+        "understood",
+        "put into effect",
+        "published",
+        "translated"
+       ],
+       "answer": 1,
+       "explain": "Enforceable means it can be applied in practice.",
+       "explainAr": "enforceable يعني ممكن يتنفذ فعليًا."
+      },
+      {
+       "q": "The aquifer suffered depletion. The water was",
+       "options": [
+        "cleaned",
+        "used up",
+        "redirected",
+        "frozen"
+       ],
+       "answer": 1,
+       "explain": "Depletion means the supply was drawn down.",
+       "explainAr": "depletion يعني استنزاف المخزون."
+      },
+      {
+       "q": "A model that is opaque cannot be",
+       "options": [
+        "updated",
+        "inspected and explained",
+        "sold",
+        "tested for speed"
+       ],
+       "answer": 1,
+       "explain": "Opaque means not transparent, so it cannot be examined.",
+       "explainAr": "opaque يعني غير شفاف، فمش ممكن فحصه."
+      },
+      {
+       "q": "Staff attrition rose. This refers to",
+       "options": [
+        "gradual loss of employees",
+        "salary increases",
+        "training hours",
+        "office space"
+       ],
+       "answer": 0,
+       "explain": "Attrition is the gradual reduction of staff.",
+       "explainAr": "attrition هو التناقص التدريجي للموظفين."
+      }
+     ]
+    },
+    {
+     "name": "Grammar",
+     "nameAr": "القواعد",
+     "questions": [
+      {
+       "q": "___ the missing approval that held up the payment.",
+       "options": [
+        "It was",
+        "What was",
+        "There was",
+        "Which was"
+       ],
+       "answer": 0,
+       "explain": "It-cleft: It was X that ...",
+       "explainAr": "it-cleft: It was + العنصر + that + باقي الجملة."
+      },
+      {
+       "q": "The manuscript ___ to date from the ninth century.",
+       "options": [
+        "is believed",
+        "believes",
+        "is believing",
+        "believed"
+       ],
+       "answer": 0,
+       "explain": "Reporting passive: is believed to date.",
+       "explainAr": "نقل بالمجهول: is believed to."
+      },
+      {
+       "q": "The lights are on; someone ___ stayed late.",
+       "options": [
+        "must have",
+        "must",
+        "should have",
+        "can have"
+       ],
+       "answer": 0,
+       "explain": "Strong deduction about the past.",
+       "explainAr": "استنتاج قوي عن الماضي: must have."
+      },
+      {
+       "q": "The board insisted that the audit ___ completed first.",
+       "options": [
+        "be",
+        "is",
+        "was",
+        "will be"
+       ],
+       "answer": 0,
+       "explain": "Mandative subjunctive: that the audit be.",
+       "explainAr": "صيغة الطلب: that the audit be."
+      },
+      {
+       "q": "You may take the car ___ you fill it up.",
+       "options": [
+        "provided that",
+        "unless",
+        "otherwise",
+        "in case"
+       ],
+       "answer": 0,
+       "explain": "Provided that introduces a condition.",
+       "explainAr": "provided that بتقدم شرط."
+      }
+     ]
+    },
+    {
+     "name": "Reading",
+     "nameAr": "القراءة",
+     "questions": [
+      {
+       "q": "A hydrologist calls the danger 'a threshold, not a slope'. She means",
+       "options": [
+        "the decline is gradual and harmless",
+        "there is a point beyond which damage cannot be repaired",
+        "nothing can be measured",
+        "the data is unreliable"
+       ],
+       "answer": 1,
+       "explain": "A threshold implies a sharp limit past which the system fails.",
+       "explainAr": "الحد الفاصل معناه نقطة بعدها الضرر مش بيتصلح."
+      },
+      {
+       "q": "The author of the peer review text says review makes a claim",
+       "options": [
+        "true",
+        "checkable",
+        "famous",
+        "final"
+       ],
+       "answer": 1,
+       "explain": "Conventions make results checkable, not true.",
+       "explainAr": "الأعراف بتخلي النتايج قابلة للفحص مش صحيحة."
+      },
+      {
+       "q": "'Consent obtained by hiding the alternative is not consent' implies that valid consent requires",
+       "options": [
+        "a signature",
+        "knowledge of the alternatives",
+        "a witness",
+        "payment"
+       ],
+       "answer": 1,
+       "explain": "Hidden alternatives undermine the validity of consent.",
+       "explainAr": "إخفاء البدائل بيضرب صحة الموافقة."
+      },
+      {
+       "q": "In the translation text, 'something has been decided' refers to",
+       "options": [
+        "a word choice",
+        "a relationship the original left open",
+        "the length of the book",
+        "the price"
+       ],
+       "answer": 1,
+       "explain": "The translator commits to a relationship the grammar left implicit.",
+       "explainAr": "المترجم بيثبت علاقة سابتها القواعد ضمنية."
+      },
+      {
+       "q": "The insurance text says the exclusion of the sick cannot be fixed inside the market because",
+       "options": [
+        "insurers are dishonest",
+        "the logic that excludes them is the logic that keeps the scheme solvent",
+        "the law forbids it",
+        "the sick do not buy insurance"
+       ],
+       "answer": 1,
+       "explain": "Solvency and exclusion share the same logic.",
+       "explainAr": "الاستمرارية والاستبعاد من نفس المنطق."
+      }
+     ]
+    },
+    {
+     "name": "Listening",
+     "nameAr": "الاستماع",
+     "questions": [
+      {
+       "q": "A committee member says a day's wage 'is not a token'. She means it",
+       "options": [
+        "is too small to matter",
+        "is enough to influence the decision",
+        "is illegal",
+        "should be doubled"
+       ],
+       "answer": 1,
+       "explain": "A day's wage can change whether and how people answer.",
+       "explainAr": "أجر يوم ممكن يغيّر إذا كان هيشارك وإزاي هيجاوب."
+      },
+      {
+       "q": "A consultant says a system is avoided 'politely'. He means staff",
+       "options": [
+        "complain openly",
+        "quietly fail to use it",
+        "refuse training",
+        "resign"
+       ],
+       "answer": 1,
+       "explain": "The avoidance is quiet, not confrontational.",
+       "explainAr": "التجنب بيحصل بهدوء مش بمواجهة."
+      },
+      {
+       "q": "An economist says costs 'show up in the third year'. He is arguing that",
+       "options": [
+        "short studies cannot see the effect",
+        "the policy is illegal",
+        "the data is fake",
+        "wages will fall"
+       ],
+       "answer": 0,
+       "explain": "Adjustment is slow, so short windows miss it.",
+       "explainAr": "التعديل بطيء فالدراسات القصيرة مش هتشوفه."
+      },
+      {
+       "q": "A lecturer says 'a little more density on every street is politically survivable'. He means it is",
+       "options": [
+        "unpopular but possible",
+        "impossible",
+        "cheaper",
+        "illegal"
+       ],
+       "answer": 0,
+       "explain": "It can pass politically where a tower cannot.",
+       "explainAr": "ممكن تعدي سياسيًا بينما البرج لأ."
+      },
+      {
+       "q": "A committee chair asks for conditions to be 'written into the protocol, not promised in the meeting'. He wants",
+       "options": [
+        "a verbal assurance",
+        "a documented requirement",
+        "a faster decision",
+        "a smaller study"
+       ],
+       "answer": 1,
+       "explain": "Written into the protocol means documented.",
+       "explainAr": "مكتوبة في البروتوكول يعني موثقة."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

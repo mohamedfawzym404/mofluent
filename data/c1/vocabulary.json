@@ -1,0 +1,537 @@
+{
+ "level": "c1",
+ "topics": [
+  {
+   "id": "research",
+   "en": "Research and evidence",
+   "ar": "البحث والأدلة"
+  },
+  {
+   "id": "argument",
+   "en": "Argument and reasoning",
+   "ar": "الحجة والاستدلال"
+  },
+  {
+   "id": "economy",
+   "en": "Economy and policy",
+   "ar": "الاقتصاد والسياسات"
+  },
+  {
+   "id": "environment",
+   "en": "Environment and limits",
+   "ar": "البيئة والحدود"
+  },
+  {
+   "id": "ethics",
+   "en": "Technology and ethics",
+   "ar": "التقنية والأخلاق"
+  },
+  {
+   "id": "media",
+   "en": "Media and information",
+   "ar": "الإعلام والمعلومات"
+  },
+  {
+   "id": "health",
+   "en": "Health and medicine",
+   "ar": "الصحة والطب"
+  },
+  {
+   "id": "law",
+   "en": "Law and regulation",
+   "ar": "القانون والتنظيم"
+  },
+  {
+   "id": "cities",
+   "en": "Cities and infrastructure",
+   "ar": "المدن والبنية التحتية"
+  },
+  {
+   "id": "work",
+   "en": "Work and organisations",
+   "ar": "العمل والمؤسسات"
+  }
+ ],
+ "words": [
+  {
+   "word": "underpin",
+   "type": "verb",
+   "ar": "يدعم أساسًا",
+   "topic": "research",
+   "example": "The assumption that memory improves with repetition underpins most of the curriculum.",
+   "exampleAr": "الافتراض إن الذاكرة بتتحسن بالتكرار بيدعم معظم المنهج."
+  },
+  {
+   "word": "empirical",
+   "type": "adjective",
+   "ar": "تجريبي قائم على الملاحظة",
+   "topic": "research",
+   "example": "The claim sounds reasonable but has almost no empirical support.",
+   "exampleAr": "الادعاء يبان معقول لكن مفيش له دعم تجريبي تقريبًا."
+  },
+  {
+   "word": "premise",
+   "type": "noun",
+   "ar": "مقدمة منطقية / افتراض أساسي",
+   "topic": "research",
+   "example": "The whole argument rests on a premise nobody has tested.",
+   "exampleAr": "الحجة كلها قائمة على مقدمة محدش اختبرها."
+  },
+  {
+   "word": "contentious",
+   "type": "adjective",
+   "ar": "مثير للخلاف",
+   "topic": "research",
+   "example": "The most contentious finding was the one about class size.",
+   "exampleAr": "أكتر نتيجة مثيرة للخلاف كانت بتاعة عدد الطلبة في الفصل."
+  },
+  {
+   "word": "plausible",
+   "type": "adjective",
+   "ar": "معقول ومقنع ظاهريًا",
+   "topic": "research",
+   "example": "That is a plausible explanation, but the timeline does not fit.",
+   "exampleAr": "ده تفسير معقول، بس التوقيت مش ماشي معاه."
+  },
+  {
+   "word": "prevalent",
+   "type": "adjective",
+   "ar": "منتشر",
+   "topic": "research",
+   "example": "The practice is more prevalent in small firms than in large ones.",
+   "exampleAr": "الممارسة دي منتشرة أكتر في الشركات الصغيرة منها في الكبيرة."
+  },
+  {
+   "word": "contend",
+   "type": "verb",
+   "ar": "يجادل / يزعم",
+   "topic": "argument",
+   "example": "The authors contend that the effect is stronger in the first year.",
+   "exampleAr": "المؤلفين بيجادلوا إن التأثير أقوى في السنة الأولى."
+  },
+  {
+   "word": "concede",
+   "type": "verb",
+   "ar": "يعترف بصحة نقطة",
+   "topic": "argument",
+   "example": "She conceded the point and moved to the evidence.",
+   "exampleAr": "اعترفت بالنقطة وانتقلت للأدلة."
+  },
+  {
+   "word": "rebut",
+   "type": "verb",
+   "ar": "يدحض",
+   "topic": "argument",
+   "example": "He rebutted the objection with a single figure from the same report.",
+   "exampleAr": "دحض الاعتراض برقم واحد من نفس التقرير."
+  },
+  {
+   "word": "assert",
+   "type": "verb",
+   "ar": "يؤكد بقوة بدون إثبات",
+   "topic": "argument",
+   "example": "To assert something is not the same as to demonstrate it.",
+   "exampleAr": "إنك تؤكد حاجة مش زي إنك تثبتها."
+  },
+  {
+   "word": "qualify",
+   "type": "verb",
+   "ar": "يقيّد الحكم / يتحفظ",
+   "topic": "argument",
+   "example": "You need to qualify that claim: it holds only for large samples.",
+   "exampleAr": "لازم تقيّد الادعاء ده: صحيح بس على العينات الكبيرة."
+  },
+  {
+   "word": "implicit",
+   "type": "adjective",
+   "ar": "ضمني",
+   "topic": "argument",
+   "example": "There is an implicit assumption here that readers trust the source.",
+   "exampleAr": "في افتراض ضمني هنا إن القراء بيثقوا في المصدر."
+  },
+  {
+   "word": "disparity",
+   "type": "noun",
+   "ar": "تفاوت / فجوة",
+   "topic": "economy",
+   "example": "The disparity between the two regions has widened since 2015.",
+   "exampleAr": "التفاوت بين المنطقتين اتوسّع من ٢٠١٥."
+  },
+  {
+   "word": "incentive",
+   "type": "noun",
+   "ar": "حافز",
+   "topic": "economy",
+   "example": "A tax incentive works only if people know it exists.",
+   "exampleAr": "الحافز الضريبي بينفع بس لو الناس عارفة إنه موجود."
+  },
+  {
+   "word": "subsidy",
+   "type": "noun",
+   "ar": "دعم مالي",
+   "topic": "economy",
+   "example": "The subsidy kept the price low but did nothing about supply.",
+   "exampleAr": "الدعم خلّى السعر منخفض بس معملش حاجة في العرض."
+  },
+  {
+   "word": "austerity",
+   "type": "noun",
+   "ar": "تقشف",
+   "topic": "economy",
+   "example": "Austerity reduced the deficit and the demand at the same time.",
+   "exampleAr": "التقشف قلّل العجز والطلب في نفس الوقت."
+  },
+  {
+   "word": "volatility",
+   "type": "noun",
+   "ar": "تقلب حاد",
+   "topic": "economy",
+   "example": "Volatility in the currency made long contracts almost impossible.",
+   "exampleAr": "تقلب العملة خلّى العقود الطويلة شبه مستحيلة."
+  },
+  {
+   "word": "speculate",
+   "type": "verb",
+   "ar": "يضارب / يخمّن",
+   "topic": "economy",
+   "example": "Investors speculated against the currency for three weeks.",
+   "exampleAr": "المستثمرين ضاربوا ضد العملة لمدة تلات أسابيع."
+  },
+  {
+   "word": "mitigate",
+   "type": "verb",
+   "ar": "يخفف من الأثر",
+   "topic": "environment",
+   "example": "Planting trees mitigates the heat but not the drought itself.",
+   "exampleAr": "زراعة الشجر بتخفف الحرارة لكن مش الجفاف نفسه."
+  },
+  {
+   "word": "degradation",
+   "type": "noun",
+   "ar": "تدهور",
+   "topic": "environment",
+   "example": "Soil degradation is slower than pollution and harder to reverse.",
+   "exampleAr": "تدهور التربة أبطأ من التلوث وأصعب في عكسه."
+  },
+  {
+   "word": "depletion",
+   "type": "noun",
+   "ar": "نضوب / استنزاف",
+   "topic": "environment",
+   "example": "Depletion of the aquifer began before anyone measured it.",
+   "exampleAr": "نضوب الخزان الجوفي بدأ قبل ما حد يقيسه."
+  },
+  {
+   "word": "offset",
+   "type": "verb",
+   "ar": "يعوّض عن",
+   "topic": "environment",
+   "example": "The airline offsets a fraction of the emissions it produces.",
+   "exampleAr": "الشركة بتعوّض جزء صغير من الانبعاثات اللي بتنتجها."
+  },
+  {
+   "word": "threshold",
+   "type": "noun",
+   "ar": "حد فاصل",
+   "topic": "environment",
+   "example": "Beyond that threshold the damage becomes irreversible.",
+   "exampleAr": "بعد الحد ده الضرر بيبقى مش ممكن عكسه."
+  },
+  {
+   "word": "irreversible",
+   "type": "adjective",
+   "ar": "غير قابل للعكس",
+   "topic": "environment",
+   "example": "The damage to the reef is irreversible; no amount of rain will restore it.",
+   "exampleAr": "الضرر اللي حصل للشعبة المرجانية مش ممكن عكسه؛ مهما تمطر مش هيرجع."
+  },
+  {
+   "word": "surveillance",
+   "type": "noun",
+   "ar": "مراقبة",
+   "topic": "ethics",
+   "example": "Surveillance that is invisible cannot be consented to.",
+   "exampleAr": "المراقبة اللي مش باينة مستحيل توافق عليها."
+  },
+  {
+   "word": "autonomy",
+   "type": "noun",
+   "ar": "استقلالية",
+   "topic": "ethics",
+   "example": "The system reduces the autonomy of the people who use it.",
+   "exampleAr": "النظام بيقلل استقلالية الناس اللي بيستخدموه."
+  },
+  {
+   "word": "accountability",
+   "type": "noun",
+   "ar": "المساءلة",
+   "topic": "ethics",
+   "example": "Automation without accountability moves the blame nowhere.",
+   "exampleAr": "الأتمتة من غير مساءلة بتنقل اللوم لمكانش."
+  },
+  {
+   "word": "opaque",
+   "type": "adjective",
+   "ar": "غامض غير شفاف",
+   "topic": "ethics",
+   "example": "An opaque model cannot be challenged in a court.",
+   "exampleAr": "الموديل الغامض مش ممكن يتعارض عليه في محكمة."
+  },
+  {
+   "word": "deploy",
+   "type": "verb",
+   "ar": "ينشر / يشغّل",
+   "topic": "ethics",
+   "example": "They deployed the system in three hospitals before testing it.",
+   "exampleAr": "نشروا النظام في تلات مستشفيات قبل ما يختبروه."
+  },
+  {
+   "word": "consent",
+   "type": "noun",
+   "ar": "موافقة مستنيرة",
+   "topic": "ethics",
+   "example": "Consent obtained by hiding the alternative is not consent.",
+   "exampleAr": "الموافقة اللي اتاخدت بإخفاء البديل مش موافقة."
+  },
+  {
+   "word": "narrative",
+   "type": "noun",
+   "ar": "سرد / إطار حكائي",
+   "topic": "media",
+   "example": "The narrative was fixed before the facts were known.",
+   "exampleAr": "السرد اتحدد قبل ما الحقائق تتعرف."
+  },
+  {
+   "word": "distortion",
+   "type": "noun",
+   "ar": "تشويه",
+   "topic": "media",
+   "example": "The distortion was small in each report and large in the total.",
+   "exampleAr": "التشويه كان صغير في كل تقرير وكبير في المجموع."
+  },
+  {
+   "word": "verify",
+   "type": "verb",
+   "ar": "يتحقق من",
+   "topic": "media",
+   "example": "Nobody verified the photograph before it was shared a million times.",
+   "exampleAr": "محدش تحقق من الصورة قبل ما تتشارك مليون مرة."
+  },
+  {
+   "word": "anonymous",
+   "type": "adjective",
+   "ar": "مجهول الهوية",
+   "topic": "media",
+   "example": "An anonymous source is a lead, not a fact.",
+   "exampleAr": "المصدر المجهول خيط مش حقيقة."
+  },
+  {
+   "word": "amplify",
+   "type": "verb",
+   "ar": "يضخّم / يوسّع الانتشار",
+   "topic": "media",
+   "example": "The platform amplifies whatever produces a reaction.",
+   "exampleAr": "المنصة بتضخّم أي حاجة بتعمل رد فعل."
+  },
+  {
+   "word": "credible",
+   "type": "adjective",
+   "ar": "ذو مصداقية",
+   "topic": "media",
+   "example": "A credible claim survives being checked by someone who doubts it.",
+   "exampleAr": "الادعاء ذو المصداقية بيصمد لما حد مش مقتنع يفحصه."
+  },
+  {
+   "word": "sedentary",
+   "type": "adjective",
+   "ar": "قليل الحركة",
+   "topic": "health",
+   "example": "A sedentary week undoes most of what a weekend of exercise gains.",
+   "exampleAr": "أسبوع قليل الحركة بيمحي معظم اللي بيتكسب في ويكند رياضة."
+  },
+  {
+   "word": "ailment",
+   "type": "noun",
+   "ar": "مرض / علة",
+   "topic": "health",
+   "example": "Most minor ailments resolve without treatment.",
+   "exampleAr": "معظم الأمراض البسيطة بتخف من غير علاج."
+  },
+  {
+   "word": "therapeutic",
+   "type": "adjective",
+   "ar": "علاجي",
+   "topic": "health",
+   "example": "The therapeutic effect was modest but measurable.",
+   "exampleAr": "التأثير العلاجي كان متوسط لكن قابل للقياس."
+  },
+  {
+   "word": "regimen",
+   "type": "noun",
+   "ar": "نظام علاجي منتظم",
+   "topic": "health",
+   "example": "The regimen works only if it is followed for months.",
+   "exampleAr": "النظام العلاجي بينفع بس لو اتبع لشهور."
+  },
+  {
+   "word": "mortality",
+   "type": "noun",
+   "ar": "معدل الوفيات",
+   "topic": "health",
+   "example": "Mortality fell faster than anyone had predicted.",
+   "exampleAr": "معدل الوفيات قل أسرع مما أي حد توقع."
+  },
+  {
+   "word": "contagion",
+   "type": "noun",
+   "ar": "عدوى / انتشار المرض",
+   "topic": "health",
+   "example": "Contagion was slowed by closing the schools first.",
+   "exampleAr": "العدوى اتبطّأت بإغلاق المدارس الأول."
+  },
+  {
+   "word": "statute",
+   "type": "noun",
+   "ar": "قانون مكتوب",
+   "topic": "law",
+   "example": "The statute says nothing about the digital copy.",
+   "exampleAr": "القانون مكتوب مش بيقول حاجة عن النسخة الرقمية."
+  },
+  {
+   "word": "liability",
+   "type": "noun",
+   "ar": "مسؤولية قانونية",
+   "topic": "law",
+   "example": "Liability falls on the operator, not on the user.",
+   "exampleAr": "المسؤولية القانونية على المشغّل مش على المستخدم."
+  },
+  {
+   "word": "jurisdiction",
+   "type": "noun",
+   "ar": "ولاية قضائية",
+   "topic": "law",
+   "example": "The data sits outside the jurisdiction that made the rule.",
+   "exampleAr": "البيانات موجودة بره الولاية القضائية اللي عملت القاعدة."
+  },
+  {
+   "word": "precedent",
+   "type": "noun",
+   "ar": "سابقة قضائية",
+   "topic": "law",
+   "example": "The precedent is binding in that country and ignored in this one.",
+   "exampleAr": "السابقة ملزمة في البلد ده ومتجاهلة في البلد ده."
+  },
+  {
+   "word": "enforceable",
+   "type": "adjective",
+   "ar": "قابل للتنفيذ قانونًا",
+   "topic": "law",
+   "example": "A rule that cannot be enforced is a suggestion.",
+   "exampleAr": "القاعدة اللي مش ممكن تتنفذ مجرد اقتراح."
+  },
+  {
+   "word": "compliance",
+   "type": "noun",
+   "ar": "التزام بالقواعد",
+   "topic": "law",
+   "example": "Compliance costs fell once the forms were shortened.",
+   "exampleAr": "تكلفة الالتزام قلت لما الاستمارات اتقصرت."
+  },
+  {
+   "word": "infrastructure",
+   "type": "noun",
+   "ar": "بنية تحتية",
+   "topic": "cities",
+   "example": "The infrastructure was designed for a city half this size.",
+   "exampleAr": "البنية التحتية اتصممت لمدينة نص الحجم ده."
+  },
+  {
+   "word": "congestion",
+   "type": "noun",
+   "ar": "اختناق مروري",
+   "topic": "cities",
+   "example": "Congestion charges work best where the alternative is fast.",
+   "exampleAr": "رسوم الازدحام بتنجح أحسن لما يكون البديل سريع."
+  },
+  {
+   "word": "zoning",
+   "type": "noun",
+   "ar": "تقسيم المناطق",
+   "topic": "cities",
+   "example": "Zoning rules kept homes away from the tram line for forty years.",
+   "exampleAr": "قواعد تقسيم المناطق بعدت البيوت عن الترام أربعين سنة."
+  },
+  {
+   "word": "sprawl",
+   "type": "noun",
+   "ar": "زحف عمراني",
+   "topic": "cities",
+   "example": "Sprawl is cheap to build and expensive to maintain.",
+   "exampleAr": "الزحف العمراني رخيص في البناء وغالي في الصيانة."
+  },
+  {
+   "word": "amenities",
+   "type": "noun",
+   "ar": "مرافق وخدمات",
+   "topic": "cities",
+   "example": "New housing arrived before the amenities did.",
+   "exampleAr": "الإسكان الجديد جه قبل المرافق."
+  },
+  {
+   "word": "regenerate",
+   "type": "verb",
+   "ar": "يعيد إحياء",
+   "topic": "cities",
+   "example": "The plan regenerates the dock area without displacing its tenants.",
+   "exampleAr": "الخطة بتعيد إحياء منطقة الميناء من غير ما تشرد سكانها."
+  },
+  {
+   "word": "attrition",
+   "type": "noun",
+   "ar": "تناقص تدريجي (تسرب)",
+   "topic": "work",
+   "example": "Staff attrition rose quietly for two years before anyone noticed.",
+   "exampleAr": "تسرب الموظفين زاد بهدوء سنتين قبل ما حد يلاحظ."
+  },
+  {
+   "word": "remuneration",
+   "type": "noun",
+   "ar": "أجر ومكافآت",
+   "topic": "work",
+   "example": "Remuneration was competitive; the hours were not.",
+   "exampleAr": "الأجر كان منافس؛ الساعات لأ."
+  },
+  {
+   "word": "micromanage",
+   "type": "verb",
+   "ar": "يدير بتدخل مفرط",
+   "topic": "work",
+   "example": "Managers who micromanage lose the people who could replace them.",
+   "exampleAr": "المديرين اللي بيتدخلوا في كل حاجة بيخسروا الناس اللي ممكن يحلّوا محلهم."
+  },
+  {
+   "word": "tenure",
+   "type": "noun",
+   "ar": "مدة البقاء في المنصب",
+   "topic": "work",
+   "example": "The average tenure in the role is eighteen months.",
+   "exampleAr": "متوسط مدة البقاء في الوظيفة تمنتاشر شهر."
+  },
+  {
+   "word": "redundancy",
+   "type": "noun",
+   "ar": "تسريح / الاستغناء عن وظيفة",
+   "topic": "work",
+   "example": "Redundancy was announced before the consultation had finished.",
+   "exampleAr": "التسريح اتعلن قبل ما التشاور يخلص."
+  },
+  {
+   "word": "grievance",
+   "type": "noun",
+   "ar": "شكوى رسمية",
+   "topic": "work",
+   "example": "The grievance was upheld, and the procedure was changed.",
+   "exampleAr": "الشكوى الرسمية اتقبلت، والإجراء اتغير."
+  }
+ ]
+}

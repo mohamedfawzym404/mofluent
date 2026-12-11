@@ -1,0 +1,1013 @@
+{
+ "level": "c1",
+ "lessons": [
+  {
+   "id": "c1-clefts",
+   "title": "Cleft sentences: it was the cost that stopped it",
+   "titleAr": "الجمل المشقوقة: it was the cost that stopped it",
+   "summary": "Move the important element to the front with it was ... that or what ... is.",
+   "explainAr": "الجملة المشقوقة (cleft) بتقسم جملة واحدة لجزئين عشان تبرز عنصر معين. it-cleft: It was the cost that stopped the project. what-cleft: What stopped the project was the cost. الفايدة إنك بتصلّح افتراض عند القارئ: لو هو فاكر إن السبب حاجة تانية، الجملة المشقوقة بتشيلها من مكانها. في it-cleft بنستخدم that أو who للعاقل، وممكن نحذفها في الكلام.",
+   "rules": [
+    {
+     "en": "it-cleft: It was the delay that worried them.",
+     "ar": "الصيغة: It was + العنصر + that + باقي الجملة."
+    },
+    {
+     "en": "what-cleft: What worried them was the delay.",
+     "ar": "الصيغة: What + الجملة + was + العنصر."
+    },
+    {
+     "en": "Use who for people: It was the nurse who called.",
+     "ar": "who للعاقل."
+    },
+    {
+     "en": "Negated: It was not the price that mattered.",
+     "ar": "النفي بيدخل على العنصر المبروز."
+    },
+    {
+     "en": "all-cleft: All I want is a clear answer.",
+     "ar": "all-cleft للتأكيد."
+    }
+   ],
+   "examples": [
+    {
+     "en": "It was the timing, not the cost, that lost us the contract.",
+     "ar": "التوقيت، مش التكلفة، هو اللي ضيّع لنا العقد."
+    },
+    {
+     "en": "What the report does not say is who approved the change.",
+     "ar": "اللي التقرير مش بيقوله هو مين وافق على التغيير."
+    },
+    {
+     "en": "It was in 2019 that the rule was introduced.",
+     "ar": "في ٢٠١٩ اتقدمت القاعدة."
+    },
+    {
+     "en": "All she asked for was a written reason.",
+     "ar": "كل اللي طلبته كان سبب مكتوب."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "It was the cost what stopped it.",
+     "right": "It was the cost that stopped it.",
+     "whyAr": "it-cleft بتاخد that أو who مش what."
+    },
+    {
+     "wrong": "What stopped it was because of the cost.",
+     "right": "What stopped it was the cost.",
+     "whyAr": "بعد was بنحط الاسم مباشرة مش because of."
+    },
+    {
+     "wrong": "It is the delay who worries me.",
+     "right": "It is the delay that worries me.",
+     "whyAr": "who للعاقل بس."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "___ the missing signature that delayed the payment.",
+     "options": [
+      "It was",
+      "What was",
+      "There was",
+      "That was"
+     ],
+     "answer": 0,
+     "explain": "It-cleft: It was X that ...",
+     "explainAr": "it-cleft: It was + العنصر + that + باقي الجملة."
+    },
+    {
+     "q": "What the study does not explain ___ how the sample was chosen.",
+     "options": [
+      "is",
+      "it is",
+      "was being",
+      "are"
+     ],
+     "answer": 0,
+     "explain": "What-cleft: What ... is ...",
+     "explainAr": "what-cleft: What + جملة + is + العنصر."
+    },
+    {
+     "q": "It was the nurse ___ noticed the change first.",
+     "options": [
+      "which",
+      "who",
+      "what",
+      "whose"
+     ],
+     "answer": 1,
+     "explain": "Who refers to a person in an it-cleft.",
+     "explainAr": "who للعاقل في it-cleft."
+    },
+    {
+     "q": "___ I need is two more days.",
+     "options": [
+      "All",
+      "Every",
+      "Whole",
+      "Any"
+     ],
+     "answer": 0,
+     "explain": "All-cleft: All I need is ...",
+     "explainAr": "all-cleft: All I need is + العنصر."
+    },
+    {
+     "q": "It was not the price ___ the service that lost the customers.",
+     "options": [
+      "and",
+      "but",
+      "or",
+      "so"
+     ],
+     "answer": 1,
+     "explain": "Not X but Y is the standard contrast.",
+     "explainAr": "not X but Y هي صيغة المقابلة."
+    }
+   ]
+  },
+  {
+   "id": "c1-reporting-passives",
+   "title": "Reporting passives: it is said that, he is believed to have",
+   "titleAr": "المبني للمجهول في النقل: it is said that",
+   "summary": "How to report a claim without naming who made it.",
+   "explainAr": "لما تنقل كلام من غير ما تذكر المصدر، الإنجليزي الرسمي بيستخدم صيغتين: It is said/believed/reported that + جملة، أو الفاعل + is said to + مصدر. لو الحدث قبل النقل، بنستخدم to have + p.p. (He is believed to have left). الصيغة دي شائعة جدًا في الأخبار والتقارير الأكاديمية لأنها بتفصل الادعاء عن مصدره.",
+   "rules": [
+    {
+     "en": "It is reported that the firm will close.",
+     "ar": "It is reported that + جملة."
+    },
+    {
+     "en": "The firm is reported to be closing.",
+     "ar": "الفاعل + is reported to + مصدر."
+    },
+    {
+     "en": "Earlier event: He is believed to have resigned.",
+     "ar": "حدث أسبق: to have + p.p."
+    },
+    {
+     "en": "Also: is thought, is said, is understood, is expected.",
+     "ar": "أفعال شائعة: said, thought, understood, expected."
+    },
+    {
+     "en": "Past reporting: It was said at the time that ...",
+     "ar": "النقل في الماضي: It was said that."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The manuscript is believed to date from the ninth century.",
+     "ar": "المخطوطة يُعتقد إنها من القرن التاسع."
+    },
+    {
+     "en": "It is understood that no agreement was reached.",
+     "ar": "المفهوم إنه مفيش اتفاق اتوصل له."
+    },
+    {
+     "en": "She is said to have refused the offer twice.",
+     "ar": "بيقال إنها رفضت العرض مرتين."
+    },
+    {
+     "en": "The drug is expected to be approved next year.",
+     "ar": "متوقع إن الدوا يتوافق عليه السنة الجاية."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "It is said that he to have left.",
+     "right": "He is said to have left.",
+     "whyAr": "مش بنخلط الصيغتين مع بعض."
+    },
+    {
+     "wrong": "He is believed to left.",
+     "right": "He is believed to have left.",
+     "whyAr": "الحدث الأسبق محتاج to have + p.p."
+    },
+    {
+     "wrong": "It is believed that he left yesterday ago.",
+     "right": "He is believed to have left yesterday.",
+     "whyAr": "التركيب الأنضف هو الفاعل + is believed to have."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "The painting ___ to be a copy.",
+     "options": [
+      "is believed",
+      "believes",
+      "is believing",
+      "believed"
+     ],
+     "answer": 0,
+     "explain": "Passive reporting: is believed to be.",
+     "explainAr": "نقل بالمجهول: is believed to be."
+    },
+    {
+     "q": "She ___ to have resigned last week.",
+     "options": [
+      "is reported",
+      "reports",
+      "is reporting",
+      "reported"
+     ],
+     "answer": 0,
+     "explain": "Subject + is reported to have + p.p.",
+     "explainAr": "الفاعل + is reported to have."
+    },
+    {
+     "q": "It ___ that the talks have failed.",
+     "options": [
+      "is understood",
+      "understands",
+      "is understanding",
+      "understood"
+     ],
+     "answer": 0,
+     "explain": "It is understood that ...",
+     "explainAr": "الصيغة: It is understood that."
+    },
+    {
+     "q": "The bridge ___ to have been built in 1890.",
+     "options": [
+      "is thought",
+      "thinks",
+      "is thinking",
+      "thought"
+     ],
+     "answer": 0,
+     "explain": "Is thought to have been built.",
+     "explainAr": "الصيغة: is thought to have been built للحدث الأسبق."
+    },
+    {
+     "q": "Prices ___ to rise again this winter.",
+     "options": [
+      "are expected",
+      "expect",
+      "are expecting",
+      "expected"
+     ],
+     "answer": 0,
+     "explain": "Are expected to rise.",
+     "explainAr": "الصيغة: are expected to rise للمتوقع في المستقبل."
+    }
+   ]
+  },
+  {
+   "id": "c1-modal-perfect",
+   "title": "Modal perfect: what must have happened",
+   "titleAr": "الأفعال الناقصة مع الماضي: must have happened",
+   "summary": "Deduction and regret about the past: must have, might have, needn't have, should have.",
+   "explainAr": "modal + have + p.p. بيستخدم للاستنتاج عن الماضي أو للأسف عليه. must have = استنتاج قوي (لازم يكون حصل)، can't have = استنتاج قوي بالنفي، might/may have = احتمال، should have = كان المفروض ومحصلش، needn't have = اتعمل وكان مش ضروري. الفرق بين needn't have done (اتعمل فعلاً) و didn't need to do (مكانش محتاج فممكن مكنش عمل) مهم جدًا.",
+   "rules": [
+    {
+     "en": "must have + p.p.: strong deduction about the past.",
+     "ar": "must have: استنتاج قوي."
+    },
+    {
+     "en": "can't have + p.p.: strong negative deduction.",
+     "ar": "can't have: استنتاج قوي بالنفي."
+    },
+    {
+     "en": "might have / may have: possibility.",
+     "ar": "might have: احتمال."
+    },
+    {
+     "en": "should have / ought to have: criticism or regret.",
+     "ar": "should have: لوم أو ندم."
+    },
+    {
+     "en": "needn't have done (it was done) vs didn't need to do (maybe not done).",
+     "ar": "needn't have مقابل didn't need to."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The lights are on; someone must have stayed late.",
+     "ar": "النور شغال؛ لازم حد قعد متأخر."
+    },
+    {
+     "en": "She can't have read the message; she would have replied.",
+     "ar": "مستحيل تكون قرأت الرسالة؛ كانت هترد."
+    },
+    {
+     "en": "We needn't have booked; the restaurant was empty.",
+     "ar": "مكانش لازم نحجز؛ المطعم كان فاضي."
+    },
+    {
+     "en": "You should have told me about the change.",
+     "ar": "كان المفروض تقولي عن التغيير."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "He must has left early.",
+     "right": "He must have left early.",
+     "whyAr": "بعد modal بنستخدم have مش has."
+    },
+    {
+     "wrong": "We needn't have to book.",
+     "right": "We needn't have booked.",
+     "whyAr": "needn't have + p.p. من غير to."
+    },
+    {
+     "wrong": "She must not have received it, so she did not answer.",
+     "right": "She can't have received it, because she would have answered.",
+     "whyAr": "الاستنتاج القوي بالنفي بيستخدم can't have مش must not have."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "The road is wet; it ___ rained during the night.",
+     "options": [
+      "must have",
+      "must",
+      "should have",
+      "can have"
+     ],
+     "answer": 0,
+     "explain": "Strong deduction about the past: must have rained.",
+     "explainAr": "استنتاج قوي عن الماضي: must have."
+    },
+    {
+     "q": "He ___ the email; he would have replied by now.",
+     "options": [
+      "can't have received",
+      "must not receive",
+      "shouldn't receive",
+      "needn't have received"
+     ],
+     "answer": 0,
+     "explain": "Negative deduction: can't have received.",
+     "explainAr": "استنتاج بالنفي: can't have received."
+    },
+    {
+     "q": "You ___ me you were coming. I would have cooked.",
+     "options": [
+      "should have told",
+      "must have told",
+      "needn't have told",
+      "can have told"
+     ],
+     "answer": 0,
+     "explain": "Regret or criticism: should have told.",
+     "explainAr": "لوم أو ندم: should have told."
+    },
+    {
+     "q": "We ___ a taxi; the station was two minutes away.",
+     "options": [
+      "needn't have taken",
+      "needn't take",
+      "didn't need taking",
+      "mustn't have taken"
+     ],
+     "answer": 0,
+     "explain": "It was taken and it was unnecessary: needn't have taken.",
+     "explainAr": "اتاخدت وكانت مش ضرورية: needn't have taken."
+    },
+    {
+     "q": "She ___ the train; there is another one at four.",
+     "options": [
+      "may have missed",
+      "must miss",
+      "should miss",
+      "can miss"
+     ],
+     "answer": 0,
+     "explain": "Possibility about the past: may have missed.",
+     "explainAr": "احتمال عن الماضي: may have missed."
+    }
+   ]
+  },
+  {
+   "id": "c1-subjunctive",
+   "title": "The mandative subjunctive: I insist that he be told",
+   "titleAr": "صيغة الطلب: I insist that he be told",
+   "summary": "After insist, recommend, demand and similar verbs, use the base verb for everyone.",
+   "explainAr": "بعد أفعال الطلب والاقتراح (insist, demand, recommend, suggest, propose, request) في الأسلوب الرسمي، الفعل في الجملة التابعة بيبقى في المصدر بدون to ومع كل الضمائر: I insist that he be told، They recommended that she wait. النفي be not. في الأمريكي ده هو الاستخدام الطبيعي، وفي البريطاني كمان في السياق الرسمي. مع suggest ممكن should + مصدر كبديل.",
+   "rules": [
+    {
+     "en": "Base form for all persons: that he be, that they go.",
+     "ar": "المصدر مع كل الضمائر."
+    },
+    {
+     "en": "Negative: that he not be told.",
+     "ar": "النفي: not + مصدر."
+    },
+    {
+     "en": "Verbs: insist, demand, recommend, propose, request, require.",
+     "ar": "أفعال الطلب والاقتراح."
+    },
+    {
+     "en": "Adjectives too: It is essential that she attend.",
+     "ar": "مع الصفات: It is essential that."
+    },
+    {
+     "en": "British alternative: should + base form.",
+     "ar": "البديل البريطاني: should + مصدر."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The committee recommended that the report be published in full.",
+     "ar": "اللجنة أوصت إن التقرير يتنشر كامل."
+    },
+    {
+     "en": "I insist that he not be informed yet.",
+     "ar": "أنا مصر إنه ميتعلمش لسه."
+    },
+    {
+     "en": "It is essential that every member attend the meeting.",
+     "ar": "ضروري كل عضو يحضر الاجتماع."
+    },
+    {
+     "en": "They demanded that the contract be rewritten.",
+     "ar": "طالبوا إن العقد يتكتب من جديد."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I insist that he is told immediately.",
+     "right": "I insist that he be told immediately.",
+     "whyAr": "بعد insist في الأسلوب الرسمي بنستخدم المصدر."
+    },
+    {
+     "wrong": "They recommended that she waits.",
+     "right": "They recommended that she wait.",
+     "whyAr": "مش بنضيف s في صيغة الطلب."
+    },
+    {
+     "wrong": "I insist that he doesn't be told.",
+     "right": "I insist that he not be told.",
+     "whyAr": "النفي في الصيغة دي not + مصدر."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "The board insisted that the audit ___ completed first.",
+     "options": [
+      "be",
+      "is",
+      "was",
+      "will be"
+     ],
+     "answer": 0,
+     "explain": "Mandative subjunctive: that the audit be completed.",
+     "explainAr": "صيغة الطلب: that the audit be."
+    },
+    {
+     "q": "They demanded that he ___ the money immediately.",
+     "options": [
+      "repay",
+      "repays",
+      "repaid",
+      "is repaying"
+     ],
+     "answer": 0,
+     "explain": "Base form after demand that.",
+     "explainAr": "المصدر بعد demand that."
+    },
+    {
+     "q": "It is essential that nobody ___ the room during the test.",
+     "options": [
+      "enter",
+      "enters",
+      "entered",
+      "is entering"
+     ],
+     "answer": 0,
+     "explain": "It is essential that + base form.",
+     "explainAr": "It is essential that + مصدر."
+    },
+    {
+     "q": "She requested that the file ___ to her directly.",
+     "options": [
+      "be sent",
+      "is sent",
+      "was sent",
+      "will be sent"
+     ],
+     "answer": 0,
+     "explain": "Subjunctive passive: be sent.",
+     "explainAr": "مجهول في صيغة الطلب: be sent."
+    },
+    {
+     "q": "The rules require that each visitor ___ a badge.",
+     "options": [
+      "wear",
+      "wears",
+      "wore",
+      "is wearing"
+     ],
+     "answer": 0,
+     "explain": "Require that + base form.",
+     "explainAr": "require that + مصدر."
+    }
+   ]
+  },
+  {
+   "id": "c1-nominalisation",
+   "title": "Nominalisation: turning verbs into nouns",
+   "titleAr": "التحويل لاسم: من الفعل للاسم",
+   "summary": "The style that makes academic writing dense, and how to use it without making it unreadable.",
+   "explainAr": "الnominalisation هي تحويل الفعل أو الصفة لاسم: decide → decision، fail → failure، implement → implementation. الأسلوب الأكاديمي بيستخدمها لأنها بتخلي الجملة مركزة ومجردة: The implementation of the policy was delayed. العيب إنها بتخفي الفاعل (مين اللي عمل؟) وبتخلي الجملة تقيلة لو زادت. القاعدة العملية: استخدمها لما تكون الفكرة نفسها هي المهمة، وارجع للفعل لما تكون بتقول مين عمل إيه.",
+   "rules": [
+    {
+     "en": "Verb to noun: decide -> decision, fail -> failure, grow -> growth.",
+     "ar": "تحويل الفعل لاسم."
+    },
+    {
+     "en": "Adjective to noun: accurate -> accuracy, deep -> depth.",
+     "ar": "تحويل الصفة لاسم."
+    },
+    {
+     "en": "of-phrase carries the object: the rejection of the proposal.",
+     "ar": "الاسم + of + المفعول."
+    },
+    {
+     "en": "Watch for hidden agents: 'the decision was taken' hides who took it.",
+     "ar": "الاسم بيخفي الفاعل."
+    },
+    {
+     "en": "Do not stack more than two: avoid 'the implementation of the assessment of the proposal'.",
+     "ar": "متحطش أكتر من اتنين ورا بعض."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The failure of the trial was attributed to poor recruitment.",
+     "ar": "فشل التجربة اتعزى لضعف التجنيد."
+    },
+    {
+     "en": "Rapid growth in demand exposed the weakness of the system.",
+     "ar": "النمو السريع في الطلب كشف ضعف النظام."
+    },
+    {
+     "en": "Their refusal to negotiate lengthened the dispute.",
+     "ar": "رفضهم للتفاوض طوّل الخلاف."
+    },
+    {
+     "en": "We decided to delay the launch because the testing was incomplete.",
+     "ar": "قررنا نأجل الإطلاق لأن الاختبار مكانش كامل."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "The implementation of the assessment of the performance of the staff was delayed.",
+     "right": "The staff assessment was delayed.",
+     "whyAr": "تراكم الأسماء بيخلي الجملة مش مفهومة."
+    },
+    {
+     "wrong": "The decision was made by the committee to reject.",
+     "right": "The committee decided to reject the proposal.",
+     "whyAr": "الفعل أوضح لما الفاعل مهم."
+    },
+    {
+     "wrong": "His refuse caused a delay.",
+     "right": "His refusal caused a delay.",
+     "whyAr": "الاسم من refuse هو refusal."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "The ___ of the new system took six months.",
+     "options": [
+      "implement",
+      "implementation",
+      "implemented",
+      "implementing"
+     ],
+     "answer": 1,
+     "explain": "Implementation is the noun form.",
+     "explainAr": "implementation هي الاسم."
+    },
+    {
+     "q": "Their ___ to accept the terms ended the talks.",
+     "options": [
+      "refuse",
+      "refusal",
+      "refused",
+      "refusing"
+     ],
+     "answer": 1,
+     "explain": "Refusal is the noun.",
+     "explainAr": "refusal هي الاسم."
+    },
+    {
+     "q": "The ___ of the data was questioned by two reviewers.",
+     "options": [
+      "accurate",
+      "accuracy",
+      "accurately",
+      "accurated"
+     ],
+     "answer": 1,
+     "explain": "Accuracy is the noun form of accurate.",
+     "explainAr": "accuracy هي الاسم من accurate."
+    },
+    {
+     "q": "Which sentence is clearest?",
+     "options": [
+      "The carrying out of the review of the work of the team was done.",
+      "The team's work was reviewed.",
+      "The performance of the review by the team occurred.",
+      "There was a review performance."
+     ],
+     "answer": 1,
+     "explain": "Plain verb-based sentence is clearer than stacked nouns.",
+     "explainAr": "الجملة القائمة على الفعل أوضح."
+    },
+    {
+     "q": "Economic ___ slowed after the new tax.",
+     "options": [
+      "grow",
+      "growth",
+      "growing",
+      "grew"
+     ],
+     "answer": 1,
+     "explain": "Growth is the noun.",
+     "explainAr": "growth هي الاسم."
+    }
+   ]
+  },
+  {
+   "id": "c1-ellipsis",
+   "title": "Ellipsis and substitution: leaving words out",
+   "titleAr": "الحذف والاستبدال: تسيب كلمات بره",
+   "summary": "So do I, neither did she, if so, the one: how English avoids repeating itself.",
+   "explainAr": "الإنجليزي بيتجنب التكرار بطريقتين: الحذف (ellipsis) زي I can, and she can't (بدون repeat the verb)، والاستبدال (substitution) بأدوات زي so و neither و one و do so. so do I للموافقة على الإيجاب، neither/nor + فعل مساعد للموافقة على النفي، if so / if not للاختصار، the one / ones لاستبدال الاسم. الترتيب مهم: so + مساعد + فاعل.",
+   "rules": [
+    {
+     "en": "So + auxiliary + subject: So did I.",
+     "ar": "so + مساعد + فاعل."
+    },
+    {
+     "en": "Neither / nor + auxiliary + subject: Neither has she.",
+     "ar": "neither + مساعد + فاعل."
+    },
+    {
+     "en": "Substitution with do: She asked me to wait and I did.",
+     "ar": "الاستبدال بـ do."
+    },
+    {
+     "en": "One / ones replaces a noun: the red one, the small ones.",
+     "ar": "one / ones للاسم."
+    },
+    {
+     "en": "If so / if not: Are you coming? If so, bring the file.",
+     "ar": "if so / if not اختصار."
+    }
+   ],
+   "examples": [
+    {
+     "en": "He has not replied, and neither has she.",
+     "ar": "هو مردش، وهي كمان."
+    },
+    {
+     "en": "I can drive, and so can my brother.",
+     "ar": "أنا أعرف أسوق، وأخويا كمان."
+    },
+    {
+     "en": "Take the earlier train if possible; if not, the four o'clock one.",
+     "ar": "خد القطر الأبدر لو ممكن؛ وإلا بتاع الأربعة."
+    },
+    {
+     "en": "She said she would call, and she did.",
+     "ar": "قالت إنها هتتصل، واتصلت فعلاً."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "So I do like it too.",
+     "right": "So do I.",
+     "whyAr": "الترتيب: so + مساعد + فاعل."
+    },
+    {
+     "wrong": "Neither she has.",
+     "right": "Neither has she.",
+     "whyAr": "في neither بنقلب الفاعل والمساعد."
+    },
+    {
+     "wrong": "I like the red ones shirt.",
+     "right": "I like the red one.",
+     "whyAr": "one بتستبدل الاسم المفرد ومش بتتحط قبله."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "He has finished, and so ___ she.",
+     "options": [
+      "has",
+      "have",
+      "does",
+      "is"
+     ],
+     "answer": 0,
+     "explain": "So + auxiliary + subject: so has she.",
+     "explainAr": "so + مساعد + فاعل: so has she."
+    },
+    {
+     "q": "I did not enjoy it, and neither ___ they.",
+     "options": [
+      "did",
+      "do",
+      "were",
+      "had"
+     ],
+     "answer": 0,
+     "explain": "Neither did they matches the past tense.",
+     "explainAr": "neither did they مع الماضي."
+    },
+    {
+     "q": "Are you joining? If ___, bring the notes.",
+     "options": [
+      "so",
+      "not",
+      "yes",
+      "then"
+     ],
+     "answer": 0,
+     "explain": "If so means if you are joining.",
+     "explainAr": "if so معناها لو أنت جاي."
+    },
+    {
+     "q": "These shoes are too small; I need the larger ___.",
+     "options": [
+      "ones",
+      "one",
+      "some",
+      "them"
+     ],
+     "answer": 0,
+     "explain": "Plural noun is replaced by ones.",
+     "explainAr": "الجمع بيتبدل بـ ones."
+    },
+    {
+     "q": "She asked me to check the figures and I ___.",
+     "options": [
+      "did",
+      "do",
+      "was",
+      "had"
+     ],
+     "answer": 0,
+     "explain": "Substitution with did for the past verb phrase.",
+     "explainAr": "الاستبدال بـ did للماضي."
+    }
+   ]
+  },
+  {
+   "id": "c1-conditionals",
+   "title": "Conditionals beyond if: unless, provided, otherwise, but for",
+   "titleAr": "الشرط بأدوات تانية: unless و provided و but for",
+   "summary": "The alternatives that carry a condition with a precise meaning.",
+   "explainAr": "if مش الأداة الوحيدة للشرط. unless = if not (بس مش بنستخدم unless مع النفي)، provided/providing that = بشرط إن، as long as = ما دام، otherwise = وإلا (بتربط جملتين)، but for = لولا، in case = تحسبًا لـ (مش شرط). الغلطة الشائعة: unless مع not، واستخدام in case بمعنى if.",
+   "rules": [
+    {
+     "en": "unless = if not: Unless we leave now, we will be late.",
+     "ar": "unless معناها if not، وبنستخدمها بدون not إضافية."
+    },
+    {
+     "en": "provided / as long as: You can go provided you finish.",
+     "ar": "provided that = بشرط."
+    },
+    {
+     "en": "otherwise links two sentences: Leave now; otherwise you will be late.",
+     "ar": "otherwise = وإلا."
+    },
+    {
+     "en": "but for + noun: But for your help, we would have failed.",
+     "ar": "but for = لولا."
+    },
+    {
+     "en": "in case is a precaution, not a condition.",
+     "ar": "in case مش شرط."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Unless the data is verified, we cannot publish.",
+     "ar": "لو البيانات متتحققتش، مش هنقدر ننشر."
+    },
+    {
+     "en": "The grant continues provided that reports are filed annually.",
+     "ar": "المنحة بتستمر بشرط تقديم تقارير سنوية."
+    },
+    {
+     "en": "Write it down; otherwise you will forget.",
+     "ar": "اكتبها؛ وإلا هتنساها."
+    },
+    {
+     "en": "But for the delay, we would have met the deadline.",
+     "ar": "لولا التأخير، كنا خلصنا في الوقت."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Unless you do not call, I will worry.",
+     "right": "Unless you call, I will worry.",
+     "whyAr": "unless فيها النفي، فمش بنضيف not."
+    },
+    {
+     "wrong": "Take an umbrella in case it will rain.",
+     "right": "Take an umbrella in case it rains.",
+     "whyAr": "بعد in case بنستخدم المضارع للاحتياط."
+    },
+    {
+     "wrong": "But for you helped us, we failed.",
+     "right": "But for your help, we would have failed.",
+     "whyAr": "but for + اسم، والنتيجة في صيغة would have."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "___ the payment arrives, the order will not be shipped.",
+     "options": [
+      "Unless",
+      "If",
+      "Provided",
+      "In case"
+     ],
+     "answer": 0,
+     "explain": "Unless = if not.",
+     "explainAr": "unless معناها if not، فالشرط هنا: لو الدفع مجاش، الشحنة مش هتتبعت."
+    },
+    {
+     "q": "You may borrow it ___ you return it by Friday.",
+     "options": [
+      "provided that",
+      "unless",
+      "otherwise",
+      "in case"
+     ],
+     "answer": 0,
+     "explain": "Provided that introduces a condition.",
+     "explainAr": "provided that بتقدم شرط."
+    },
+    {
+     "q": "Send the form today; ___ the deadline will pass.",
+     "options": [
+      "otherwise",
+      "unless",
+      "provided",
+      "but for"
+     ],
+     "answer": 0,
+     "explain": "Otherwise links the consequence.",
+     "explainAr": "otherwise بتربط النتيجة."
+    },
+    {
+     "q": "___ the storm, the flight would have left on time.",
+     "options": [
+      "But for",
+      "Unless",
+      "Provided",
+      "In case"
+     ],
+     "answer": 0,
+     "explain": "But for + noun means without.",
+     "explainAr": "but for + اسم بمعنى لولا."
+    },
+    {
+     "q": "Take a copy ___ the file is lost.",
+     "options": [
+      "in case",
+      "unless",
+      "provided",
+      "otherwise"
+     ],
+     "answer": 0,
+     "explain": "In case is a precaution.",
+     "explainAr": "in case للاحتياط."
+    }
+   ]
+  },
+  {
+   "id": "c1-articles",
+   "title": "Articles at C1: the, a, and nothing at all",
+   "titleAr": "أدوات التعريف في C1: the و a وبدون أداة",
+   "summary": "Institutions, abstractions and general statements: where English uses no article.",
+   "explainAr": "في المستويات المتقدمة، أهم قرار هو متى مش بنستخدم أداة خالص. بنقول: go to school/prison/hospital (المؤسسة كوظيفة)، لكن go to the school (المبنى). الأسماء المجردة غير المعدودة في الكلام العام بدون the: Education is expensive، مش The education. مع ذلك the بتستخدم لو حددنا: the education of girls. أسماء فريدة the sun، وأسماء الأعلام معظمها بدون أداة، لكن the Nile و the United States.",
+   "rules": [
+    {
+     "en": "No article for institutions used for their purpose: in prison, at school, to bed.",
+     "ar": "بدون أداة للمؤسسة كوظيفة."
+    },
+    {
+     "en": "The article for the building: at the school on the corner.",
+     "ar": "the للمبنى المحدد."
+    },
+    {
+     "en": "No article for general abstractions: Poverty is political.",
+     "ar": "بدون أداة للمجرد العام."
+    },
+    {
+     "en": "The for a defined instance: the poverty of the region.",
+     "ar": "the لما نحدد."
+    },
+    {
+     "en": "The with rivers, seas, groups of states, superlatives.",
+     "ar": "the مع الأنهار والبحار والجمع."
+    }
+   ],
+   "examples": [
+    {
+     "en": "She is in hospital after the accident.",
+     "ar": "هي في المستشفى بعد الحادثة."
+    },
+    {
+     "en": "I left the keys at the office.",
+     "ar": "سيبت المفاتيح في المكتب."
+    },
+    {
+     "en": "Trust is harder to rebuild than to lose.",
+     "ar": "الثقة أصعب في إعادة بنائها من خسارتها."
+    },
+    {
+     "en": "The trust between the two teams collapsed.",
+     "ar": "الثقة بين الفريقين انهارت."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "He went to the prison to visit his brother who is in the prison.",
+     "right": "He went to the prison to visit his brother, who is in prison.",
+     "whyAr": "المبنى بياخد the، والسجن كوظيفة بدون أداة."
+    },
+    {
+     "wrong": "The education is important for development.",
+     "right": "Education is important for development.",
+     "whyAr": "المجرد العام بدون the."
+    },
+    {
+     "wrong": "We crossed Nile by boat.",
+     "right": "We crossed the Nile by boat.",
+     "whyAr": "أسماء الأنهار بتاخد the."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "After the accident he spent three weeks in ___.",
+     "options": [
+      "hospital",
+      "the hospital",
+      "a hospital",
+      "hospitals"
+     ],
+     "answer": 0,
+     "explain": "Institution for its purpose takes no article.",
+     "explainAr": "المؤسسة كوظيفة بدون أداة."
+    },
+    {
+     "q": "___ is the foundation of any long partnership.",
+     "options": [
+      "Trust",
+      "The trust",
+      "A trust",
+      "Trusts"
+     ],
+     "answer": 0,
+     "explain": "General abstraction: no article.",
+     "explainAr": "المجرد العام بدون أداة."
+    },
+    {
+     "q": "We sailed down ___ for two days.",
+     "options": [
+      "the Nile",
+      "Nile",
+      "a Nile",
+      "Niles"
+     ],
+     "answer": 0,
+     "explain": "Rivers take the definite article.",
+     "explainAr": "الأنهار بتاخد the."
+    },
+    {
+     "q": "The meeting is at ___ on King Street.",
+     "options": [
+      "the office",
+      "office",
+      "an office",
+      "offices"
+     ],
+     "answer": 0,
+     "explain": "A specific building takes the.",
+     "explainAr": "المبنى المحدد بياخد the."
+    },
+    {
+     "q": "___ of the region has fallen in real terms.",
+     "options": [
+      "The income",
+      "Income",
+      "An income",
+      "Incomes"
+     ],
+     "answer": 0,
+     "explain": "Defined by of-phrase, so the is needed.",
+     "explainAr": "التحديد بـ of بيحتاج the."
+    }
+   ]
+  }
+ ]
+}

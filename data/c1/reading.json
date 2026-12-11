@@ -1,0 +1,471 @@
+{
+ "level": "c1",
+ "pieces": [
+  {
+   "id": "c1-aquifer",
+   "title": "The Water Under the Desert",
+   "summary": "A farming region built its economy on water it cannot replace. A hydrologist explains what the numbers now say.",
+   "minutes": 5,
+   "accent": "British",
+   "paragraphs": [
+    "For thirty years the plain produced wheat, tomatoes and, for a short season, a surplus that was sold abroad. None of it was grown with rain. It was grown with water drawn from an aquifer that had filled during the last wet period, roughly eleven thousand years earlier, and which has not been meaningfully refilled since. Every season of pumping removed water that no season would return.",
+    "The first warnings were economic rather than environmental. Farmers noticed that the same pump lifted less water and cost more to run, because the water table had fallen far enough that the pumps had to work against a greater height. Drilling companies prospered. A well that had cost a modest sum in 1990 cost four times as much in 2005, and had to be drilled twice as deep. The cost of water was rising while the price of wheat was not.",
+    "The hydrologist I spoke to refuses the language of crisis, which she considers unhelpful. What she describes is a threshold, not a slope. While the water table stays above a certain level, the soil holds together and the pumps work; below it, the ground begins to compact, and compacted ground stores far less water even if the aquifer is later refilled. The damage, in other words, is not simply the missing water. It is the loss of the capacity to hold water at all.",
+    "She also rejects the phrase 'water scarcity', which suggests that everyone on the plain is short of water. In practice, the largest farms have deeper wells and can afford to keep pumping; the smallest have already sold their land. A shared resource that is being used up is not used up equally. It is used up first by those who cannot afford to reach deeper.",
+    "What would a reasonable policy look like? She is careful here, because she has watched three well-intentioned schemes fail. The first subsidised more efficient irrigation, which reduced water use per hectare and increased the total area under cultivation, so that total use rose. The second banned new wells while leaving existing ones untouched, which transferred the resource to whoever had drilled first. The third paid farmers not to plant, which worked for two years and then collapsed when the payments were cut.",
+    "Her own preference is unglamorous: metering, a price that reflects what the water actually costs to replace, and a legal limit on total extraction that is enforced rather than announced. It would hurt the small farms first, which is why she insists that any such scheme be paired with compensation and with a genuine alternative crop. Without that pairing, she says, the policy is not a policy at all. It is a decision about who is allowed to fail."
+   ],
+   "questions": [
+    {
+     "q": "The water in the aquifer is best described as",
+     "options": [
+      "renewed each winter",
+      "removed faster than it is replaced",
+      "too deep to reach",
+      "polluted by farming"
+     ],
+     "answer": 1,
+     "explain": "The text says every season removed water no season would return.",
+     "explainAr": "النص بيقول إن كل موسم كان بيسحب مياه مش هترجع."
+    },
+    {
+     "q": "The earliest sign of the problem was",
+     "options": [
+      "a fall in the price of wheat",
+      "rising pumping and drilling costs",
+      "new government rules",
+      "a change in the weather"
+     ],
+     "answer": 1,
+     "explain": "Warnings came through cost and pump height, not through environmental reports.",
+     "explainAr": "التحذيرات ظهرت في التكلفة وارتفاع منسوب السحب."
+    },
+    {
+     "q": "The hydrologist describes the danger as",
+     "options": [
+      "a gradual decline with no sharp point",
+      "a threshold after which the soil itself is damaged",
+      "a temporary shortage",
+      "a problem of rainfall only"
+     ],
+     "answer": 1,
+     "explain": "She frames it as a threshold and soil compaction, not a slope.",
+     "explainAr": "هي بتشوفها حد فاصل وتلاحم تربة مش منحدر تدريجي."
+    },
+    {
+     "q": "Why does she object to the phrase 'water scarcity'?",
+     "options": [
+      "It is too technical",
+      "It hides the fact that the burden is unequal",
+      "It is inaccurate about rainfall",
+      "It upsets farmers"
+     ],
+     "answer": 1,
+     "explain": "The largest farms keep pumping while small ones sell.",
+     "explainAr": "المزارع الكبيرة بتفضل تسحب والصغيرة بتبيع."
+    },
+    {
+     "q": "The three earlier schemes failed because",
+     "options": [
+      "they were never funded",
+      "each produced a shift in behaviour that defeated its purpose",
+      "farmers ignored them",
+      "they were illegal"
+     ],
+     "answer": 1,
+     "explain": "Each scheme created an incentive that increased or redistributed use.",
+     "explainAr": "كل خطة عملت حافز غيّر السلوك وعكس هدفها."
+    }
+   ],
+   "words": 458
+  },
+  {
+   "id": "c1-peer-review",
+   "title": "What Peer Review Actually Does",
+   "summary": "Peer review is often described as a guarantee. It is a filter, and a coarse one. A working scientist explains its real function.",
+   "minutes": 5,
+   "accent": "American",
+   "paragraphs": [
+    "Peer review is usually defended in the language of truth: the claim has been checked by experts, therefore it is reliable. Practising scientists rarely use that language. They describe review as a coarse filter that removes some of the obvious errors and most of the unreadable prose, and that does very little about the errors which are subtle enough to survive a careful reading by a tired volunteer on a Sunday.",
+    "This is not a scandal. It is a design feature that has been mistaken for a guarantee. Reviewers are unpaid, busy and usually anonymous, and they see a manuscript for a few hours. Their competence is real; their capacity is not. The system works because most claims in a field are small and because a false claim that matters will be tested by someone who tries to build on it. Replication, not review, is the mechanism that eventually settles the question.",
+    "What review does well is enforce a set of conventions that make a claim testable. A paper that survives review usually states its method precisely, reports its uncertainty, and describes what would count as disconfirming evidence. None of these conventions makes the result true. They make the result checkable, which is the more useful property, because a checkable claim can be refuted by anyone while an uncheckable one can only be argued about.",
+    "The system's weakness follows from the same logic. Review is conservative: it favours work that looks like the work the reviewer already knows, and it is poor at recognising a result that is correct but strange. Several of the most important findings in the last fifty years were rejected by the journals that first received them, and were published elsewhere after a delay that is usually described as unfortunate and occasionally as costly.",
+    "The more recent problem is volume. The number of submissions has grown faster than the number of qualified reviewers, and the polite fiction that every paper receives two careful readings has become harder to maintain. Journals have responded with triage: a rapid desk rejection for most submissions, and a genuine review for the small fraction that survives. Triage is efficient and it is also, unavoidably, a judgement made on the basis of an abstract.",
+    "None of this argues for abolishing review, which would remove the filter without replacing it. It argues for describing it accurately. A claim that has passed review has been looked at. It has not been established. The distinction matters most to the people who are least equipped to make it, which is to say almost everyone reading a headline that begins with the words 'scientists say'."
+   ],
+   "questions": [
+    {
+     "q": "The author's main point is that peer review",
+     "options": [
+      "is corrupt",
+      "is a filter that is often described as a guarantee",
+      "should be abolished",
+      "is unnecessary in most fields"
+     ],
+     "answer": 1,
+     "explain": "The text separates the filter from the guarantee it is mistaken for.",
+     "explainAr": "النص بيفصل بين الفلتر والضمان اللي الناس بتخلط بينهم."
+    },
+    {
+     "q": "According to the text, what settles a scientific question in the long run?",
+     "options": [
+      "Editorial boards",
+      "Replication by others",
+      "Press coverage",
+      "Anonymous reviewers"
+     ],
+     "answer": 1,
+     "explain": "Replication, not review, is the settling mechanism.",
+     "explainAr": "التكرار العلمي هو اللي بيحسم، مش المراجعة."
+    },
+    {
+     "q": "The conventions enforced by review make a claim",
+     "options": [
+      "true",
+      "checkable",
+      "popular",
+      "profitable"
+     ],
+     "answer": 1,
+     "explain": "The text says they make it checkable, not true.",
+     "explainAr": "النص بيقول إنها بتخليها قابلة للفحص مش صحيحة."
+    },
+    {
+     "q": "The weakness described in paragraph four is that review",
+     "options": [
+      "is too slow",
+      "favours familiar work over strange but correct work",
+      "costs too much",
+      "rewards famous authors"
+     ],
+     "answer": 1,
+     "explain": "Conservatism is named as the structural weakness.",
+     "explainAr": "المحافظة على المألوف هي الضعف الهيكلي."
+    },
+    {
+     "q": "The author's recommendation is to",
+     "options": [
+      "abolish review",
+      "describe review accurately",
+      "pay reviewers",
+      "publish everything"
+     ],
+     "answer": 1,
+     "explain": "The closing paragraph asks for accuracy, not abolition.",
+     "explainAr": "الفقرة الأخيرة بتطلب وصف دقيق مش إلغاء."
+    }
+   ],
+   "words": 438
+  },
+  {
+   "id": "c1-cleft",
+   "title": "The Sentence That Changed the Verdict",
+   "summary": "A short study of how a single clause, moved to the front of a sentence, can carry a whole argument.",
+   "minutes": 4,
+   "accent": "British",
+   "paragraphs": [
+    "Consider two versions of the same fact. Version one: the committee rejected the proposal because the cost was unclear. Version two: it was the cost that the committee could not accept. The facts are identical. The emphasis is not. In the first, the cost is one reason among several. In the second, the cost is the reason, and everything else is background.",
+    "Writers use this device, called a cleft sentence, when they need to correct an assumption their reader already holds. If the reader believes the proposal failed because of its scope, then the plain sentence leaves the misunderstanding intact, while the cleft sentence pushes it aside. It is a tool for repair rather than for information: you use it when something has already gone wrong in the reader's mind.",
+    "The same device appears in public argument constantly, and it is worth learning to hear it. When a minister says that what matters is not the delay but the decision, the sentence is doing two jobs at once. It is asserting a priority, and it is quietly removing the delay from the list of things that require an explanation. A reader who notices the structure can put the delay back on the list.",
+    "The device is not dishonest in itself. It becomes misleading only when the thing it demotes was the thing that mattered. A doctor who says that what she is worried about is not the fever but the breathing has used the structure well: she has ranked two real symptoms and told you which one to watch. The grammar is the same in both cases; the honesty lies in the ranking.",
+    "For a learner, the practical value is control. A writer who cannot use cleft sentences tends to emphasise by repetition or by adjectives, which reads as shouting. A writer who can use them can place the important element at the end of a sentence and let the grammar do the work. The rule is simple: decide what your reader currently believes, then decide whether you are adding to it or correcting it. If you are correcting, move the correction to the front."
+   ],
+   "questions": [
+    {
+     "q": "The two versions in the first paragraph differ in",
+     "options": [
+      "the facts they state",
+      "which element is emphasised",
+      "their length",
+      "their accuracy"
+     ],
+     "answer": 1,
+     "explain": "The text says the facts are identical and the emphasis is not.",
+     "explainAr": "النص بيقول الحقائق واحدة والتأكيد مختلف."
+    },
+    {
+     "q": "Cleft sentences are most useful when the writer needs to",
+     "options": [
+      "add new information",
+      "correct an assumption the reader already holds",
+      "shorten a sentence",
+      "avoid naming a subject"
+     ],
+     "answer": 1,
+     "explain": "The text calls it a tool for repair.",
+     "explainAr": "النص بيسميها أداة إصلاح لافتراض سابق."
+    },
+    {
+     "q": "In the minister's sentence, the structure also",
+     "options": [
+      "adds a fact",
+      "removes the delay from the list of things to explain",
+      "changes the subject",
+      "softens the tone"
+     ],
+     "answer": 1,
+     "explain": "The demoted element quietly leaves the agenda.",
+     "explainAr": "العنصر اللي اتصغّر بيخرج من قائمة اللي محتاج تفسير."
+    },
+    {
+     "q": "The doctor's example shows that the device",
+     "options": [
+      "is always manipulative",
+      "can be used honestly to rank real concerns",
+      "should be avoided in speech",
+      "only works in writing"
+     ],
+     "answer": 1,
+     "explain": "The text says the honesty lies in the ranking.",
+     "explainAr": "النص بيقول الأمانة في الترتيب نفسه."
+    },
+    {
+     "q": "The advice to learners is to",
+     "options": [
+      "use more adjectives",
+      "decide whether they are adding to or correcting a belief",
+      "avoid emphasis",
+      "write shorter sentences"
+     ],
+     "answer": 1,
+     "explain": "The closing rule is about adding versus correcting.",
+     "explainAr": "القاعدة الأخيرة عن الإضافة مقابل التصحيح."
+    }
+   ],
+   "words": 355
+  },
+  {
+   "id": "c1-insurance",
+   "title": "Why Insurance Fails the People Who Need It",
+   "summary": "A market that prices risk accurately will exclude the riskiest. That is not a flaw in insurance; it is the mechanism.",
+   "minutes": 5,
+   "accent": "American",
+   "paragraphs": [
+    "Insurance works by pooling. Many people pay a small amount so that the few who suffer a loss receive a large amount. The arrangement is stable only while the many believe their small payments are buying something real. Once they stop believing it, they leave, and the pool shrinks toward the people who know they will need it, at which point the price rises until the pool collapses.",
+    "This is not a hypothetical. It is the standard behaviour of a voluntary insurance market when prices are set by individual risk. The mechanism has a name, adverse selection, and it produces a result that most people find unjust: the person with a chronic illness pays the most for cover, and is therefore the most likely to be unable to buy it.",
+    "Insurers are not villains in this story. A company that charges everyone the same price while knowing who is expensive will attract the expensive and lose money, and a company that loses money stops insuring. The logic that excludes the sick is the same logic that keeps the scheme solvent. What follows is that the exclusion cannot be fixed inside the market. It has to be fixed by a rule that the market is not allowed to make: either everyone is in, or the price is not allowed to reflect individual risk, or the state pays for those the market will not take.",
+    "Most countries choose a mixture, and the mixture is where the argument lives. A mandate that everyone must buy cover keeps the pool wide, but it is regressive unless it is subsidised, because a fixed premium is a larger share of a small income. A rule that forbids pricing by health status keeps the sick insurable, but it raises the price for the young and healthy, some of whom then leave, which recreates the original problem more slowly.",
+    "The interesting question is therefore not whether insurance should be fair, which everyone agrees with, but which unfairness is acceptable. A system that lets the sick pay more is unfair in a visible way, and it is cheap. A system that spreads the cost is fairer, and it requires either higher taxes or a mandate that people resent. There is no version in which nobody pays for the illness of strangers. There is only a choice about whether the payment is visible."
+   ],
+   "questions": [
+    {
+     "q": "The stability of a pool depends on",
+     "options": [
+      "low prices",
+      "many members believing their payments buy something real",
+      "government ownership",
+      "accurate risk pricing"
+     ],
+     "answer": 1,
+     "explain": "The first paragraph makes belief the condition of stability.",
+     "explainAr": "الفقرة الأولى بتجعل الثقة شرط الاستقرار."
+    },
+    {
+     "q": "Adverse selection produces a result that",
+     "options": [
+      "lowers prices for everyone",
+      "prices out the people who most need cover",
+      "increases profits",
+      "removes the need for insurance"
+     ],
+     "answer": 1,
+     "explain": "The chronically ill pay most and are least able to buy.",
+     "explainAr": "أصحاب الأمراض المزمنة بيدفعوا أكتر وأقل قدرة على الشراء."
+    },
+    {
+     "q": "The author says insurers are not villains because",
+     "options": [
+      "they are regulated",
+      "the logic that excludes the sick is the logic that keeps the scheme solvent",
+      "they lose money",
+      "they are state-owned"
+     ],
+     "answer": 1,
+     "explain": "Solvency and exclusion come from the same logic.",
+     "explainAr": "الاستمرارية والاستبعاد من نفس المنطق."
+    },
+    {
+     "q": "A mandate that everyone buys cover is criticised as regressive because",
+     "options": [
+      "it is optional",
+      "a fixed premium is a larger share of a small income",
+      "it excludes the old",
+      "it raises taxes"
+     ],
+     "answer": 1,
+     "explain": "The text explains the burden falls harder on low incomes.",
+     "explainAr": "العبء بيقع أكتر على الدخل الأقل."
+    },
+    {
+     "q": "The author's conclusion is that the real choice is about",
+     "options": [
+      "whether insurance is fair",
+      "which unfairness is acceptable and how visible the payment is",
+      "whether the state should insure",
+      "how insurers set prices"
+     ],
+     "answer": 1,
+     "explain": "The last sentence frames it as a choice about visibility.",
+     "explainAr": "الجملة الأخيرة بتحوّلها لاختيار عن وضوح الدفع."
+    }
+   ],
+   "words": 393
+  },
+  {
+   "id": "c1-algorithm",
+   "title": "The Rule That Nobody Wrote",
+   "summary": "A school's timetable software began rejecting certain students. The cause took four months to find.",
+   "minutes": 5,
+   "accent": "British",
+   "paragraphs": [
+    "The software had one job: place students in classes that matched their subject choices, within the limits of rooms and teachers. It performed this job well for two years. In the third year, the deputy head noticed that a small group of students had been placed in a class that did not match any of their choices, and that the same group appeared again when the timetable was regenerated.",
+    "The obvious explanation was a data error, and the team spent three weeks looking for one. There was none. The students' records were correct; their choices were recorded properly; the rooms were available. The second explanation was a bug, and the supplier's engineers examined the code and found nothing that should have produced this pattern.",
+    "What had happened was subtler. The software resolved conflicts by a sequence of preference rules, and one of those rules said that a student who had changed courses twice should be placed at the lowest priority, on the assumption that such a student was likely to change again and that a late change was expensive to accommodate. The rule had been written by a committee, years earlier, to solve a real administrative problem. It was not in the manual. It had never been discussed with anyone who taught.",
+    "The rule was, in a narrow sense, rational. It minimised the number of changes the school would have to process. It also had an effect nobody had intended: the students it demoted were disproportionately those who had moved between schools, because a change of school often requires a change of course. The rule did not mention those students. It did not need to. It acted on a proxy, and the proxy carried the history of the students it was meant to serve.",
+    "The deputy head's response is worth recording, because it is unusual. She did not ask for the rule to be deleted, which would have recreated the administrative problem. She asked for it to be visible: printed on the timetable report, with the students it affected named, so that a human being would have to look at the list before it took effect. The list turned out to be short, and in most cases the placement could be corrected by a phone call. The rule stayed; the invisibility did not.",
+    "This is the ordinary shape of algorithmic harm. It rarely arrives as a dramatic decision. It arrives as a preference rule, written for a good reason, applied consistently, and never examined by the people whose lives it sorts. The remedy is not usually the removal of the rule. It is the restoration of the moment when somebody has to look."
+   ],
+   "questions": [
+    {
+     "q": "The pattern the deputy head noticed was that certain students",
+     "options": [
+      "were absent",
+      "were placed in a class matching none of their choices",
+      "had wrong records",
+      "left the school"
+     ],
+     "answer": 1,
+     "explain": "The mismatch repeated on regeneration.",
+     "explainAr": "عدم التطابق اتكرر مع إعادة توليد الجدول."
+    },
+    {
+     "q": "The cause turned out to be",
+     "options": [
+      "a data error",
+      "a software bug",
+      "a hidden preference rule about students who had changed courses",
+      "a shortage of rooms"
+     ],
+     "answer": 2,
+     "explain": "The rule was written by a committee and left out of the manual.",
+     "explainAr": "القاعدة كتبها لجنة ومكانتش في الدليل."
+    },
+    {
+     "q": "The rule affected students who had moved between schools because",
+     "options": [
+      "they were named in it",
+      "a change of school often brings a change of course, and the rule acted on that proxy",
+      "they had lower marks",
+      "the software preferred local students"
+     ],
+     "answer": 1,
+     "explain": "The rule acted on a proxy that carried that history.",
+     "explainAr": "القاعدة اشتغلت على بديل بيحمل التاريخ ده."
+    },
+    {
+     "q": "The deputy head's remedy was to",
+     "options": [
+      "delete the rule",
+      "make the rule visible and require a human review",
+      "change the software supplier",
+      "ignore the problem"
+     ],
+     "answer": 1,
+     "explain": "She asked for the rule to be printed and reviewed, not removed.",
+     "explainAr": "طلبت إظهار القاعدة ومراجعتها بشريًا مش حذفها."
+    },
+    {
+     "q": "The author's general conclusion is that algorithmic harm usually comes from",
+     "options": [
+      "deliberate bias",
+      "consistent application of unexamined rules",
+      "bad data",
+      "poor engineering"
+     ],
+     "answer": 1,
+     "explain": "The closing paragraph names preference rules never examined.",
+     "explainAr": "الفقرة الأخيرة بتسمي قواعد تفضيل محدش فحصها."
+    }
+   ],
+   "words": 443
+  },
+  {
+   "id": "c1-translation",
+   "title": "What Gets Lost, and What Gets Added",
+   "summary": "A translator argues that the interesting problem is not loss but gain: what a translation puts into the text that was not there.",
+   "minutes": 4,
+   "accent": "American",
+   "paragraphs": [
+    "Translation is usually discussed in terms of loss. Something in the original cannot survive the journey, and the translator's task is to decide what to sacrifice. This framing is intuitive and it is also incomplete, because translation adds as well as subtracts, and the additions are harder to notice precisely because they look like the original.",
+    "Consider a simple case. A language that marks formality in its pronouns forces the translator to decide, on every page, how two characters address each other. The original did not make that decision; the grammar made it for them. The translation must make it explicitly, and in doing so it commits to a relationship, a class position, a degree of intimacy, that the original left to the reader's ear. Nothing has been lost. Something has been decided.",
+    "The same thing happens with rhythm. A sentence in the original may be long because the language allows long sentences without strain. The translator who reproduces the length in a language that does not will produce something that reads as heavy or pretentious, and a reader will conclude that the original author wrote heavily. The translator has not mistranslated a word. They have mistranslated a style.",
+    "The professional response is not to avoid these decisions, which is impossible, but to make them consistently and to be able to say why. A translator who decides that a character is formal with her father must be formal with him on every page, and must be able to point to the evidence in the text that supports the choice. Consistency is what distinguishes a decision from an accident.",
+    "This is also why the best translations of poetry are usually made by poets who translate, rather than by translators who happen to be working on poetry. The decisions required are of a kind that a poet makes constantly and can defend; the decisions required of a translator working word by word are of a kind that nobody can defend, because they were never made deliberately.",
+    "For a reader, the practical consequence is a modest scepticism. When a translated novel feels effortless, someone made a hundred decisions that are invisible in the result. That is not a reason to distrust it. It is a reason to read the translator's name, which is printed on the title page for exactly this purpose and is usually the first thing a reviewer forgets."
+   ],
+   "questions": [
+    {
+     "q": "The author argues that the usual framing of translation is",
+     "options": [
+      "entirely wrong",
+      "incomplete because it ignores what translation adds",
+      "too technical",
+      "only relevant to poetry"
+     ],
+     "answer": 1,
+     "explain": "The text says the framing is intuitive but incomplete.",
+     "explainAr": "النص بيقول الإطار بديهي لكن ناقص."
+    },
+    {
+     "q": "The pronoun example shows that a translation may have to",
+     "options": [
+      "remove information",
+      "make explicit a relationship the original left implicit",
+      "change the plot",
+      "shorten sentences"
+     ],
+     "answer": 1,
+     "explain": "The translator must commit to a relationship the grammar left open.",
+     "explainAr": "المترجم لازم يحدد علاقة سابتها القواعد مفتوحة."
+    },
+    {
+     "q": "Reproducing a long sentence in a language that does not allow it results in",
+     "options": [
+      "a mistranslated word",
+      "a mistranslated style",
+      "a shorter text",
+      "a clearer meaning"
+     ],
+     "answer": 1,
+     "explain": "The text calls this mistranslating a style.",
+     "explainAr": "النص بيسمي ده ترجمة خاطئة للأسلوب."
+    },
+    {
+     "q": "What distinguishes a decision from an accident, according to the author?",
+     "options": [
+      "Speed",
+      "Consistency and the ability to justify it",
+      "The publisher's approval",
+      "The length of the text"
+     ],
+     "answer": 1,
+     "explain": "Consistency plus defensibility is the test given.",
+     "explainAr": "الثبات والقدرة على التبرير هو المعيار."
+    },
+    {
+     "q": "The advice to readers is to",
+     "options": [
+      "avoid translated novels",
+      "read the translator's name and keep a modest scepticism",
+      "compare every translation",
+      "learn the source language"
+     ],
+     "answer": 1,
+     "explain": "The closing paragraph asks for scepticism and attention to the translator.",
+     "explainAr": "الفقرة الأخيرة بتطلب تحفظ بسيط والتفات لاسم المترجم."
+    }
+   ],
+   "words": 398
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "level": "c1",
+ "noteEn": "Correction here is done on your device: it checks spelling against the course dictionary, capital letters, punctuation, sentence length and repeated words. An AI writing corrector is not connected, so we do not pretend to give one.",
+ "noteAr": "التصحيح هنا بيحصل على جهازك: بيتأكد من الإملاء من قاموس الكورس، والحروف الكبيرة، والعلامات، وطول الجمل، وتكرار الكلمات. مصحح كتابة بالذكاء الاصطناعي مش متوصل، فإحنا مش بندّعي إننا بنقدمه.",
+ "tasks": [
+  {
+   "id": "c1-abstract-essay",
+   "title": "An abstract for a study",
+   "titleAr": "ملخص لدراسة",
+   "promptEn": "Write about 200 words: an abstract for a study on whether remote work changes promotion rates. Include aim, method, finding, limitation.",
+   "promptAr": "اكتب حوالي ٢٠٠ كلمة: ملخص لدراسة عن هل الشغل عن بعد بيغيّر فرص الترقية. اشمل الهدف والطريقة والنتيجة والحدود.",
+   "minWords": 180,
+   "checklistEn": [
+    "One sentence of aim",
+    "Method in two sentences",
+    "Finding stated with a hedge",
+    "One honest limitation",
+    "No claims beyond the data"
+   ],
+   "checklistAr": [
+    "جملة هدف",
+    "الطريقة في جملتين",
+    "النتيجة مع hedge",
+    "حد صادق واحد",
+    "بدون ادعاءات تفوق البيانات"
+   ],
+   "model": "This study examines whether remote work affects promotion rates among professional staff. We use personnel records from four firms covering 2018 to 2023, comparing promotion rates for staff who worked remotely at least three days a week with those who did not, controlling for grade, tenure and appraisal score.\n\nStaff working remotely three or more days a week were promoted at a rate approximately eighteen per cent lower than comparable colleagues, a difference that widened with seniority. The effect was not explained by appraisal scores, which were similar across both groups.\n\nThe findings suggest that visibility, rather than performance, may account for part of the gap, though the data cannot establish the mechanism. The main limitation is that remote work was self-selected: staff who chose it may differ in ways the records do not capture. We therefore report an association, not a causal effect."
+  },
+  {
+   "id": "c1-evaluate",
+   "title": "An evaluation of a claim",
+   "titleAr": "تقييم ادعاء",
+   "promptEn": "Write about 200 words: a company claims its app improves concentration in children. Evaluate the claim as a careful reader would.",
+   "promptAr": "اكتب حوالي ٢٠٠ كلمة: شركة بتقول إن تطبيقها بيحسّن التركيز عند الأطفال. قيّم الادعاء كقارئ دقيق.",
+   "minWords": 180,
+   "checklistEn": [
+    "States what would count as evidence",
+    "Identifies at least two weaknesses in the claim",
+    "Uses hedging language",
+    "Distinguishes correlation from cause",
+    "Ends with what the reader should conclude"
+   ],
+   "checklistAr": [
+    "توضح إيه اللي يعتبر دليل",
+    "تحدد ضعفين على الأقل في الادعاء",
+    "تستخدم لغة التحفظ",
+    "تفرق بين الارتباط والسببية",
+    "تنتهي بما المفروض يستنتجه القارئ"
+   ],
+   "model": "The claim is that the app improves concentration in children. To be credible it would need, at minimum, a comparison group, a measure of concentration taken before and after use, and a period long enough to rule out novelty. The published summary offers none of these in detail.\n\nThe first weakness is selection. The trial appears to have recruited families who had already downloaded the app, a group likely to be more motivated than the general population. The second is measurement: concentration is reported by parents, who know whether their child is in the treatment group, and parental judgement is exactly the measure most likely to be influenced by expectation.\n\nA third weakness is the absence of any stated duration. Concentration gains from a new activity tend to fade within weeks. The claim may be true of the first month and false of the sixth.\n\nThe reader should conclude that the app may help some children and that the evidence is not yet strong enough to say so. That is a smaller conclusion than the advertisement, and a more useful one."
+  },
+  {
+   "id": "c1-report-recommend",
+   "title": "A report with recommendations",
+   "titleAr": "تقرير بتوصيات",
+   "promptEn": "Write about 220 words to a director: your department's turnover is rising. Set out what the data shows, two explanations, and two recommendations with costs.",
+   "promptAr": "اكتب حوالي ٢٢٠ كلمة لمدير: معدل ترك الموظفين في قسمك بيزيد. اعرض اللي البيانات بتقوله، وتفسيرين، وتوصيتين بتكاليفهم.",
+   "minWords": 190,
+   "checklistEn": [
+    "Numbers in the first paragraph",
+    "Two plausible explanations, not one",
+    "Nominalisation used sparingly and clearly",
+    "Two recommendations with a cost each",
+    "A decision requested from the reader"
+   ],
+   "checklistAr": [
+    "أرقام في الفقرة الأولى",
+    "تفسيرين محتملين مش واحد",
+    "استخدام معتدل وواضح للأسماء",
+    "توصيتين لكل واحدة تكلفة",
+    "طلب قرار من القارئ"
+   ],
+   "model": "Turnover in the department rose from eleven per cent to nineteen per cent over eighteen months, with the largest increase among staff in their second and third years. Exit interviews point to two causes rather than one.\n\nThe first is workload. Average case volume per officer increased by a third after the merger, while headcount stayed flat. The second is progression: the department has not promoted anyone below manager level in two years, and staff who leave often mention that they could not see the next step. These are separate problems and they need separate remedies; a single retention bonus would address neither.\n\nI recommend two changes. First, restore two posts, at a cost of roughly the amount we currently spend on agency cover, which would bring case volume back to its 2023 level. Second, publish a progression framework this quarter, with named criteria, which costs staff time and nothing else.\n\nThe decision I need is on the two posts. The framework can proceed without it, but it will not hold people whose workload is the reason they are leaving."
+  },
+  {
+   "id": "c1-critical-review",
+   "title": "A critical review of an argument",
+   "titleAr": "مراجعة نقدية لحجة",
+   "promptEn": "Write about 200 words reviewing an argument you have read or heard: state its central claim, its strongest point, its weakest point, and your verdict.",
+   "promptAr": "اكتب حوالي ٢٠٠ كلمة تراجع فيها حجة قريتها أو سمعتها: اذكر ادعاها الأساسي، وأقوى نقطة فيها، وأضعف نقطة، وحكمك.",
+   "minWords": 180,
+   "checklistEn": [
+    "The claim stated fairly, in your own words",
+    "The strongest point given properly",
+    "The weakest point identified with a reason",
+    "A verdict that is neither total acceptance nor total rejection",
+    "At least one cleft or nominalised structure"
+   ],
+   "checklistAr": [
+    "الادعاء مذكور بعدل بكلماتك",
+    "أقوى نقطة معروضة بإنصاف",
+    "أضعف نقطة بسبب واضح",
+    "حكم بين القبول والرفض الكامل",
+    "استخدام جملة مشقوقة أو اسم مرة على الأقل"
+   ],
+   "model": "The argument, in short, is that cities should stop building new roads because new roads fill up with traffic. The claim is not that roads are useless; it is that building them does not reduce congestion, and the money would do more elsewhere.\n\nIts strongest point is the evidence. The pattern has been observed in enough cities, over enough decades, that it cannot be dismissed as coincidence. Where capacity is added, journeys lengthen until the new space is full, and the mechanism is not mysterious: a faster route attracts drivers who previously stayed home.\n\nIts weakest point is the leap from that finding to a general rule. The same evidence is consistent with a narrower conclusion: new capacity in a congested network is absorbed, while new capacity that connects a badly served area may still shorten journeys for people who had no alternative. The argument treats all roads as one category, and the category is doing work that the evidence does not support.\n\nMy verdict is that the argument is broadly right and overgeneralised. What is defensible is that road building is a poor instrument for reducing congestion. What is not established is that it is a poor instrument for everything."
+  }
+ ]
+}

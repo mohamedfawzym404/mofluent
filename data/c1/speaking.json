@@ -1,0 +1,127 @@
+{
+ "level": "c1",
+ "noteEn": "Pronunciation scoring needs a speech-analysis service, which is not connected yet. Recording and playback work; the score does not exist, so we do not show a number.",
+ "noteAr": "تقييم النطق محتاج خدمة تحليل صوت، وهي مش متوصلة لسه. التسجيل والتشغيل شغالين؛ لكن التقييم مش موجود، فإحنا مش بنعرض رقم وهمي.",
+ "sets": [
+  {
+   "id": "c1-abstract",
+   "title": "Say it precisely",
+   "titleAr": "قولها بدقة",
+   "type": "repeat",
+   "introEn": "These sentences carry a claim and a limit on that claim. Keep the limit audible: tend to, to some extent, unless.",
+   "introAr": "الجمل دي فيها ادعاء وحد للادعاء. خلّي الحد مسموع: tend to و to some extent و unless.",
+   "items": [
+    {
+     "en": "The evidence suggests a link, although it does not establish a cause.",
+     "ar": "الدليل بيشير لوجود صلة، رغم إنه مش بيثبت سببية.",
+     "note": "Slow slightly on although."
+    },
+    {
+     "en": "In so far as the data is reliable, the trend is upward.",
+     "ar": "بقدر ما البيانات موثوقة، الاتجاه صاعد.",
+     "note": "in so far as is one phrase."
+    },
+    {
+     "en": "It is not the cost that worries me but the timing.",
+     "ar": "اللي قلقني مش التكلفة، لكن التوقيت.",
+     "note": "Stress cost and timing."
+    },
+    {
+     "en": "Had the review been earlier, the error would have been caught.",
+     "ar": "لو المراجعة كانت أبدر، الغلطة كانت اتلقطت.",
+     "note": "Had the review: fast inversion."
+    },
+    {
+     "en": "What the report leaves out is who approved the change.",
+     "ar": "اللي التقرير سايبه بره هو مين وافق على التغيير.",
+     "note": "Pause after out."
+    },
+    {
+     "en": "The policy is defensible only provided that the funding is secure.",
+     "ar": "السياسة ممكن الدفاع عنها بس بشرط إن التمويل مضمون.",
+     "note": "Stress provided that."
+    }
+   ]
+  },
+  {
+   "id": "c1-case",
+   "title": "Present a case in ninety seconds",
+   "titleAr": "اعرض حجة في تسعين ثانية",
+   "type": "prompt",
+   "introEn": "One claim, one piece of evidence, one limitation, one conclusion. Time yourself.",
+   "introAr": "ادعاء واحد، دليل واحد، حد واحد، ونتيجة. قيس وقتك.",
+   "items": [
+    {
+     "en": "Argue that a rule you dislike is nevertheless justified.",
+     "ar": "جادل إن قاعدة مش بتحبها مع ذلك مبررة.",
+     "note": "Concede the strongest point first."
+    },
+    {
+     "en": "Explain a decision you made that turned out wrong, without excusing it.",
+     "ar": "اشرح قرار خدته وطلع غلط، من غير ما تبرره.",
+     "note": "Use had I known, I would have."
+    },
+    {
+     "en": "Present the case against your own opinion on a public issue.",
+     "ar": "اعرض الحجة ضد رأيك في موضوع عام.",
+     "note": "No irony; argue it properly."
+    },
+    {
+     "en": "Summarise a long report for someone who has two minutes.",
+     "ar": "لخّص تقرير طويل لحد عنده دقيقتين.",
+     "note": "What it found, what it did not, what follows."
+    },
+    {
+     "en": "Explain why a good idea failed in practice.",
+     "ar": "اشرح ليه فكرة كويسة فشلت في التطبيق.",
+     "note": "Name the mechanism, not the people."
+    },
+    {
+     "en": "Describe a trade-off where both options cost something real.",
+     "ar": "اوصف مقايضة في كل خيار فيها تكلفة حقيقية.",
+     "note": "Use whereas and despite."
+    }
+   ]
+  },
+  {
+   "id": "c1-discussion",
+   "title": "Hold your ground in discussion",
+   "titleAr": "اثبت في النقاش",
+   "type": "prompt",
+   "introEn": "Two minutes each. Disagree without repeating yourself, and concede one point that is genuinely fair.",
+   "introAr": "دقيقتين لكل موضوع. اختلف من غير تكرار، واعترف بنقطة واحدة عادلة فعلاً.",
+   "items": [
+    {
+     "en": "A colleague says the data proves the policy works. Respond.",
+     "ar": "زميلك بيقول البيانات بتثبت إن السياسة ناجحة. رد.",
+     "note": "Separate suggest from prove."
+    },
+    {
+     "en": "Someone argues that privacy is a luxury for people with nothing to hide.",
+     "ar": "حد بيقول إن الخصوصية رفاهية لناس معندهاش حاجة تخبيها.",
+     "note": "Answer the strongest version."
+    },
+    {
+     "en": "Defend a decision your team made that outsiders criticised.",
+     "ar": "دافع عن قرار أخده فريقك وانتقده ناس من بره.",
+     "note": "Give the constraint you were under."
+    },
+    {
+     "en": "Explain a technical idea to someone who will not admit they do not follow.",
+     "ar": "اشرح فكرة تقنية لحد مش معترف إنه مش فاهم.",
+     "note": "One analogy, then stop."
+    },
+    {
+     "en": "You are asked to justify a budget you did not set. What do you say?",
+     "ar": "اتطلب منك تبرر ميزانية مش أنت اللي حددتها. هتقول إيه؟",
+     "note": "Be clear about what you can and cannot defend."
+    },
+    {
+     "en": "Close a meeting where two people disagree and neither will move.",
+     "ar": "اقفل اجتماع فيه اتنين مختلفين ومحدش بيتنازل.",
+     "note": "Name the disagreement precisely."
+    }
+   ]
+  }
+ ]
+}
