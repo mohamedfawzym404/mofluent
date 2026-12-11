@@ -1,0 +1,1013 @@
+{
+ "level": "b2",
+ "lessons": [
+  {
+   "id": "third-mixed-conditionals",
+   "title": "Third and mixed conditionals: the past that did not happen",
+   "titleAr": "الشرط الثالث والمختلط: الماضي اللي ماحصلش",
+   "summary": "Regret and hindsight: if + past perfect, would have + past participle, and the mixed forms.",
+   "explainAr": "الشرط الثالث بيتكلم عن ماضي مستحيل تغييره: if + had + التصريف التالت، والنتيجة would have + التصريف التالت. بنستخدمه للندم أو لتحليل قرار قديم. الشرط المختلط بيخلط الزمنين: ماضي في الشرط ونتيجة في الحاضر (If I had studied medicine, I would be a doctor now)، أو حاضر في الشرط ونتيجة في الماضي (If I were more organised, I would have finished yesterday).",
+   "rules": [
+    {
+     "en": "Third: If I had known, I would have called.",
+     "ar": "التالت: if + had + p.p.، والنتيجة would have + p.p."
+    },
+    {
+     "en": "Past condition, present result: If I had taken that job, I would live in Dubai now.",
+     "ar": "شرط ماضي ونتيجة حاضرة."
+    },
+    {
+     "en": "Present condition, past result: If she were less careful, she would have made a mistake.",
+     "ar": "شرط حاضر ونتيجة ماضية."
+    },
+    {
+     "en": "could have / might have in the result: We could have won.",
+     "ar": "could have و might have في النتيجة."
+    },
+    {
+     "en": "Never would have in the if-clause.",
+     "ar": "ممنوع would have بعد if."
+    }
+   ],
+   "examples": [
+    {
+     "en": "If we had left earlier, we would not have missed the train.",
+     "ar": "لو كنا مشينا بدري، ماكنا فوتنا القطر."
+    },
+    {
+     "en": "If I had not moved abroad, I would still be working in Cairo.",
+     "ar": "لو مكنتش سافرت، كنت لسه بشتغل في القاهرة."
+    },
+    {
+     "en": "They might have won if the referee had seen the foul.",
+     "ar": "كان ممكن يفوزوا لو الحكم شاف الخطأ."
+    },
+    {
+     "en": "If he were more patient, he would not have resigned.",
+     "ar": "لو كان أصبر، ماكانش استقال."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "If I would have known, I would have called.",
+     "right": "If I had known, I would have called.",
+     "whyAr": "بعد if بنستخدم had، مش would have."
+    },
+    {
+     "wrong": "If we had left earlier, we would not miss the train.",
+     "right": "If we had left earlier, we would not have missed the train.",
+     "whyAr": "النتيجة الماضية محتاجة would have + p.p."
+    },
+    {
+     "wrong": "If I would have studied medicine, I would be a doctor now.",
+     "right": "If I had studied medicine, I would be a doctor now.",
+     "whyAr": "في الحالة المختلطة الشرط الماضي بياخد had مش would have."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "If I ___ about the delay, I would have taken the earlier train.",
+     "options": [
+      "knew",
+      "had known",
+      "would know",
+      "have known"
+     ],
+     "answer": 1,
+     "explain": "Third conditional: if + had + past participle.",
+     "explainAr": "الشرط الثالث: if + had + التصريف التالت."
+    },
+    {
+     "q": "We would have finished on time if the data ___ arrived late.",
+     "options": [
+      "did not",
+      "had not",
+      "would not",
+      "has not"
+     ],
+     "answer": 1,
+     "explain": "Negative third conditional: had not arrived.",
+     "explainAr": "النفي في الشرط الثالث: had not arrived."
+    },
+    {
+     "q": "If she had taken that job, she ___ in Dubai now.",
+     "options": [
+      "would live",
+      "would have lived",
+      "lived",
+      "will live"
+     ],
+     "answer": 0,
+     "explain": "Mixed: past condition, present result.",
+     "explainAr": "مختلط: شرط ماضي ونتيجة حاضرة."
+    },
+    {
+     "q": "If he ___ more careful, he would not have lost the contract.",
+     "options": [
+      "was",
+      "were",
+      "had been",
+      "would be"
+     ],
+     "answer": 1,
+     "explain": "Mixed with 'were' for a present characteristic and a past result.",
+     "explainAr": "مختلط بـ were لوصف حاضر ونتيجة ماضية."
+    },
+    {
+     "q": "They ___ have won if the referee had seen the foul.",
+     "options": [
+      "might",
+      "will",
+      "would",
+      "must"
+     ],
+     "answer": 0,
+     "explain": "might have + past participle for a past possibility.",
+     "explainAr": "might have + التصريف التالت لاحتمال في الماضي."
+    }
+   ]
+  },
+  {
+   "id": "passive-advanced",
+   "title": "Passive with modals and perfect tenses",
+   "titleAr": "المبني للمجهول مع الأفعال الناقصة والأزمنة التامة",
+   "summary": "should have been, must be, is being, will have been: the passive across the whole tense system.",
+   "explainAr": "المبني للمجهول بيتغير حسب الزمن، والقاعدة الثابتة: be في الزمن الصح + التصريف التالت. مع الأفعال الناقصة بنقول must be done، should have been done، might be being discussed. في الأزمنة التامة: has been done، had been done، will have been done. ولو عايز تضيف الفاعل بنستخدم by في الآخر.",
+   "rules": [
+    {
+     "en": "Modal + be + p.p.: The form must be signed today.",
+     "ar": "ناقص + be + التصريف التالت."
+    },
+    {
+     "en": "Modal + have been + p.p.: The report should have been sent yesterday.",
+     "ar": "ناقص + have been + التصريف التالت للماضي."
+    },
+    {
+     "en": "Continuous passive: The road is being repaired.",
+     "ar": "المستمر: is being + p.p."
+    },
+    {
+     "en": "Perfect passive: The results have been published.",
+     "ar": "التام: has/have been + p.p."
+    },
+    {
+     "en": "Future perfect passive: By June the work will have been completed.",
+     "ar": "المستقبل التام: will have been + p.p."
+    }
+   ],
+   "examples": [
+    {
+     "en": "All applications must be submitted online.",
+     "ar": "كل الطلبات لازم تتقدم أونلاين."
+    },
+    {
+     "en": "The mistake could have been avoided.",
+     "ar": "كان ممكن نتجنب الغلطة."
+    },
+    {
+     "en": "The building is being cleaned this week.",
+     "ar": "المبنى بيتنضف الأسبوع ده."
+    },
+    {
+     "en": "By Friday the decision will have been taken.",
+     "ar": "قبل الجمعة هيبقى القرار اتاخد."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "The form must signed today.",
+     "right": "The form must be signed today.",
+     "whyAr": "المبني للمجهول محتاج be مع الناقص."
+    },
+    {
+     "wrong": "The report should have sent yesterday.",
+     "right": "The report should have been sent yesterday.",
+     "whyAr": "لازم been قبل التصريف التالت."
+    },
+    {
+     "wrong": "The road is repairing.",
+     "right": "The road is being repaired.",
+     "whyAr": "المستمر المبني للمجهول: is being + p.p."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "All forms ___ submitted online.",
+     "options": [
+      "must be",
+      "must",
+      "must to be",
+      "are must"
+     ],
+     "answer": 0,
+     "explain": "Modal passive: must be + past participle.",
+     "explainAr": "ناقص مبني للمجهول: must be + التصريف التالت."
+    },
+    {
+     "q": "The invoice ___ sent last week, but nobody checked.",
+     "options": [
+      "should be",
+      "should have been",
+      "should been",
+      "should had been"
+     ],
+     "answer": 1,
+     "explain": "Past passive with a modal: should have been sent.",
+     "explainAr": "ماضي مبني للمجهول مع ناقص: should have been sent."
+    },
+    {
+     "q": "The bridge ___ repaired at the moment.",
+     "options": [
+      "is",
+      "is being",
+      "has being",
+      "is been"
+     ],
+     "answer": 1,
+     "explain": "Continuous passive: is being repaired.",
+     "explainAr": "مستمر مبني للمجهول: is being repaired."
+    },
+    {
+     "q": "By December the new system ___.",
+     "options": [
+      "will have been installed",
+      "will be installing",
+      "will have installed",
+      "will been installed"
+     ],
+     "answer": 0,
+     "explain": "Future perfect passive: will have been + p.p.",
+     "explainAr": "مستقبل تام مبني للمجهول: will have been + p.p."
+    },
+    {
+     "q": "The decision ___ by the committee last night.",
+     "options": [
+      "was taken",
+      "took",
+      "has took",
+      "is taken"
+     ],
+     "answer": 0,
+     "explain": "Past passive: was taken.",
+     "explainAr": "ماضي مبني للمجهول: was taken."
+    }
+   ]
+  },
+  {
+   "id": "reported-speech",
+   "title": "Reported speech: what people said",
+   "titleAr": "الكلام المنقول: الناس قالت إيه",
+   "summary": "Backshift, pronoun changes and the difference between say and tell.",
+   "explainAr": "لما تنقل كلام حد، الأفعال بترجع خطوة للوراء: المضارع البسيط يبقى ماضي، والماضي يبقى ماضي تام، و will يبقى would. الضمائر والأوقات بتتغير حسب المعنى (today → that day، tomorrow → the next day). say مش بياخد مفعول مباشر، لكن tell بياخد (told me). وفي السؤال بنحول الترتيب للجملة العادية ومن غير do.",
+   "rules": [
+    {
+     "en": "Present → past: 'I am tired' → He said he was tired.",
+     "ar": "المضارع يبقى ماضي."
+    },
+    {
+     "en": "Past → past perfect: 'I saw her' → He said he had seen her.",
+     "ar": "الماضي يبقى ماضي تام."
+    },
+    {
+     "en": "will → would, can → could, must → had to.",
+     "ar": "الأفعال الناقصة بتترجع."
+    },
+    {
+     "en": "Questions become statements: 'Where do you live?' → She asked where I lived.",
+     "ar": "السؤال يتحول لجملة عادية."
+    },
+    {
+     "en": "say + nothing, tell + person: He told me he was late.",
+     "ar": "tell بتحتاج مفعول شخص، say لأ."
+    }
+   ],
+   "examples": [
+    {
+     "en": "She said she had already handed in the essay.",
+     "ar": "قالت إنها سلّمت المقال خلاص."
+    },
+    {
+     "en": "He told me he would call the next day.",
+     "ar": "قاللي إنه هيتصل تاني يوم."
+    },
+    {
+     "en": "They asked if the office was open.",
+     "ar": "سألوا إذا كان المكتب فاتح."
+    },
+    {
+     "en": "The manager explained that the deadline had moved.",
+     "ar": "المدير وضّح إن آخر ميعاد اتأجل."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "She said me that she was busy.",
+     "right": "She told me that she was busy.",
+     "whyAr": "say مش بياخد مفعول شخص؛ بنستخدم tell."
+    },
+    {
+     "wrong": "He asked where did I live.",
+     "right": "He asked where I lived.",
+     "whyAr": "في السؤال المنقول مفيش do والترتيب عادي."
+    },
+    {
+     "wrong": "She said she will come tomorrow.",
+     "right": "She said she would come the next day.",
+     "whyAr": "will يبقى would، و tomorrow يبقى the next day."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "\"I am working late,\" she said. → She said she ___ late.",
+     "options": [
+      "is working",
+      "was working",
+      "has worked",
+      "would working"
+     ],
+     "answer": 1,
+     "explain": "Present continuous becomes past continuous.",
+     "explainAr": "المضارع المستمر يبقى ماضي مستمر."
+    },
+    {
+     "q": "\"I will send it,\" he told me. → He told me he ___ send it.",
+     "options": [
+      "will",
+      "would",
+      "was",
+      "had"
+     ],
+     "answer": 1,
+     "explain": "will becomes would.",
+     "explainAr": "will يبقى would."
+    },
+    {
+     "q": "\"Where do you work?\" she asked. → She asked where I ___.",
+     "options": [
+      "do work",
+      "did work",
+      "worked",
+      "was working"
+     ],
+     "answer": 2,
+     "explain": "Question order becomes statement order, and do disappears.",
+     "explainAr": "السؤال يبقى جملة عادية و do تختفي."
+    },
+    {
+     "q": "He ___ me that the meeting had been cancelled.",
+     "options": [
+      "said",
+      "told",
+      "asked",
+      "spoke"
+     ],
+     "answer": 1,
+     "explain": "tell + person.",
+     "explainAr": "tell بتيجي مع الشخص."
+    },
+    {
+     "q": "\"I saw her yesterday,\" he said. → He said he ___ her the day before.",
+     "options": [
+      "saw",
+      "has seen",
+      "had seen",
+      "would see"
+     ],
+     "answer": 2,
+     "explain": "Past simple becomes past perfect.",
+     "explainAr": "الماضي البسيط يبقى ماضي تام."
+    }
+   ]
+  },
+  {
+   "id": "inversion-emphasis",
+   "title": "Inversion for emphasis",
+   "titleAr": "التقديم والتأخير للتأكيد",
+   "summary": "Never have I..., Not only did she..., Rarely does he...: formal emphasis with a changed word order.",
+   "explainAr": "في الأسلوب الرسمي أو القوي، بنبدأ الجملة بكلمة نفي أو شبه نفي (Never, Rarely, Not only, Little, No sooner) وبنقلب ترتيب الفعل المساعد والفاعل، زي السؤال. لو مفيش فعل مساعد بنستخدم do/does/did. ده بيزود التأكيد وبيبان كتير في الكتابة الرسمية والخطابة.",
+   "rules": [
+    {
+     "en": "Never have I seen such a result.",
+     "ar": "Never + فعل مساعد + الفاعل."
+    },
+    {
+     "en": "Not only did she finish early, but she also helped others.",
+     "ar": "Not only + did + الفاعل + الفعل."
+    },
+    {
+     "en": "Rarely does he miss a deadline.",
+     "ar": "Rarely + does + الفاعل."
+    },
+    {
+     "en": "No sooner had we left than it started to rain.",
+     "ar": "بمجرد ما خرجنا، بدأت تمطر."
+    },
+    {
+     "en": "Hardly had I arrived when the phone rang.",
+     "ar": "لسه واصل بالكاد، والتليفون رن."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Never have I read a clearer explanation.",
+     "ar": "عمري ما قريت شرح أوضح من كده."
+    },
+    {
+     "en": "Not only did the plan fail, but it also cost twice as much.",
+     "ar": "الخطة مافشلتش بس، لكن كلفت الضعف كمان."
+    },
+    {
+     "en": "Rarely do we see such honesty in a report.",
+     "ar": "قليل ما بنشوف الصراحة دي في تقرير."
+    },
+    {
+     "en": "Little did he know that the meeting had been moved.",
+     "ar": "ماكانش يعرف إن الاجتماع اتأجل."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Never I have seen such a result.",
+     "right": "Never have I seen such a result.",
+     "whyAr": "بعد Never لازم نقلب الفعل المساعد والفاعل."
+    },
+    {
+     "wrong": "Not only she finished early, but she also helped.",
+     "right": "Not only did she finish early, but she also helped.",
+     "whyAr": "محتاجة did قبل الفاعل."
+    },
+    {
+     "wrong": "Rarely he misses a deadline.",
+     "right": "Rarely does he miss a deadline.",
+     "whyAr": "مع المضارع البسيط بنستخدم does."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "Never ___ such a difficult decision.",
+     "options": [
+      "I have faced",
+      "have I faced",
+      "I faced",
+      "did I have faced"
+     ],
+     "answer": 1,
+     "explain": "Inversion after Never: have I faced.",
+     "explainAr": "بعد Never بنقلب: have I faced."
+    },
+    {
+     "q": "Not only ___ the deadline, but she also improved the process.",
+     "options": [
+      "she met",
+      "did she meet",
+      "she did meet",
+      "met she"
+     ],
+     "answer": 1,
+     "explain": "Not only + did + subject + base verb.",
+     "explainAr": "Not only + did + الفاعل + الفعل."
+    },
+    {
+     "q": "Rarely ___ so many complaints in one week.",
+     "options": [
+      "we receive",
+      "do we receive",
+      "we do receive",
+      "receive we"
+     ],
+     "answer": 1,
+     "explain": "Rarely + do + subject + verb.",
+     "explainAr": "Rarely + do + الفاعل + الفعل."
+    },
+    {
+     "q": "Hardly ___ arrived when the meeting started.",
+     "options": [
+      "I had",
+      "had I",
+      "did I",
+      "I did"
+     ],
+     "answer": 1,
+     "explain": "Hardly had I arrived when...",
+     "explainAr": "بعد Hardly بنقلب الترتيب: Hardly had I arrived when."
+    },
+    {
+     "q": "Little ___ that the decision had already been made.",
+     "options": [
+      "he knew",
+      "did he know",
+      "he did know",
+      "knew he"
+     ],
+     "answer": 1,
+     "explain": "Little did he know.",
+     "explainAr": "بعد Little بنقلب الترتيب: Little did he know."
+    }
+   ]
+  },
+  {
+   "id": "wish-if-only",
+   "title": "wish and if only: the gap between now and what you want",
+   "titleAr": "wish و if only: الفرق بين اللي إحنا فيه واللي عايزينه",
+   "summary": "Three patterns for regret, present dissatisfaction and irritation.",
+   "explainAr": "wish و if only ليهم تلات أشكال: wish + الماضي البسيط للتحسر على حاضر مش عاجبنا (I wish I had more time)، wish + had + التصريف التالت للندم على الماضي (I wish I had studied)، wish + would للشكوى من سلوك حد تاني (I wish he would call). if only أقوى في التأكيد من wish. القاعدة المهمة: مش بنستخدم would بعد wish في الحالة الأولى.",
+   "rules": [
+    {
+     "en": "Present: I wish I knew the answer. (but I do not)",
+     "ar": "حاضر: wish + ماضي بسيط."
+    },
+    {
+     "en": "Past regret: I wish I had taken the job.",
+     "ar": "ندم على الماضي: wish + had + p.p."
+    },
+    {
+     "en": "Irritation: I wish you would stop shouting.",
+     "ar": "شكوى: wish + would."
+    },
+    {
+     "en": "were for all persons: I wish I were taller.",
+     "ar": "were مع كل الضمائر."
+    },
+    {
+     "en": "if only is stronger: If only I had known.",
+     "ar": "if only أقوى."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I wish I had more time to read.",
+     "ar": "ياريت كان عندي وقت أكتر أقرا."
+    },
+    {
+     "en": "I wish I had not said that.",
+     "ar": "ياريت مكنتش قلت كده."
+    },
+    {
+     "en": "If only we had booked earlier.",
+     "ar": "ياريت كنا حجزنا بدري."
+    },
+    {
+     "en": "I wish they would answer the phone.",
+     "ar": "ياريت يردوا على التليفون."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I wish I would have more time.",
+     "right": "I wish I had more time.",
+     "whyAr": "للحاضر بنستخدم الماضي البسيط، مش would have."
+    },
+    {
+     "wrong": "I wish I studied harder last year.",
+     "right": "I wish I had studied harder last year.",
+     "whyAr": "الندم على الماضي محتاج had + p.p."
+    },
+    {
+     "wrong": "I wish I was taller.",
+     "right": "I wish I were taller.",
+     "whyAr": "بعد wish بنستخدم were مع كل الضمائر."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "I wish I ___ more time to practise.",
+     "options": [
+      "have",
+      "had",
+      "would have",
+      "will have"
+     ],
+     "answer": 1,
+     "explain": "Present wish takes the past simple.",
+     "explainAr": "wish للحاضر بتاخد الماضي البسيط."
+    },
+    {
+     "q": "I wish I ___ that email. It caused a problem.",
+     "options": [
+      "did not send",
+      "had not sent",
+      "would not send",
+      "have not sent"
+     ],
+     "answer": 1,
+     "explain": "Past regret: had not + past participle.",
+     "explainAr": "ندم على الماضي: had not + p.p."
+    },
+    {
+     "q": "If only we ___ the earlier flight.",
+     "options": [
+      "took",
+      "had taken",
+      "would take",
+      "take"
+     ],
+     "answer": 1,
+     "explain": "Past regret with if only: had taken.",
+     "explainAr": "ندم على الماضي بـ if only: had taken."
+    },
+    {
+     "q": "I wish the neighbours ___ turn the music down.",
+     "options": [
+      "would",
+      "had",
+      "did",
+      "were"
+     ],
+     "answer": 0,
+     "explain": "Irritation with someone's behaviour: wish + would.",
+     "explainAr": "شكوى من سلوك حد: wish + would."
+    },
+    {
+     "q": "She wishes she ___ better at maths.",
+     "options": [
+      "is",
+      "was",
+      "were",
+      "would be"
+     ],
+     "answer": 2,
+     "explain": "After wish we use were for all persons.",
+     "explainAr": "بعد wish بنستخدم were مع كل الضمائر."
+    }
+   ]
+  },
+  {
+   "id": "linking-devices",
+   "title": "Linking devices for longer texts",
+   "titleAr": "أدوات الربط في النصوص الطويلة",
+   "summary": "however, whereas, despite, nevertheless: the connectors that carry an argument.",
+   "explainAr": "الروابط المتقدمة بتختلف في النوع: however و nevertheless ظرفية وبعدها فاصلة أو نقطة، whereas و although روابط بين جملتين، despite و in spite of بياخدوا اسم أو ing (مش جملة كاملة)، because of برضه بياخد اسم. الغلطة الشائعة: despite + جملة كاملة، و although + اسم.",
+   "rules": [
+    {
+     "en": "However, ... / Nevertheless, ... start a new sentence or clause.",
+     "ar": "however و nevertheless ظرفية."
+    },
+    {
+     "en": "whereas contrasts two facts in one sentence: A is cheap, whereas B is expensive.",
+     "ar": "whereas للمقابلة داخل جملة واحدة."
+    },
+    {
+     "en": "despite / in spite of + noun or -ing.",
+     "ar": "despite + اسم أو ing."
+    },
+    {
+     "en": "although / even though + full clause.",
+     "ar": "although + جملة كاملة."
+    },
+    {
+     "en": "because of + noun, because + clause.",
+     "ar": "because of + اسم، because + جملة."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The plan was cheap; however, it had serious risks.",
+     "ar": "الخطة كانت رخيصة؛ لكن كان فيها مخاطر جدية."
+    },
+    {
+     "en": "Sales rose in the north, whereas they fell in the south.",
+     "ar": "المبيعات زادت في الشمال، بينما قلت في الجنوب."
+    },
+    {
+     "en": "Despite the delay, we finished on time.",
+     "ar": "رغم التأخير، خلصنا في الوقت."
+    },
+    {
+     "en": "Even though the data was incomplete, the conclusion held.",
+     "ar": "رغم إن البيانات كانت ناقصة، الاستنتاج فضل صحيح."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Despite the weather was bad, we went out.",
+     "right": "Despite the bad weather, we went out.",
+     "whyAr": "despite بياخد اسم مش جملة كاملة."
+    },
+    {
+     "wrong": "Although the bad weather, we went out.",
+     "right": "Although the weather was bad, we went out.",
+     "whyAr": "although بتحتاج جملة كاملة."
+    },
+    {
+     "wrong": "However the price, people bought it.",
+     "right": "However, despite the price, people bought it.",
+     "whyAr": "however مش بتربط اسم؛ هي ظرف."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "___ the high cost, the project was approved.",
+     "options": [
+      "Despite",
+      "Although",
+      "However",
+      "Because"
+     ],
+     "answer": 0,
+     "explain": "Despite + noun phrase.",
+     "explainAr": "despite + اسم."
+    },
+    {
+     "q": "The north improved, ___ the south declined.",
+     "options": [
+      "however",
+      "whereas",
+      "despite",
+      "so"
+     ],
+     "answer": 1,
+     "explain": "Whereas contrasts two facts in one sentence.",
+     "explainAr": "whereas بتقابل بين حقيقتين في جملة واحدة."
+    },
+    {
+     "q": "The results were good; ___, the method was slow.",
+     "options": [
+      "although",
+      "however",
+      "despite",
+      "whereas"
+     ],
+     "answer": 1,
+     "explain": "However with a comma introduces a contrasting sentence.",
+     "explainAr": "however بفاصلة لبداية جملة مخالفة."
+    },
+    {
+     "q": "We cancelled the trip ___ the storm.",
+     "options": [
+      "because",
+      "because of",
+      "although",
+      "whereas"
+     ],
+     "answer": 1,
+     "explain": "Because of + noun.",
+     "explainAr": "because of + اسم."
+    },
+    {
+     "q": "___ she had prepared for weeks, she felt nervous.",
+     "options": [
+      "Despite",
+      "Even though",
+      "However",
+      "In spite of"
+     ],
+     "answer": 1,
+     "explain": "Even though + full clause.",
+     "explainAr": "even though + جملة كاملة."
+    }
+   ]
+  },
+  {
+   "id": "hedging",
+   "title": "Hedging: saying it without overclaiming",
+   "titleAr": "التلطيف: تقول الحاجة من غير مبالغة",
+   "summary": "may, tend to, it seems, arguably: how careful writers protect their claims.",
+   "explainAr": "في الكتابة الأكاديمية والمهنية، المبالغة بتضعف الحجة. الحل هو hedging: كلمات بتقلل قوة الادعاء زي may, might, tend to, appear to, suggest, it is likely that, arguably, to some extent. ده مش ضعف، ده دقة: بتقول اللي الدليل بيدعمه بالظبط. وبيبان كتير مع النتايج والأرقام.",
+   "rules": [
+    {
+     "en": "may / might instead of will: This may explain the difference.",
+     "ar": "may بدل will."
+    },
+    {
+     "en": "tend to for general patterns: Older users tend to read more slowly.",
+     "ar": "tend to للأنماط العامة."
+    },
+    {
+     "en": "appear / seem to: The data appears to support the theory.",
+     "ar": "appear to و seem to."
+    },
+    {
+     "en": "suggest rather than prove: The findings suggest a link.",
+     "ar": "suggest مش prove."
+    },
+    {
+     "en": "arguably / to some extent for opinion.",
+     "ar": "arguably و to some extent للرأي."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The results suggest that sleep quality may matter more than duration.",
+     "ar": "النتايج بتشير إن جودة النوم ممكن تكون أهم من مدته."
+    },
+    {
+     "en": "Small shops tend to recover more slowly after a recession.",
+     "ar": "المحلات الصغيرة عادةً بتتعافى أبطأ بعد الركود."
+    },
+    {
+     "en": "This is arguably the strongest evidence we have.",
+     "ar": "ده ممكن يكون أقوى دليل عندنا."
+    },
+    {
+     "en": "The cost appears to be higher than the original estimate.",
+     "ar": "التكلفة بتبان أعلى من التقدير الأصلي."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "The study proves that phones cause poor sleep.",
+     "right": "The study suggests that phones may affect sleep.",
+     "whyAr": "دراسة واحدة مش بتثبت سببية؛ suggest و may أدق."
+    },
+    {
+     "wrong": "All young people read less than older people.",
+     "right": "Young people tend to read less than older people.",
+     "whyAr": "tend to بتخلي الجملة صحيحة كتعميم مش كقاعدة مطلقة."
+    },
+    {
+     "wrong": "It is obviously the best solution.",
+     "right": "It is arguably the best solution available.",
+     "whyAr": "obviously مبالغة؛ arguably أدق."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "The findings ___ that the treatment may help.",
+     "options": [
+      "prove",
+      "suggest",
+      "insist",
+      "deny"
+     ],
+     "answer": 1,
+     "explain": "Careful writers say the findings suggest.",
+     "explainAr": "الكتابة الدقيقة بتقول النتايج بتشير مش بتثبت."
+    },
+    {
+     "q": "Older readers ___ to prefer paper books.",
+     "options": [
+      "tend",
+      "must",
+      "will",
+      "can"
+     ],
+     "answer": 0,
+     "explain": "Tend to describes a general pattern.",
+     "explainAr": "tend to بتوصف نمط عام."
+    },
+    {
+     "q": "The figures ___ to be lower than expected.",
+     "options": [
+      "appear",
+      "prove",
+      "insist",
+      "refuse"
+     ],
+     "answer": 0,
+     "explain": "Appear to hedges the claim.",
+     "explainAr": "appear to بتلطّف الادعاء."
+    },
+    {
+     "q": "This is ___ the most important factor.",
+     "options": [
+      "arguably",
+      "obviously",
+      "certainly",
+      "definitely"
+     ],
+     "answer": 0,
+     "explain": "Arguably signals a defensible opinion.",
+     "explainAr": "arguably بتدل على رأي قابل للدفاع عنه."
+    },
+    {
+     "q": "The cost ___ to be higher than the estimate.",
+     "options": [
+      "seems",
+      "proves",
+      "insists",
+      "denies"
+     ],
+     "answer": 0,
+     "explain": "Seems to hedges the statement.",
+     "explainAr": "seems to بتلطّف الجملة."
+    }
+   ]
+  },
+  {
+   "id": "participle-clauses",
+   "title": "Participle clauses: shorter, tighter sentences",
+   "titleAr": "جمل المشتقات: جمل أقصر وأكثر إحكامًا",
+   "summary": "Having finished the report, she left. Walking home, I saw him. One subject, two actions.",
+   "explainAr": "جمل المشتقات بتختصر جملتين ليهم نفس الفاعل في جملة واحدة أنيقة. -ing للفعل اللي بيحصل في نفس الوقت أو السبب، و having + p.p. للحاجة اللي خلصت الأول. past participle (written, built) بيستخدم في المبني للمجهول. الشرط الأساسي: الفاعل لازم يكون واحد، وإلا الجملة تبقى غلط ومضحكة.",
+   "rules": [
+    {
+     "en": "-ing for simultaneous actions: Walking home, I saw the accident.",
+     "ar": "ing لحاجة بتحصل في نفس الوقت."
+    },
+    {
+     "en": "having + p.p. for the earlier action: Having finished, she left.",
+     "ar": "having + p.p. للحاجة اللي خلصت الأول."
+    },
+    {
+     "en": "Past participle for passive meaning: Built in 1900, the bridge is still used.",
+     "ar": "التصريف التالت للمعنى المبني للمجهول."
+    },
+    {
+     "en": "Same subject required: the subject of both verbs must match.",
+     "ar": "الفاعل لازم يكون واحد."
+    },
+    {
+     "en": "Negative: Not knowing the answer, he said nothing.",
+     "ar": "النفي: Not + ing."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Having read the report, the manager called a meeting.",
+     "ar": "بعد ما قرا التقرير، المدير عمل اجتماع."
+    },
+    {
+     "en": "Feeling tired, she went to bed early.",
+     "ar": "لأنها كانت تعبانة، نامت بدري."
+    },
+    {
+     "en": "Written in 1920, the novel still sells well.",
+     "ar": "الرواية، المكتوبة سنة ١٩٢٠، لسه بتتباع كويس."
+    },
+    {
+     "en": "Not having a car, we took the bus.",
+     "ar": "بما إن مفيش عربية، أخدنا الأتوبيس."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Walking home, the rain started.",
+     "right": "Walking home, I got wet when the rain started.",
+     "whyAr": "الفاعل لازم يكون واحد؛ المطر مش بيمشي في الطريق."
+    },
+    {
+     "wrong": "Having finish the report, she left.",
+     "right": "Having finished the report, she left.",
+     "whyAr": "having + التصريف التالت."
+    },
+    {
+     "wrong": "Not know the answer, he said nothing.",
+     "right": "Not knowing the answer, he said nothing.",
+     "whyAr": "النفي بـ Not + ing."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "___ the report, she sent it to the client.",
+     "options": [
+      "Having finished",
+      "Have finished",
+      "Finished",
+      "Finishing to"
+     ],
+     "answer": 0,
+     "explain": "The earlier action takes having + past participle.",
+     "explainAr": "الحاجة اللي خلصت الأول: having + p.p."
+    },
+    {
+     "q": "___ home, I noticed the lights were off.",
+     "options": [
+      "Walked",
+      "Walking",
+      "To walk",
+      "Have walked"
+     ],
+     "answer": 1,
+     "explain": "Simultaneous action: Walking home.",
+     "explainAr": "حاجة في نفس الوقت: Walking home."
+    },
+    {
+     "q": "___ in 1890, the building is still in use.",
+     "options": [
+      "Building",
+      "Built",
+      "Having built",
+      "Build"
+     ],
+     "answer": 1,
+     "explain": "Passive meaning takes the past participle.",
+     "explainAr": "المعنى المبني للمجهول بياخد التصريف التالت."
+    },
+    {
+     "q": "___ the answer, he said nothing.",
+     "options": [
+      "Not knowing",
+      "Not know",
+      "No knowing",
+      "Not known"
+     ],
+     "answer": 0,
+     "explain": "Negative participle: Not knowing.",
+     "explainAr": "النفي: Not knowing."
+    },
+    {
+     "q": "___ for two hours, we finally reached the village.",
+     "options": [
+      "Driving",
+      "Driven",
+      "Having driven",
+      "Drive"
+     ],
+     "answer": 2,
+     "explain": "The driving finished before arriving: having driven.",
+     "explainAr": "السواقة خلصت قبل الوصول: having driven."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,537 @@
+{
+ "level": "b2",
+ "topics": [
+  {
+   "id": "argument",
+   "en": "Arguments & Evidence",
+   "ar": "الحجة والدليل"
+  },
+  {
+   "id": "workplace",
+   "en": "Workplace & Management",
+   "ar": "الشغل والإدارة"
+  },
+  {
+   "id": "society",
+   "en": "Society & Policy",
+   "ar": "المجتمع والسياسات"
+  },
+  {
+   "id": "research",
+   "en": "Research & Science",
+   "ar": "البحث والعلوم"
+  },
+  {
+   "id": "climate",
+   "en": "Climate & Resources",
+   "ar": "المناخ والموارد"
+  },
+  {
+   "id": "media",
+   "en": "Media & Persuasion",
+   "ar": "الإعلام والإقناع"
+  },
+  {
+   "id": "psychology",
+   "en": "Mind & Behaviour",
+   "ar": "العقل والسلوك"
+  },
+  {
+   "id": "education",
+   "en": "Education Systems",
+   "ar": "أنظمة التعليم"
+  },
+  {
+   "id": "health",
+   "en": "Health & Medicine",
+   "ar": "الصحة والطب"
+  },
+  {
+   "id": "business",
+   "en": "Business & Money",
+   "ar": "الأعمال والفلوس"
+  }
+ ],
+ "words": [
+  {
+   "word": "claim",
+   "type": "noun",
+   "ar": "ادّعاء / زعم",
+   "topic": "argument",
+   "example": "The claim that the app improves memory has never been tested.",
+   "exampleAr": "الادّعاء إن التطبيق بيحسّن الذاكرة عمره ما اتجرب."
+  },
+  {
+   "word": "counter-argument",
+   "type": "noun",
+   "ar": "حجة مضادة",
+   "topic": "argument",
+   "example": "The strongest counter-argument is that the cost is too high.",
+   "exampleAr": "أقوى حجة مضادة إن التكلفة عالية أوي."
+  },
+  {
+   "word": "concession",
+   "type": "noun",
+   "ar": "تنازل / إقرار بجزء من حق الطرف الآخر",
+   "topic": "argument",
+   "example": "He opened with a concession: the system does save time.",
+   "exampleAr": "بدأ بإقرار: النظام فعلًا بيوفر وقت."
+  },
+  {
+   "word": "stance",
+   "type": "noun",
+   "ar": "موقف",
+   "topic": "argument",
+   "example": "The paper takes a clear stance against the new law.",
+   "exampleAr": "الورقة بتاخد موقف واضح ضد القانون الجديد."
+  },
+  {
+   "word": "refute",
+   "type": "verb",
+   "ar": "يدحض",
+   "topic": "argument",
+   "example": "Nobody has managed to refute her main argument.",
+   "exampleAr": "محدش قدر يدحض حجتها الأساسية."
+  },
+  {
+   "word": "compelling",
+   "type": "adjective",
+   "ar": "مقنع بقوة",
+   "topic": "argument",
+   "example": "The evidence for the second theory is more compelling.",
+   "exampleAr": "الدليل على النظرية التانية أقوى في الإقناع."
+  },
+  {
+   "word": "negotiate",
+   "type": "verb",
+   "ar": "يتفاوض",
+   "topic": "workplace",
+   "example": "We negotiated a shorter contract with the supplier.",
+   "exampleAr": "تفاوضنا على عقد أقصر مع المورد."
+  },
+  {
+   "word": "delegate",
+   "type": "verb",
+   "ar": "يفوّض (يسلّم شغل لغيره)",
+   "topic": "workplace",
+   "example": "A good manager delegates the small decisions.",
+   "exampleAr": "المدير الشاطر بيفوّض القرارات الصغيرة."
+  },
+  {
+   "word": "appraisal",
+   "type": "noun",
+   "ar": "تقييم أداء",
+   "topic": "workplace",
+   "example": "My appraisal is in March, so I am collecting evidence now.",
+   "exampleAr": "تقييم أدائي في مارس، فبجمع أدلة دلوقتي."
+  },
+  {
+   "word": "workload",
+   "type": "noun",
+   "ar": "حجم الشغل",
+   "topic": "workplace",
+   "example": "Her workload doubled after two colleagues left.",
+   "exampleAr": "حجم شغلها اتضاعف بعد ما اتنين سابوا."
+  },
+  {
+   "word": "initiative",
+   "type": "noun",
+   "ar": "مبادرة / روح المبادرة",
+   "topic": "workplace",
+   "example": "He showed initiative by fixing the problem before anyone asked.",
+   "exampleAr": "بيّن روح مبادرة لما صلّح المشكلة قبل ما حد يطلب."
+  },
+  {
+   "word": "turnover",
+   "type": "noun",
+   "ar": "معدل ترك الموظفين للشغل",
+   "topic": "workplace",
+   "example": "Staff turnover fell after the pay review.",
+   "exampleAr": "معدل ترك الموظفين قل بعد مراجعة الرواتب."
+  },
+  {
+   "word": "inequality",
+   "type": "noun",
+   "ar": "عدم المساواة",
+   "topic": "society",
+   "example": "Income inequality widened during that decade.",
+   "exampleAr": "عدم المساواة في الدخل اتسع في العقد ده."
+  },
+  {
+   "word": "welfare",
+   "type": "noun",
+   "ar": "الرعاية الاجتماعية",
+   "topic": "society",
+   "example": "The welfare system supports families with low incomes.",
+   "exampleAr": "نظام الرعاية الاجتماعية بيدعم الأسر ذات الدخل المنخفض."
+  },
+  {
+   "word": "migration",
+   "type": "noun",
+   "ar": "الهجرة",
+   "topic": "society",
+   "example": "Migration from rural areas doubled in ten years.",
+   "exampleAr": "الهجرة من الريف اتضاعفت في عشر سنين."
+  },
+  {
+   "word": "policy",
+   "type": "noun",
+   "ar": "سياسة (عامة/رسمية)",
+   "topic": "society",
+   "example": "The new housing policy applies only to cities.",
+   "exampleAr": "سياسة الإسكان الجديدة بتنطبق على المدن بس."
+  },
+  {
+   "word": "tax",
+   "type": "noun",
+   "ar": "ضريبة",
+   "topic": "society",
+   "example": "The tax on empty flats was introduced last year.",
+   "exampleAr": "الضريبة على الشقق الفاضية اتطبقِت السنة اللي فاتت."
+  },
+  {
+   "word": "community",
+   "type": "noun",
+   "ar": "مجتمع محلي",
+   "topic": "society",
+   "example": "The library is run by the local community, not the council.",
+   "exampleAr": "المكتبة بيديرها المجتمع المحلي مش المجلس."
+  },
+  {
+   "word": "hypothesis",
+   "type": "noun",
+   "ar": "فرضية",
+   "topic": "research",
+   "example": "The hypothesis was tested on four hundred volunteers.",
+   "exampleAr": "الفرضية اتجربت على ٤٠٠ متطوع."
+  },
+  {
+   "word": "findings",
+   "type": "noun",
+   "ar": "نتائج البحث",
+   "topic": "research",
+   "example": "The findings were published after two years of analysis.",
+   "exampleAr": "نتائج البحث اتنشرت بعد سنتين تحليل."
+  },
+  {
+   "word": "sample",
+   "type": "noun",
+   "ar": "عينة",
+   "topic": "research",
+   "example": "The sample was too small to support such a strong conclusion.",
+   "exampleAr": "العينة كانت صغيرة أوي إنها تدعم استنتاج قوي زي ده."
+  },
+  {
+   "word": "innovation",
+   "type": "noun",
+   "ar": "ابتكار",
+   "topic": "research",
+   "example": "Most innovation comes from small teams, not big departments.",
+   "exampleAr": "أغلب الابتكار بييجي من فرق صغيرة مش أقسام كبيرة."
+  },
+  {
+   "word": "trial",
+   "type": "noun",
+   "ar": "تجربة (طبية/علمية)",
+   "topic": "research",
+   "example": "The drug passed its first clinical trial.",
+   "exampleAr": "الدوا عدّى أول تجربة سريرية."
+  },
+  {
+   "word": "peer review",
+   "type": "noun",
+   "ar": "مراجعة الأقران",
+   "topic": "research",
+   "example": "Peer review is slow, but it catches serious errors.",
+   "exampleAr": "مراجعة الأقران بطيئة، بس بتكشف أخطاء خطيرة."
+  },
+  {
+   "word": "emissions",
+   "type": "noun",
+   "ar": "الانبعاثات",
+   "topic": "climate",
+   "example": "Emissions from transport fell by nine per cent.",
+   "exampleAr": "الانبعاثات من النقل قلت ٩٪."
+  },
+  {
+   "word": "sustainable",
+   "type": "adjective",
+   "ar": "مستدام",
+   "topic": "climate",
+   "example": "The farm uses sustainable methods and no chemicals.",
+   "exampleAr": "المزرعة بتستخدم طرق مستدامة ومن غير كيماويات."
+  },
+  {
+   "word": "biodiversity",
+   "type": "noun",
+   "ar": "التنوع البيولوجي",
+   "topic": "climate",
+   "example": "The lake is protected because of its biodiversity.",
+   "exampleAr": "البحيرة محمية بسبب تنوعها البيولوجي."
+  },
+  {
+   "word": "drought",
+   "type": "noun",
+   "ar": "جفاف",
+   "topic": "climate",
+   "example": "A three-year drought forced farmers to leave the land.",
+   "exampleAr": "جفاف تلات سنين أجبر الفلاحين يسيبوا الأرض."
+  },
+  {
+   "word": "adapt",
+   "type": "verb",
+   "ar": "يتكيّف",
+   "topic": "climate",
+   "example": "Cities must adapt before the heat becomes dangerous.",
+   "exampleAr": "المدن لازم تتكيّف قبل ما الحر يبقى خطر."
+  },
+  {
+   "word": "carbon footprint",
+   "type": "noun",
+   "ar": "البصمة الكربونية",
+   "topic": "climate",
+   "example": "Flying twice a year doubles my carbon footprint.",
+   "exampleAr": "السفر بالطيارة مرتين في السنة بيضاعف بصمتي الكربونية."
+  },
+  {
+   "word": "nuance",
+   "type": "noun",
+   "ar": "فرق دقيق في المعنى",
+   "topic": "media",
+   "example": "The summary lost all the nuance of the original argument.",
+   "exampleAr": "الملخص ضيّع كل الفروق الدقيقة في الحجة الأصلية."
+  },
+  {
+   "word": "framing",
+   "type": "noun",
+   "ar": "طريقة طرح الموضوع",
+   "topic": "media",
+   "example": "The framing of the story made the decision look easy.",
+   "exampleAr": "طريقة طرح القصة خلّت القرار يبان سهل."
+  },
+  {
+   "word": "rhetoric",
+   "type": "noun",
+   "ar": "خطابة / كلام بلاغي",
+   "topic": "media",
+   "example": "Behind the rhetoric there was no actual plan.",
+   "exampleAr": "ورا الكلام البلاغي مكانش فيه خطة حقيقية."
+  },
+  {
+   "word": "misinformation",
+   "type": "noun",
+   "ar": "معلومات مضللة",
+   "topic": "media",
+   "example": "Misinformation spreads faster than corrections.",
+   "exampleAr": "المعلومات المضللة بتنتشر أسرع من التصحيح."
+  },
+  {
+   "word": "scrutiny",
+   "type": "noun",
+   "ar": "تدقيق / فحص دقيق",
+   "topic": "media",
+   "example": "The figures did not survive close scrutiny.",
+   "exampleAr": "الأرقام ماتحملتش التدقيق الدقيق."
+  },
+  {
+   "word": "outlet",
+   "type": "noun",
+   "ar": "وسيلة إعلامية",
+   "topic": "media",
+   "example": "No major outlet reported the story for three days.",
+   "exampleAr": "مفيش وسيلة إعلامية كبيرة نشرت الخبر تلات أيام."
+  },
+  {
+   "word": "assumption",
+   "type": "noun",
+   "ar": "افتراض",
+   "topic": "psychology",
+   "example": "The whole study rests on one questionable assumption.",
+   "exampleAr": "الدراسة كلها مبنية على افتراض مشكوك فيه."
+  },
+  {
+   "word": "resilience",
+   "type": "noun",
+   "ar": "مرونة نفسية / قدرة على التعافي",
+   "topic": "psychology",
+   "example": "Resilience is built slowly, through small difficulties.",
+   "exampleAr": "المرونة النفسية بتتبني بالراحة، من صعوبات صغيرة."
+  },
+  {
+   "word": "motivation",
+   "type": "noun",
+   "ar": "دافع / حماس",
+   "topic": "psychology",
+   "example": "Motivation follows progress more often than it causes it.",
+   "exampleAr": "الحماس بييجي بعد التقدم أكتر ما هو بيسببه."
+  },
+  {
+   "word": "self-esteem",
+   "type": "noun",
+   "ar": "تقدير الذات",
+   "topic": "psychology",
+   "example": "Praising effort protects self-esteem better than praising talent.",
+   "exampleAr": "مدح المجهود بيحمي تقدير الذات أكتر من مدح الموهبة."
+  },
+  {
+   "word": "cognitive",
+   "type": "adjective",
+   "ar": "معرفي (خاص بالتفكير)",
+   "topic": "psychology",
+   "example": "Sleep loss has a measurable cognitive cost.",
+   "exampleAr": "قلة النوم ليها تمن معرفي قابل للقياس."
+  },
+  {
+   "word": "coping",
+   "type": "adjective",
+   "ar": "خاص بالتعامل مع الضغط",
+   "topic": "psychology",
+   "example": "Her coping strategies were simple: walking and talking.",
+   "exampleAr": "استراتيجياتها للتعامل مع الضغط كانت بسيطة: المشي والكلام."
+  },
+  {
+   "word": "curriculum",
+   "type": "noun",
+   "ar": "المنهج الدراسي",
+   "topic": "education",
+   "example": "The curriculum was rewritten to include financial skills.",
+   "exampleAr": "المنهج اتكتب من جديد عشان يشمل مهارات مالية."
+  },
+  {
+   "word": "literacy",
+   "type": "noun",
+   "ar": "القدرة على القراءة والكتابة",
+   "topic": "education",
+   "example": "Adult literacy improved sharply after the evening classes began.",
+   "exampleAr": "محو الأمية للكبار اتحسن بسرعة بعد ما بدأت الحصص المسائية."
+  },
+  {
+   "word": "vocational",
+   "type": "adjective",
+   "ar": "مهني (تعليم)",
+   "topic": "education",
+   "example": "Vocational training leads to work faster than many degrees.",
+   "exampleAr": "التدريب المهني بيوصل لشغل أسرع من شهادات كتير."
+  },
+  {
+   "word": "apprenticeship",
+   "type": "noun",
+   "ar": "تلمذة مهنية",
+   "topic": "education",
+   "example": "He finished an apprenticeship and now runs the workshop.",
+   "exampleAr": "خلص تلمذة مهنية ودلوقتي بيدير الورشة."
+  },
+  {
+   "word": "assessment",
+   "type": "noun",
+   "ar": "تقييم",
+   "topic": "education",
+   "example": "Continuous assessment rewards students who work steadily.",
+   "exampleAr": "التقييم المستمر بيكافئ الطلبة اللي بيشتغلوا بانتظام."
+  },
+  {
+   "word": "dropout",
+   "type": "noun",
+   "ar": "التسرب من التعليم",
+   "topic": "education",
+   "example": "The dropout rate halved once transport was free.",
+   "exampleAr": "نسبة التسرب قلت للنص لما المواصلات بقت مجانية."
+  },
+  {
+   "word": "chronic",
+   "type": "adjective",
+   "ar": "مزمن",
+   "topic": "health",
+   "example": "Chronic back pain kept him out of work for a year.",
+   "exampleAr": "ألم الضهر المزمن بعّده عن الشغل سنة."
+  },
+  {
+   "word": "symptom",
+   "type": "noun",
+   "ar": "عَرَض مرضي",
+   "topic": "health",
+   "example": "The first symptom was a loss of smell.",
+   "exampleAr": "أول عَرَض كان فقدان حاسة الشم."
+  },
+  {
+   "word": "diagnosis",
+   "type": "noun",
+   "ar": "تشخيص",
+   "topic": "health",
+   "example": "The diagnosis took six months and three doctors.",
+   "exampleAr": "التشخيص خد ست شهور وتلات دكاترة."
+  },
+  {
+   "word": "prevention",
+   "type": "noun",
+   "ar": "الوقاية",
+   "topic": "health",
+   "example": "Prevention is cheaper than treatment in every health system.",
+   "exampleAr": "الوقاية أرخص من العلاج في أي نظام صحي."
+  },
+  {
+   "word": "immune",
+   "type": "adjective",
+   "ar": "مناعي",
+   "topic": "health",
+   "example": "The immune system needs sleep to work properly.",
+   "exampleAr": "جهاز المناعة محتاج نوم عشان يشتغل كويس."
+  },
+  {
+   "word": "side effect",
+   "type": "noun",
+   "ar": "أثر جانبي",
+   "topic": "health",
+   "example": "The most common side effect was tiredness.",
+   "exampleAr": "أكتر أثر جانبي شائع كان التعب."
+  },
+  {
+   "word": "revenue",
+   "type": "noun",
+   "ar": "إيرادات",
+   "topic": "business",
+   "example": "Revenue grew, but so did the costs.",
+   "exampleAr": "الإيرادات زادت، بس التكاليف زادت كمان."
+  },
+  {
+   "word": "margin",
+   "type": "noun",
+   "ar": "هامش الربح",
+   "topic": "business",
+   "example": "The margin on clothes is higher than on food.",
+   "exampleAr": "هامش الربح في الهدوم أعلى من الأكل."
+  },
+  {
+   "word": "invest",
+   "type": "verb",
+   "ar": "يستثمر",
+   "topic": "business",
+   "example": "They invested in training instead of new machines.",
+   "exampleAr": "استثمروا في التدريب بدل ماكينات جديدة."
+  },
+  {
+   "word": "shareholder",
+   "type": "noun",
+   "ar": "مساهم",
+   "topic": "business",
+   "example": "Shareholders approved the plan in a short meeting.",
+   "exampleAr": "المساهمين وافقوا على الخطة في اجتماع قصير."
+  },
+  {
+   "word": "startup",
+   "type": "noun",
+   "ar": "شركة ناشئة",
+   "topic": "business",
+   "example": "The startup had four employees and one idea.",
+   "exampleAr": "الشركة الناشئة كان فيها أربع موظفين وفكرة واحدة."
+  },
+  {
+   "word": "inflation",
+   "type": "noun",
+   "ar": "التضخم",
+   "topic": "business",
+   "example": "Inflation ate most of the pay rise.",
+   "exampleAr": "التضخم أكل معظم الزيادة في المرتب."
+  }
+ ]
+}

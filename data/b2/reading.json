@@ -1,0 +1,506 @@
+{
+ "level": "b2",
+ "pieces": [
+  {
+   "id": "the-town-that-moved-its-river",
+   "title": "The Town That Moved Its River",
+   "summary": "A coastal town spent a decade preparing for water that had not arrived yet. Then it did.",
+   "minutes": 4,
+   "accent": "en-GB",
+   "words": [
+    "drought",
+    "adapt",
+    "emissions",
+    "sustainable",
+    "biodiversity"
+   ],
+   "paragraphs": [
+    "For most of the last century, the river at El Marg ran through the middle of the town and the town was proud of it. In the 1990s, engineers straightened the channel to stop the spring floods. It worked for twenty years. Then the rain became less regular: two dry winters, then a single week in which half a year's rain fell in three days.",
+    "The council commissioned a study in 2014, expecting advice about higher walls. Instead the engineers proposed something that sounded absurd: give the river its old curves back. Move the market, the football pitch and four hundred metres of road, and let the water spread across a wetland in the flood season. The mayor's first reaction, he later admitted, was that the report had been written by people who never had to be re-elected.",
+    "What changed the argument was the cost of doing nothing. The 2015 flood caused damage estimated at eleven million pounds. The wetland project cost nine million and was designed to work for sixty years. Farmers upstream were paid to keep their land absorbent rather than drain it. The town planted native reeds, which returned within two seasons, along with birds that nobody had recorded there since the 1970s.",
+    "Ten years on, the results are measurable but not dramatic, which is exactly what the engineers promised. Peak water levels in the town have fallen by eighty centimetres. Insurance premiums dropped for the first time in a decade. The wetland is now the town's most visited place, and a small research station counts species every spring.",
+    "The lesson is not that every town should move a river. It is that adaptation is slow, unglamorous and mostly invisible when it succeeds. Nobody writes articles about the flood that did not happen. The engineers who designed the wetland are careful about one thing: they do not claim the town is safe. They say the system has more room to absorb water than it did in 2015, which is a different and more honest sentence."
+   ],
+   "questions": [
+    {
+     "q": "Why did the engineers straighten the river in the 1990s?",
+     "options": [
+      "To build a road",
+      "To stop the spring floods",
+      "To create a wetland",
+      "To help farmers"
+     ],
+     "answer": 1,
+     "explain": "The channel was straightened to stop the spring floods.",
+     "explainAr": "عدّلوا مجرى النهر عشان يوقفوا فيضان الربيع."
+    },
+    {
+     "q": "What did the 2014 study recommend?",
+     "options": [
+      "Higher walls",
+      "Giving the river its old curves back",
+      "Moving the town",
+      "Building a dam"
+     ],
+     "answer": 1,
+     "explain": "Give the river its old curves back and create a wetland.",
+     "explainAr": "يرجّعوا للنهر انحناءاته القديمة ويعملوا أرض رطبة."
+    },
+    {
+     "q": "What changed the mayor's mind?",
+     "options": [
+      "Public opinion polls",
+      "The cost of the 2015 flood compared with the project",
+      "A new election",
+      "Advice from farmers"
+     ],
+     "answer": 1,
+     "explain": "The flood cost eleven million; the project cost nine.",
+     "explainAr": "الفيضان كلّف ١١ مليون والمشروع ٩ مليون."
+    },
+    {
+     "q": "What has happened in the ten years since?",
+     "options": [
+      "Floods stopped completely",
+      "Peak water levels fell and insurance premiums dropped",
+      "The town was evacuated",
+      "The wetland dried up"
+     ],
+     "answer": 1,
+     "explain": "Peak levels fell by eighty centimetres and premiums dropped.",
+     "explainAr": "أعلى منسوب نزل ٨٠ سم وأقساط التأمين قلت."
+    },
+    {
+     "q": "What do the engineers refuse to claim?",
+     "options": [
+      "That the wetland is popular",
+      "That the town is safe",
+      "That the cost was low",
+      "That the birds returned"
+     ],
+     "answer": 1,
+     "explain": "They do not claim the town is safe; they say the system has more room to absorb water.",
+     "explainAr": "مبيقولوش إن البلد آمنة؛ بيقولوا النظام بقى يستوعب مية أكتر."
+    }
+   ]
+  },
+  {
+   "id": "what-we-get-wrong-about-motivation",
+   "title": "What We Get Wrong About Motivation",
+   "summary": "Waiting to feel motivated is the wrong order, according to the research on habit and progress.",
+   "minutes": 4,
+   "accent": "en-US",
+   "words": [
+    "motivation",
+    "assumption",
+    "resilience",
+    "self-esteem",
+    "cognitive"
+   ],
+   "paragraphs": [
+    "There is a widely held assumption about motivation: that it comes first, and action follows. Most advice about learning and exercise is built on it. Wait until you feel ready, find your why, and then begin. The research suggests the order is usually the other way round. Small actions produce progress, progress produces a feeling of movement, and that feeling is what people describe as motivation.",
+    "In one well-known study, students who were told to study for ten minutes a day, with no target beyond showing up, kept going for far longer than students who set ambitious goals. The second group did more in the first week and almost nothing by the fifth. The difference was not willpower. It was that the first group's task survived a bad day.",
+    "This has consequences for how we talk about resilience. We tend to treat it as a personality trait, something people either have or lack. A more useful framing is that resilience is a property of systems: how much slack a routine has, how quickly a person can restart, and whether the people around them notice effort or only results. A student who can restart after a missed week is more resilient than one who never misses a week and then stops for a month.",
+    "The assumption also affects self-esteem. Praise for talent, repeated over years, makes people fragile: if the talent is the reason for success, then difficulty becomes evidence of its absence. Praise for process is duller to give and better to receive. It also has the advantage of being true more often.",
+    "None of this means that feelings are irrelevant. Enjoyment matters, and some tasks are genuinely worth abandoning. But the practical advice is unromantic: make the first step small enough to survive your worst day, count repetitions rather than results, and do not wait for the mood that the action itself produces."
+   ],
+   "questions": [
+    {
+     "q": "What is the common assumption the article challenges?",
+     "options": [
+      "That action produces progress",
+      "That motivation comes first and action follows",
+      "That habits are useful",
+      "That talent matters"
+     ],
+     "answer": 1,
+     "explain": "The common assumption is that motivation comes first.",
+     "explainAr": "الافتراض الشائع إن الحماس بييجي الأول وبعده الفعل."
+    },
+    {
+     "q": "What happened to the group with ambitious goals?",
+     "options": [
+      "They kept going for years",
+      "They did more at first but almost nothing by week five",
+      "They gave up immediately",
+      "They studied ten minutes a day"
+     ],
+     "answer": 1,
+     "explain": "They did more in the first week and almost nothing by the fifth.",
+     "explainAr": "عملوا كتير أول أسبوع وبعدها مفيش حاجة تقريبًا."
+    },
+    {
+     "q": "How does the article redefine resilience?",
+     "options": [
+      "As willpower",
+      "As a property of systems, including how quickly someone restarts",
+      "As talent",
+      "As a personality type you are born with"
+     ],
+     "answer": 1,
+     "explain": "Resilience is described as a property of systems, including restart speed.",
+     "explainAr": "المرونة بتتوصف كخاصية للنظام، بما فيه سرعة الرجوع للبداية."
+    },
+    {
+     "q": "Why is praise for talent described as harmful?",
+     "options": [
+      "It is dishonest",
+      "It makes people fragile when things get difficult",
+      "It is too rare",
+      "It confuses students"
+     ],
+     "answer": 1,
+     "explain": "If talent is the reason for success, difficulty looks like its absence.",
+     "explainAr": "لو الموهبة هي سبب النجاح، الصعوبة بتبان دليل على غيابها."
+    },
+    {
+     "q": "What practical advice does the article end with?",
+     "options": [
+      "Wait for the right mood",
+      "Make the first step small, count repetitions, do not wait for the mood",
+      "Set bigger goals",
+      "Only do what you enjoy"
+     ],
+     "answer": 1,
+     "explain": "Small first step, count repetitions, do not wait for the mood.",
+     "explainAr": "أول خطوة صغيرة، عدّ التكرار، ومتستناش المزاج."
+    }
+   ]
+  },
+  {
+   "id": "the-four-day-week-experiment",
+   "title": "The Four-Day Week Experiment",
+   "summary": "A company cut a day from the week without cutting pay. What happened was not what managers expected.",
+   "minutes": 4,
+   "accent": "en-GB",
+   "words": [
+    "workload",
+    "turnover",
+    "delegate",
+    "appraisal",
+    "initiative"
+   ],
+   "paragraphs": [
+    "When the software company Kite announced a four-day week at full pay, half the staff assumed it was a mistake and the other half assumed it was a trick. The chief executive was careful in the announcement: this was a six-month experiment, the workload would not change, and if the numbers went the wrong way the old schedule would return.",
+    "The first month was chaotic. Meetings expanded to fill the space available, then contracted when people noticed they were spending four days in rooms. Two teams discovered that a third of their weekly reporting existed because it had always existed. The finance department found eleven recurring meetings with no agenda and no decisions, and cancelled them.",
+    "What surprised the managers was not the productivity figures, which rose slightly, but the change in staff turnover. In the year before the experiment, the company lost eighteen per cent of its staff. In the year after, it lost seven per cent. Recruitment costs fell by an amount roughly equal to the extra day of pay that nobody had received, because the day was not paid for: the work was compressed, not reduced.",
+    "The hardest part was delegation. Managers who were used to approving every small decision found themselves with three days in which nobody was available to approve anything. Some learned to delegate properly for the first time. Two did not, and both left within the year, which the chief executive describes, without much regret, as the experiment's most useful finding.",
+    "The appraisal system also had to change. Measuring hours made no sense when hours had been cut, so the company moved to output-based reviews with clearer targets. That change, according to the internal report, was more difficult than the four-day week itself. The lesson the company now repeats to visitors is unglamorous: the shorter week did not create good management. It made bad management impossible to hide."
+   ],
+   "questions": [
+    {
+     "q": "What were the terms of the experiment?",
+     "options": [
+      "Four days at four days' pay",
+      "Four days at full pay for six months",
+      "Five days with fewer meetings",
+      "A permanent change"
+     ],
+     "answer": 1,
+     "explain": "A six-month experiment at full pay, with workload unchanged.",
+     "explainAr": "تجربة ست شهور بمرتب كامل وحجم شغل زي ما هو."
+    },
+    {
+     "q": "What happened to meetings in the first month?",
+     "options": [
+      "They disappeared immediately",
+      "They expanded, then contracted as people noticed the cost",
+      "They doubled",
+      "They moved online"
+     ],
+     "answer": 1,
+     "explain": "Meetings expanded to fill the space, then contracted.",
+     "explainAr": "الاجتماعات اتوسعت الأول وبعدين قلت."
+    },
+    {
+     "q": "What surprised the managers most?",
+     "options": [
+      "Productivity fell",
+      "Staff turnover fell sharply",
+      "Costs rose",
+      "Staff resigned"
+     ],
+     "answer": 1,
+     "explain": "Turnover went from eighteen per cent to seven per cent.",
+     "explainAr": "نسبة ترك الموظفين نزلت من ١٨٪ لـ ٧٪."
+    },
+    {
+     "q": "Why did two managers leave?",
+     "options": [
+      "They were paid less",
+      "They could not delegate",
+      "They disagreed with the pay",
+      "They were promoted"
+     ],
+     "answer": 1,
+     "explain": "They did not learn to delegate properly.",
+     "explainAr": "ماتعلموش يفوّضوا صح."
+    },
+    {
+     "q": "What was harder than the four-day week itself?",
+     "options": [
+      "Recruitment",
+      "Moving to output-based appraisals",
+      "Cutting meetings",
+      "Training staff"
+     ],
+     "answer": 1,
+     "explain": "The change to output-based reviews was more difficult.",
+     "explainAr": "التحول لتقييم على أساس النتايج كان أصعب."
+    }
+   ]
+  },
+  {
+   "id": "reading-between-the-headlines",
+   "title": "Reading Between the Headlines",
+   "summary": "Three news stories about the same report, and what the differences reveal about framing.",
+   "minutes": 4,
+   "accent": "en-US",
+   "words": [
+    "framing",
+    "nuance",
+    "misinformation",
+    "outlet",
+    "scrutiny",
+    "rhetoric"
+   ],
+   "paragraphs": [
+    "Last month a public health report was published with a sentence that almost every newsroom in the country quoted: \"Screen time before bed is associated with poorer sleep in adolescents.\" Three outlets covered it. The first headline read: \"Phones Destroy Teenage Sleep.\" The second read: \"Study Links Evening Screens to Slightly Worse Sleep.\" The third read: \"Researchers Urge Caution on Screen-Time Claims.\"",
+    "All three stories contained the same facts, and only one of them contained the word 'slightly'. The report had measured a difference of about eleven minutes of sleep. That is a real effect and worth knowing, but it is not the same claim as the first headline, which would be difficult to support with any single study.",
+    "The differences are not only about accuracy. They are about framing: which fact goes in the first line, whose voice is quoted, and what the reader is invited to feel. Framing is not automatically dishonest. Every story has to choose a starting point. The problem begins when the frame replaces the finding, and when a reader who only sees the headline has no way to recover the nuance that was lost.",
+    "There is a practical response that does not require trusting or distrusting the press as a whole. Read the second paragraph, not only the first. Look for the number, not only the adjective. Ask who would be unhappy if the story were wrong, and whether that person is quoted. These habits take ninety seconds and they work on outlets of every kind.",
+    "Misinformation is usually described as a problem of false stories. It is at least as often a problem of true stories told with the wrong emphasis, repeated until the emphasis becomes the fact. The defence is not cynicism, which is lazy, but scrutiny, which is work: the habit of asking what a sentence leaves out."
+   ],
+   "questions": [
+    {
+     "q": "What did the report actually find?",
+     "options": [
+      "Phones destroy sleep",
+      "A difference of about eleven minutes of sleep",
+      "Teenagers do not sleep",
+      "Screens have no effect"
+     ],
+     "answer": 1,
+     "explain": "The measured difference was about eleven minutes.",
+     "explainAr": "الفرق اللي اتقاس كان حوالي ١١ دقيقة."
+    },
+    {
+     "q": "What did only one headline include?",
+     "options": [
+      "The word 'slightly'",
+      "The number of teenagers",
+      "The name of the report",
+      "A quote"
+     ],
+     "answer": 0,
+     "explain": "Only the second headline contained the word 'slightly'.",
+     "explainAr": "عنوان واحد بس فيه كلمة slightly."
+    },
+    {
+     "q": "How does the article describe framing?",
+     "options": [
+      "Always dishonest",
+      "A necessary choice that becomes a problem when it replaces the finding",
+      "A legal term",
+      "Something only tabloids do"
+     ],
+     "answer": 1,
+     "explain": "Framing is unavoidable; it becomes a problem when it replaces the finding.",
+     "explainAr": "الطرح نفسه مش عيب؛ المشكلة لما يحل محل النتيجة."
+    },
+    {
+     "q": "What practical habits does the article recommend?",
+     "options": [
+      "Avoid all news",
+      "Read the second paragraph, look for the number, ask who is quoted",
+      "Only read one outlet",
+      "Trust official sources"
+     ],
+     "answer": 1,
+     "explain": "Second paragraph, the number, and who is quoted.",
+     "explainAr": "الفقرة التانية، والرقم، ومين اللي متكلم."
+    },
+    {
+     "q": "What is the article's final distinction?",
+     "options": [
+      "Cynicism versus scrutiny",
+      "Print versus online",
+      "Science versus journalism",
+      "Old versus new media"
+     ],
+     "answer": 0,
+     "explain": "The defence is not cynicism but scrutiny.",
+     "explainAr": "الدفاع مش تشاؤم، لكن تدقيق."
+    }
+   ]
+  },
+  {
+   "id": "a-degree-is-not-the-only-door",
+   "title": "A Degree Is Not the Only Door",
+   "summary": "Two routes into the same profession, and the numbers behind the choice.",
+   "minutes": 4,
+   "accent": "en-GB",
+   "words": [
+    "vocational",
+    "apprenticeship",
+    "curriculum",
+    "assessment",
+    "dropout",
+    "literacy"
+   ],
+   "paragraphs": [
+    "Mariam left school at seventeen with good grades and no interest in a university lecture hall. Her parents were disappointed; her teachers assumed she would change her mind. Instead she started a three-year apprenticeship at a hospital maintenance department, where she learned to service the machines that keep operating theatres running.",
+    "The apprenticeship was not a softer option. She worked four days a week and studied one, and the assessment was continuous: a mistake in a practical exam could not be recovered by a good final essay. In her second year she was sent on a manufacturer's course and came back able to repair equipment that the hospital had previously sent away at considerable cost.",
+    "The statistics on vocational routes are more complicated than either side of the argument usually admits. In countries where apprenticeships are well organised, they produce strong employment rates at twenty-five and lower dropout than many degree courses. They also narrow options: a qualification in one trade does not transfer easily, and the earnings gap with graduates widens after the age of forty.",
+    "Mariam's own view is unsentimental. She earns a reasonable salary, has no debt, and is the person colleagues call when a machine fails at three in the morning. She is also aware that her curriculum was decided at seventeen by someone who had never worked. Two years ago she began a part-time engineering degree, paid for by the hospital, because she wants the option she did not take.",
+    "The useful conclusion is not that one route is better. It is that a system which treats a degree as the default and everything else as a fallback wastes people. The strongest programmes do something harder: they build a real bridge between the two, so that a decision made at seventeen is not a sentence for the next forty years."
+   ],
+   "questions": [
+    {
+     "q": "What did Mariam do after school?",
+     "options": [
+      "She went to university",
+      "She started a three-year apprenticeship",
+      "She travelled",
+      "She opened a business"
+     ],
+     "answer": 1,
+     "explain": "She started a three-year apprenticeship at a hospital.",
+     "explainAr": "بدأت تلمذة مهنية تلات سنين في مستشفى."
+    },
+    {
+     "q": "How was she assessed?",
+     "options": [
+      "By a final essay",
+      "Continuously, including practical exams",
+      "By her teachers' opinion",
+      "By a single written test"
+     ],
+     "answer": 1,
+     "explain": "Assessment was continuous, including practical exams.",
+     "explainAr": "التقييم كان مستمر، وفيه امتحانات عملية."
+    },
+    {
+     "q": "What is one disadvantage of vocational routes the article mentions?",
+     "options": [
+      "Lower employment",
+      "Narrow options and a widening earnings gap after forty",
+      "Too much theory",
+      "Higher dropout"
+     ],
+     "answer": 1,
+     "explain": "Qualifications do not transfer easily, and the earnings gap widens after forty.",
+     "explainAr": "المؤهل مش بينتقل بسهولة، والفرق في الدخل بيكبر بعد الأربعين."
+    },
+    {
+     "q": "What is Mariam doing now?",
+     "options": [
+      "Leaving the hospital",
+      "A part-time engineering degree paid by the hospital",
+      "Teaching apprentices",
+      "Looking for a new job"
+     ],
+     "answer": 1,
+     "explain": "She began a part-time engineering degree, paid for by the hospital.",
+     "explainAr": "بدأت بكالوريوس هندسة بارت تايم والمستشفى بتدفع."
+    },
+    {
+     "q": "What does the article say the strongest programmes do?",
+     "options": [
+      "Push everyone to university",
+      "Build a bridge between the two routes",
+      "Shorten apprenticeships",
+      "Remove assessments"
+     ],
+     "answer": 1,
+     "explain": "They build a real bridge between the two routes.",
+     "explainAr": "بيبنيوا جسر حقيقي بين المسارين."
+    }
+   ]
+  },
+  {
+   "id": "the-price-of-cheap-clothes",
+   "title": "The Price of Cheap Clothes",
+   "summary": "A shirt costs four pounds. The article follows the money backwards.",
+   "minutes": 4,
+   "accent": "en-US",
+   "words": [
+    "revenue",
+    "margin",
+    "invest",
+    "shareholder",
+    "inflation",
+    "startup"
+   ],
+   "paragraphs": [
+    "The shirt costs four pounds. It is made of cotton, sewn by a person, shipped across an ocean and displayed in a shop that pays rent and wages. Somewhere in that chain, every participant claims to be making almost nothing. Following the money backwards is a useful exercise, because it shows that 'cheap' is not a property of the shirt. It is a description of who paid for it.",
+    "Start with the shop. A large retailer buys the shirt for about one pound sixty and sells it for four. The difference covers rent, staff, transport, marketing and returns, and leaves a margin that the company reports to its shareholders as a percentage. That margin is thin, and the company's defence is that thin margins require enormous volume, which requires low prices, which requires low costs upstream.",
+    "Go one step back to the factory, which receives about one pound sixty. Wages are the largest single cost, and they are the easiest to compress. The factory owner is not usually the villain of the story; he is often operating on a contract that can be cancelled with two weeks' notice, and he absorbs the cost of the retailer's forecasting errors. When inflation raised the price of cotton, the retailer's price stayed at four pounds for eight months.",
+    "The most interesting number is the one nobody advertises: how long the shirt is expected to last. A garment designed for forty washes has a different cost per wear from one designed for two hundred, and the difference is invisible at the point of sale. Several startups have tried to sell durability instead of novelty, and most have discovered that customers say they want it and then buy the cheaper option.",
+    "None of this makes the shopper responsible for a global supply chain. It does suggest that the question 'why is this so cheap?' has an answer, and that the answer is distributed across a system in which almost everybody is under pressure and almost nobody is deciding. The four-pound shirt is not a bargain. It is a loan, and the interest is paid somewhere further back."
+   ],
+   "questions": [
+    {
+     "q": "What does the article say 'cheap' describes?",
+     "options": [
+      "The quality of the shirt",
+      "Who paid for it",
+      "The size of the shop",
+      "The country of origin"
+     ],
+     "answer": 1,
+     "explain": "'Cheap' describes who paid for it, not the shirt itself.",
+     "explainAr": "كلمة رخيص بتوصف مين دفع التمن، مش القميص نفسه."
+    },
+    {
+     "q": "Why does the retailer defend thin margins?",
+     "options": [
+      "Because rent is low",
+      "Because thin margins require volume, which requires low prices",
+      "Because shareholders demand it",
+      "Because cotton is cheap"
+     ],
+     "answer": 1,
+     "explain": "Thin margins require enormous volume and low prices.",
+     "explainAr": "الهامش الصغير محتاج كميات ضخمة وأسعار قليلة."
+    },
+    {
+     "q": "What is the factory's biggest single cost?",
+     "options": [
+      "Cotton",
+      "Wages",
+      "Transport",
+      "Rent"
+     ],
+     "answer": 1,
+     "explain": "Wages are the largest single cost and the easiest to compress.",
+     "explainAr": "الأجور أكبر بند وأسهل حاجة تتقلل."
+    },
+    {
+     "q": "What did inflation do in the example?",
+     "options": [
+      "It raised the shop price immediately",
+      "The retailer's price stayed at four pounds for eight months",
+      "It stopped production",
+      "It increased the margin"
+     ],
+     "answer": 1,
+     "explain": "The retailer's price stayed at four pounds for eight months.",
+     "explainAr": "سعر المحل فضل ٤ جنيه تمن شهور."
+    },
+    {
+     "q": "What is the article's final metaphor?",
+     "options": [
+      "The shirt is a gift",
+      "The shirt is a loan whose interest is paid further back",
+      "The shirt is a machine",
+      "The shirt is a mirror"
+     ],
+     "answer": 1,
+     "explain": "It is a loan, and the interest is paid somewhere further back.",
+     "explainAr": "هو قرض، وفايدته بتتدفع في مكان أبعد ورا."
+    }
+   ]
+  }
+ ]
+}

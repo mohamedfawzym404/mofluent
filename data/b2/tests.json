@@ -1,0 +1,280 @@
+{
+ "level": "b2",
+ "tests": [
+  {
+   "id": "b2-test",
+   "title": "B2 level test",
+   "titleAr": "اختبار المستوى B2",
+   "minutes": 25,
+   "aboutEn": "20 questions: vocabulary, grammar, reading and listening. A score of 14 or more means you are ready for C1.",
+   "aboutAr": "٢٠ سؤال: مفردات، قواعد، قراءة واستماع. نتيجة ١٤ أو أكتر معناها إنك جاهز لـ C1.",
+   "passMark": 14,
+   "sections": [
+    {
+     "name": "Vocabulary",
+     "nameAr": "المفردات",
+     "questions": [
+      {
+       "q": "The report was ___ : it gave a conclusion but no data.",
+       "options": [
+        "exhaustive",
+        "unsubstantiated",
+        "meticulous",
+        "coherent"
+       ],
+       "answer": 1,
+       "explain": "Unsubstantiated means not supported by evidence.",
+       "explainAr": "unsubstantiated يعني من غير دليل يدعمه."
+      },
+      {
+       "q": "Funding was ___ after the pilot showed no measurable effect.",
+       "options": [
+        "withdrawn",
+        "renewed",
+        "escalated",
+        "endorsed"
+       ],
+       "answer": 0,
+       "explain": "Withdrawn means taken back.",
+       "explainAr": "withdrawn يعني اتسحب."
+      },
+      {
+       "q": "She gave a ___ account of the meeting, missing nothing that mattered.",
+       "options": [
+        "cursory",
+        "comprehensive",
+        "vague",
+        "reluctant"
+       ],
+       "answer": 1,
+       "explain": "Comprehensive means complete.",
+       "explainAr": "comprehensive يعني شامل وكامل."
+      },
+      {
+       "q": "The two estimates are ___ : one says forty, the other says ninety.",
+       "options": [
+        "consistent",
+        "incompatible",
+        "identical",
+        "redundant"
+       ],
+       "answer": 1,
+       "explain": "Incompatible means they cannot both be true.",
+       "explainAr": "incompatible يعني مينفعش يكونوا صح مع بعض."
+      },
+      {
+       "q": "He was ___ for the delay, though the fault was not his.",
+       "options": [
+        "praised",
+        "held accountable",
+        "exempted",
+        "credited"
+       ],
+       "answer": 1,
+       "explain": "Held accountable means treated as responsible.",
+       "explainAr": "held accountable يعني اتحمّل مسؤولية."
+      }
+     ]
+    },
+    {
+     "name": "Grammar",
+     "nameAr": "القواعد",
+     "questions": [
+      {
+       "q": "If the data ___ complete, we would have published last week.",
+       "options": [
+        "was",
+        "had been",
+        "were",
+        "would be"
+       ],
+       "answer": 1,
+       "explain": "Third conditional: had been + would have published.",
+       "explainAr": "الشرط التالت: had been + would have."
+      },
+      {
+       "q": "I wish I ___ more attention at the time.",
+       "options": [
+        "paid",
+        "had paid",
+        "would pay",
+        "pay"
+       ],
+       "answer": 1,
+       "explain": "Regret about the past: had paid.",
+       "explainAr": "ندم على الماضي: had paid."
+      },
+      {
+       "q": "___ the cost, the proposal was accepted.",
+       "options": [
+        "Although",
+        "Despite",
+        "However",
+        "Whereas"
+       ],
+       "answer": 1,
+       "explain": "Despite + noun phrase.",
+       "explainAr": "despite + اسم."
+      },
+      {
+       "q": "___ the figures, the trend is clear.",
+       "options": [
+        "Having checked",
+        "Have checked",
+        "Checked",
+        "Checking to"
+       ],
+       "answer": 0,
+       "explain": "Earlier action: having + past participle.",
+       "explainAr": "فعل سابق: having + p.p."
+      },
+      {
+       "q": "The report ___ by an external auditor last month.",
+       "options": [
+        "was reviewed",
+        "reviewed",
+        "has reviewing",
+        "is review"
+       ],
+       "answer": 0,
+       "explain": "Passive past simple: was reviewed.",
+       "explainAr": "مبني للمجهول ماضي: was reviewed."
+      }
+     ]
+    },
+    {
+     "name": "Reading",
+     "nameAr": "القراءة",
+     "questions": [
+      {
+       "q": "A text says a policy 'tended to reduce traffic within a year'. The writer means the reduction was",
+       "options": [
+        "guaranteed",
+        "usual but not certain",
+        "impossible to measure",
+        "caused by the weather"
+       ],
+       "answer": 1,
+       "explain": "Tended to hedges the claim: usual, not certain.",
+       "explainAr": "tended to بتلطّف الادعاء: عادةً مش مؤكد."
+      },
+      {
+       "q": "A review says a course is 'strong on accuracy, weak on production'. This means it helps you",
+       "options": [
+        "speak fluently but not write",
+        "write correctly but not speak easily",
+        "neither write nor speak",
+        "memorise vocabulary only"
+       ],
+       "answer": 1,
+       "explain": "Accuracy is correctness; production is speaking or writing freely.",
+       "explainAr": "accuracy هي الدقة، وproduction هي الإنتاج الحر."
+      },
+      {
+       "q": "'The charge is regressive' means it",
+       "options": [
+        "falls hardest on those with least money",
+        "falls hardest on the rich",
+        "increases every year",
+        "was cancelled"
+       ],
+       "answer": 0,
+       "explain": "Regressive describes a cost that hurts lower incomes more.",
+       "explainAr": "regressive يعني بيأثر أكتر على أصحاب الدخل الأقل."
+      },
+      {
+       "q": "A report says testing began 'before the interface was stable'. The likely result is",
+       "options": [
+        "fewer defects",
+        "repeated fixing of the same defects",
+        "a shorter project",
+        "lower costs"
+       ],
+       "answer": 1,
+       "explain": "Unstable interfaces cause defects to recur.",
+       "explainAr": "الواجهة غير المستقرة بتخلي نفس العيوب تتكرر."
+      },
+      {
+       "q": "'Ownership of the pipe is not ownership of everything that travels through it' argues that",
+       "options": [
+        "the company owns nothing",
+        "owning the account does not justify reading all content",
+        "all messages are public",
+        "staff should buy their own accounts"
+       ],
+       "answer": 1,
+       "explain": "The metaphor separates the channel from its contents.",
+       "explainAr": "التشبيه بيفصل القناة عن اللي بيمشي فيها."
+      }
+     ]
+    },
+    {
+     "name": "Listening",
+     "nameAr": "الاستماع",
+     "questions": [
+      {
+       "q": "A speaker says 'I would have acted differently'. They are talking about",
+       "options": [
+        "a future plan",
+        "a past that did not happen that way",
+        "a present habit",
+        "a rule"
+       ],
+       "answer": 1,
+       "explain": "Would have + p.p. describes an unreal past.",
+       "explainAr": "would have + p.p. للماضي اللي محصلش."
+      },
+      {
+       "q": "A colleague says 'Having said that, the cost is a problem.' They are",
+       "options": [
+        "agreeing completely",
+        "adding a limitation to what they just said",
+        "changing the subject",
+        "ending the discussion"
+       ],
+       "answer": 1,
+       "explain": "Having said that introduces a qualification.",
+       "explainAr": "having said that بتضيف تحفظ على الكلام السابق."
+      },
+      {
+       "q": "A manager says the estimate was 'optimistic'. The project most likely",
+       "options": [
+        "finished early",
+        "cost more than planned",
+        "was cancelled",
+        "had no budget"
+       ],
+       "answer": 1,
+       "explain": "An optimistic estimate is usually too low.",
+       "explainAr": "التقدير المتفائل عادةً بيكون أقل من الحقيقة."
+      },
+      {
+       "q": "A speaker says 'arguably the best option'. This signals",
+       "options": [
+        "a proven fact",
+        "a defensible opinion",
+        "a complaint",
+        "an order"
+       ],
+       "answer": 1,
+       "explain": "Arguably marks an opinion open to argument.",
+       "explainAr": "arguably بتدل على رأي قابل للنقاش."
+      },
+      {
+       "q": "Someone says 'we lost ground for three years'. This means they",
+       "options": [
+        "gained slowly",
+        "went backwards",
+        "stayed the same",
+        "moved office"
+       ],
+       "answer": 1,
+       "explain": "Losing ground means losing position or progress.",
+       "explainAr": "losing ground يعني خسارة موقع أو تقدم."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "level": "b2",
+ "noteEn": "Correction here is done on your device: it checks spelling against the course dictionary, capital letters, punctuation, sentence length and repeated words. An AI writing corrector is not connected, so we do not pretend to give one.",
+ "noteAr": "التصحيح هنا بيحصل على جهازك: بيتأكد من الإملاء من قاموس الكورس، والحروف الكبيرة، والعلامات، وطول الجمل، وتكرار الكلمات. مصحح كتابة بالذكاء الاصطناعي مش متوصل، فإحنا مش بندّعي إننا بنقدمه.",
+ "tasks": [
+  {
+   "id": "b2-for-against",
+   "title": "A balanced argument essay",
+   "titleAr": "مقال حجة متوازن",
+   "promptEn": "Write about 180 words: some cities now charge drivers to enter the centre. Present the case for the charge, the case against, and your conclusion.",
+   "promptAr": "اكتب حوالي ١٨٠ كلمة: بعض المدن بقت بتحصّل رسوم على السواقين لدخول المركز. اعرض الحجة مع الرسم، والحجة ضده، واستنتاجك.",
+   "minWords": 160,
+   "checklistEn": [
+    "An introduction that states the issue, not your opinion",
+    "One paragraph for, one against",
+    "At least two linking devices",
+    "One hedge (tend to, may, suggests)",
+    "A conclusion that answers the question"
+   ],
+   "checklistAr": [
+    "مقدمة بتعرض الموضوع مش رأيك",
+    "فقرة مع وفقرة ضد",
+    "رابطين على الأقل",
+    "hedge واحد",
+    "خاتمة بترد على السؤال"
+   ],
+   "model": "City centres were built for a fraction of the traffic they now carry, and several cities have responded by charging drivers to enter. The case for the charge is straightforward. It reduces congestion at the hours when the roads are least useful, and the revenue can be spent on buses that serve the people who have no car at all. Where the charge has been introduced, traffic in the zone has tended to fall within a year.\n\nThe case against is stronger than it first appears. A charge is regressive: it takes the same money from a delivery driver and a company director. Shops inside the zone may lose customers who now shop at an out-of-town centre, whereas shops outside gain them. Small businesses tend to absorb that loss before anyone measures it.\n\nIn my view the charge is justified only when the alternatives exist before the charge begins. A city that introduces the fee and spends the money later has simply taxed the poor for a problem it has not solved. Introduced in the right order, with buses running first, the charge is a reasonable price for a street that works. Without that order, it is a tax on people who have no choice."
+  },
+  {
+   "id": "b2-opinion-formal",
+   "title": "A formal opinion piece",
+   "titleAr": "مقال رأي رسمي",
+   "promptEn": "Write about 180 words for a serious magazine: should employers be allowed to monitor staff messages sent on work accounts? Take a position and defend it.",
+   "promptAr": "اكتب حوالي ١٨٠ كلمة لمجلة جدية: هل المفروض أصحاب العمل يقدروا يراقبوا رسايل الموظفين على حسابات الشغل؟ خد موقف ودافع عنه.",
+   "minWords": 160,
+   "checklistEn": [
+    "A clear position in the first paragraph",
+    "Acknowledges the strongest opposing point",
+    "Formal register, no contractions",
+    "Uses however or nevertheless",
+    "Ends with a concrete proposal"
+   ],
+   "checklistAr": [
+    "موقف واضح في الفقرة الأولى",
+    "تعترف بأقوى حجة مضادة",
+    "أسلوب رسمي بدون اختصارات",
+    "تستخدم however أو nevertheless",
+    "تنتهي بمقترح محدد"
+   ],
+   "model": "An employer who pays for an account may reasonably ask what is done with it during working hours, and few staff would object to a rule that is stated in advance. The difficulty is that a message is rarely only about work. A line to a colleague about a sick parent, a joke, a complaint about a manager: all of it passes through the same account.\n\nThose who defend monitoring argue that the account belongs to the company, and that the company therefore has the right to read it. The argument is legally sound in many countries and ethically incomplete. Ownership of the pipe is not ownership of everything that travels through it, and staff who know they are read tend to write nothing at all, which costs the employer the informal exchange that makes a team work.\n\nA workable rule is narrower than either side wants. Monitor volumes and patterns, not content. Read an individual account only after a specific, documented concern, with the person told. That protects the company from the real risks, however rare, without turning every ordinary message into evidence."
+  },
+  {
+   "id": "b2-problem-solution",
+   "title": "A problem and a proposal",
+   "titleAr": "مشكلة ومقترح",
+   "promptEn": "Write about 180 words to a manager: a project you worked on ran late and over budget. Explain what happened without blaming individuals, and propose two changes.",
+   "promptAr": "اكتب حوالي ١٨٠ كلمة لمديرك: مشروع اشتغلت عليه اتأخر وطلع عن الميزانية. اشرح اللي حصل من غير ما تلوم حد بعينه، واقترح تغييرين.",
+   "minWords": 160,
+   "checklistEn": [
+    "Neutral, factual tone",
+    "Passive or impersonal structures where blame would fall on a person",
+    "Two specific proposals",
+    "A realistic note on cost or effort",
+    "A closing request"
+   ],
+   "checklistAr": [
+    "نبرة محايدة وواقعية",
+    "استخدام المبني للمجهول بدل توجيه اللوم",
+    "مقترحين محددين",
+    "ملاحظة واقعية عن التكلفة أو المجهود",
+    "طلب ختامي"
+   ],
+   "model": "The migration project closed eleven weeks late and about eighteen per cent over budget. The overrun was not caused by any single decision. Three things combined: the scope was widened twice after the estimate had been approved, the vendor's data format was discovered to differ from the sample we were given, and testing began before the interface was stable, so the same defects were found and fixed repeatedly.\n\nTwo changes would prevent most of this. First, scope changes should be costed before they are accepted, so that a decision to add a feature is visibly a decision to spend. Second, testing should start only when the interface has been frozen for a week, which would have removed the repeated fixes that accounted for a large share of the delay.\n\nNeither change costs money; both cost a little patience at the start. I would like to try them on the next project and report at the halfway point, so that we can judge whether they work before we make them a rule."
+  },
+  {
+   "id": "b2-review",
+   "title": "A critical review",
+   "titleAr": "مراجعة نقدية",
+   "promptEn": "Write about 180 words reviewing a course, app or service you have used. Judge it fairly: what it does well, what it does badly, and who it suits.",
+   "promptAr": "اكتب حوالي ١٨٠ كلمة تراجع فيها كورس أو تطبيق أو خدمة استخدمتها. احكم بعدل: بيعمل إيه كويس، وبيفشل في إيه، ولمين مناسب.",
+   "minWords": 160,
+   "checklistEn": [
+    "A short description of what it is",
+    "Two strengths with evidence from your use",
+    "One clear weakness",
+    "A judgement about who it suits",
+    "No empty praise words"
+   ],
+   "checklistAr": [
+    "وصف قصير للحاجة",
+    "نقطتين قوة بدليل من استخدامك",
+    "ضعف واحد واضح",
+    "حكم على مين تناسبه",
+    "بدون كلام مدح فاضي"
+   ],
+   "model": "The course I have been using for four months teaches intermediate grammar through short recorded explanations and then a set of written drills. What it does well is sequence: each structure is introduced once, practised, and then reappears in later units, which is more than most courses manage. The explanations are also unusually honest about exceptions; where a rule has three common exceptions, all three are shown in the same lesson.\n\nWhat it does badly is speaking. The drills are written, the feedback is written, and the only spoken element is a recording to repeat. Having finished the whole intermediate section, I can write the structures correctly and still hesitate when I have to produce them in conversation.\n\nThe course suits a learner who wants accuracy and can find conversation elsewhere. It does not suit anyone whose main goal is to speak fluently by a deadline, and it would be a better product if it said so on its own front page."
+  }
+ ]
+}

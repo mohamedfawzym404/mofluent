@@ -1,0 +1,127 @@
+{
+ "level": "b2",
+ "noteEn": "Pronunciation scoring needs a speech-analysis service, which is not connected yet. Recording and playback work; the score does not exist, so we do not show a number.",
+ "noteAr": "تقييم النطق محتاج خدمة تحليل صوت، وهي مش متوصلة لسه. التسجيل والتشغيل شغالين؛ لكن التقييم مش موجود، فإحنا مش بنعرض رقم وهمي.",
+ "sets": [
+  {
+   "id": "b2-argue",
+   "title": "Build an argument",
+   "titleAr": "ابنِ حجة",
+   "type": "repeat",
+   "introEn": "Say each sentence at a natural pace. Keep the stress on the contrast words: however, whereas, despite.",
+   "introAr": "قول كل جملة بسرعة طبيعية. خلّي النبرة على كلمات التناقض: however و whereas و despite.",
+   "items": [
+    {
+     "en": "The scheme is cheap; however, the long-term costs are far higher than they appear.",
+     "ar": "المشروع رخيص؛ لكن تكاليفه على المدى الطويل أعلى بكتير مما يبان.",
+     "note": "Pause before however."
+    },
+    {
+     "en": "Whereas the north improved steadily, the south lost ground for three years.",
+     "ar": "بينما الشمال اتحسن بثبات، الجنوب خسر أرض لثلاث سنين.",
+     "note": "Stress north and south."
+    },
+    {
+     "en": "Despite the delay, the team delivered a result that exceeded expectations.",
+     "ar": "رغم التأخير، الفريق قدّم نتيجة فاقت التوقعات.",
+     "note": "Light stress on exceeded."
+    },
+    {
+     "en": "I would argue that the evidence is suggestive rather than conclusive.",
+     "ar": "أنا شايف إن الدليل بيشير للحاجة أكتر ما هو قاطع.",
+     "note": "suggestive and conclusive are the key words."
+    },
+    {
+     "en": "Had we known about the risk, we would have acted differently.",
+     "ar": "لو كنا عرفنا المخاطرة، كنا اتصرفنا بشكل مختلف.",
+     "note": "Had we is a fast inversion."
+    },
+    {
+     "en": "It is arguably the most important decision the board has taken this year.",
+     "ar": "ممكن يكون أهم قرار أخده المجلس السنة دي.",
+     "note": "Stress arguably."
+    }
+   ]
+  },
+  {
+   "id": "b2-present",
+   "title": "Present a short case",
+   "titleAr": "اعرض فكرة قصيرة",
+   "type": "prompt",
+   "introEn": "Speak for about one minute on each prompt. Use at least two linking devices and one hedge.",
+   "introAr": "اتكلم حوالي دقيقة على كل موضوع. استخدم رابطين على الأقل وhedge واحد.",
+   "items": [
+    {
+     "en": "A change your workplace or school should make, and why it would pay for itself.",
+     "ar": "تغيير المفروض يحصل في شغلك أو دراستك، وليه هيدفع تكلفته.",
+     "note": "Structure: claim, evidence, counter-argument, answer."
+    },
+    {
+     "en": "Whether social media has made public debate better or worse.",
+     "ar": "هل السوشيال ميديا خلت النقاش العام أحسن ولا أوحش.",
+     "note": "Hedge your claim: tend to, may, suggests."
+    },
+    {
+     "en": "A time you had to change your mind after seeing new evidence.",
+     "ar": "موقف غيرت فيه رأيك بعد ما شفت دليل جديد.",
+     "note": "Use I had assumed..., however..., so I revised..."
+    },
+    {
+     "en": "Why some good products fail even when the quality is high.",
+     "ar": "ليه منتجات كويسة بتفشل رغم إن جودتها عالية.",
+     "note": "Use whereas and despite."
+    },
+    {
+     "en": "The strongest argument against the job or course you chose, and your answer to it.",
+     "ar": "أقوى حجة ضد الشغل أو الكورس اللي اخترته، وردّك عليها.",
+     "note": "Keep a steady pace; do not rush the counter-argument."
+    },
+    {
+     "en": "Whether governments should limit the number of cars in city centres.",
+     "ar": "هل المفروض الحكومات تحدّد عدد العربيات في وسط المدن.",
+     "note": "Give a cost and a benefit before your opinion."
+    }
+   ]
+  },
+  {
+   "id": "b2-minitalk",
+   "title": "Two-minute talk with signposts",
+   "titleAr": "كلام دقيقتين بعلامات تنظيم",
+   "type": "prompt",
+   "introEn": "Two minutes each. Signpost your talk: first, what is more, having said that, to sum up.",
+   "introAr": "دقيقتين لكل موضوع. نظّم كلامك: first و what is more و having said that و to sum up.",
+   "items": [
+    {
+     "en": "A skill you would like to master, how you would train it, and what could stop you.",
+     "ar": "مهارة نفسك تتعلمها، وإزاي هتتدرب عليها، وإيه اللي ممكن يمنعك.",
+     "note": "Three parts, one signpost each."
+    },
+    {
+     "en": "How your city has changed in ten years, and what was lost in the change.",
+     "ar": "مدينتك اتغيرت إزاي في عشر سنين، وإيه اللي اتدفع تمن التغيير.",
+     "note": "Use whereas for the trade-off."
+    },
+    {
+     "en": "Should employers be allowed to read staff messages at work?",
+     "ar": "هل المفروض أصحاب العمل يقدروا يقرأوا رسايل الموظفين في الشغل؟",
+     "note": "Give the strongest opposing case before yours."
+    },
+    {
+     "en": "A book, film or series that changed how you see something.",
+     "ar": "كتاب أو فيلم أو مسلسل غيّر نظرتك لحاجة.",
+     "note": "Use having + p.p. for the earlier events."
+    },
+    {
+     "en": "What makes a team work well, from your own experience.",
+     "ar": "إيه اللي بيخلي فريق يشتغل كويس، من تجربتك.",
+     "note": "One example, one general point."
+    },
+    {
+     "en": "Whether it is better to specialise early or keep your options open.",
+     "ar": "هل الأحسن تتخصص بدري ولا تسيب اختياراتك مفتوحة.",
+     "note": "Answer both sides before deciding."
+    }
+   ]
+  }
+ ]
+}

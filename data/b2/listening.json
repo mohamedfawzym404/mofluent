@@ -1,0 +1,485 @@
+{
+ "level": "b2",
+ "tracks": [
+  {
+   "id": "contract-negotiation",
+   "title": "A Negotiation Over a Contract",
+   "setting": "Two managers renegotiate a supply contract after a price rise",
+   "accent": "en-GB",
+   "minutes": 3,
+   "lines": [
+    {
+     "s": "Buyer",
+     "t": "Thanks for coming in. I have to be direct: the new price is nine per cent above the contract."
+    },
+    {
+     "s": "Supplier",
+     "t": "It is, and I am not going to pretend otherwise. Cotton is up fourteen per cent since January."
+    },
+    {
+     "s": "Buyer",
+     "t": "I accept that the input cost is real. What I cannot accept is passing all of it to us in one quarter."
+    },
+    {
+     "s": "Supplier",
+     "t": "What would work for you?"
+    },
+    {
+     "s": "Buyer",
+     "t": "A staged increase: four per cent now, the rest in January, and a fixed price for the following twelve months."
+    },
+    {
+     "s": "Supplier",
+     "t": "The fixed price is difficult. If cotton moves again, I carry the risk alone."
+    },
+    {
+     "s": "Buyer",
+     "t": "Then let's share it. A cap and a floor: if the price moves more than five per cent either way, we reopen the conversation."
+    },
+    {
+     "s": "Supplier",
+     "t": "That is reasonable. I would want a minimum volume commitment in return."
+    },
+    {
+     "s": "Buyer",
+     "t": "How much?"
+    },
+    {
+     "s": "Supplier",
+     "t": "Eighty per cent of last year's volume, and a twelve-month notice period."
+    },
+    {
+     "s": "Buyer",
+     "t": "I can offer seventy-five per cent and six months' notice, with a review at the end of the first year."
+    },
+    {
+     "s": "Supplier",
+     "t": "Seventy-five and nine months, and I will hold the four per cent until April rather than January."
+    },
+    {
+     "s": "Buyer",
+     "t": "Agreed. I will send the revised draft this afternoon."
+    }
+   ],
+   "questions": [
+    {
+     "q": "How much has cotton risen since January?",
+     "options": [
+      "Four per cent",
+      "Nine per cent",
+      "Fourteen per cent",
+      "Twenty per cent"
+     ],
+     "answer": 2,
+     "explain": "\"Cotton is up fourteen per cent since January.\"",
+     "explainAr": "القطن زاد ١٤٪ من يناير."
+    },
+    {
+     "q": "What does the buyer propose for the price increase?",
+     "options": [
+      "To refuse it completely",
+      "A staged increase with a fixed price afterwards",
+      "To pay it all at once",
+      "To change supplier"
+     ],
+     "answer": 1,
+     "explain": "Four per cent now, the rest in January, then a fixed price for a year.",
+     "explainAr": "٤٪ دلوقتي والباقي في يناير، وبعدها سعر ثابت سنة."
+    },
+    {
+     "q": "What is the supplier's objection to a fixed price?",
+     "options": [
+      "It is illegal",
+      "He would carry all the risk alone",
+      "It is too low",
+      "It is too short"
+     ],
+     "answer": 1,
+     "explain": "\"If cotton moves again, I carry the risk alone.\"",
+     "explainAr": "لو القطن اتحرك تاني، هو اللي هيشيل المخاطرة لوحده."
+    },
+    {
+     "q": "What mechanism do they agree on for price movement?",
+     "options": [
+      "A discount",
+      "A cap and a floor, reopening above five per cent either way",
+      "A fixed price with no review",
+      "Quarterly renegotiation"
+     ],
+     "answer": 1,
+     "explain": "A cap and a floor: reopen if the price moves more than five per cent.",
+     "explainAr": "سقف وأرضية: يعيدوا الكلام لو السعر اتحرك أكتر من ٥٪."
+    },
+    {
+     "q": "What volume commitment is finally agreed?",
+     "options": [
+      "Sixty per cent",
+      "Seventy-five per cent",
+      "Eighty per cent",
+      "One hundred per cent"
+     ],
+     "answer": 1,
+     "explain": "The buyer offers seventy-five per cent and the supplier accepts.",
+     "explainAr": "المشتري عرض ٧٥٪ والمورد وافق."
+    }
+   ]
+  },
+  {
+   "id": "sleep-research-podcast",
+   "title": "A Podcast Clip About Sleep Research",
+   "setting": "A researcher explains what a large sleep study did and did not show",
+   "accent": "en-US",
+   "minutes": 3,
+   "lines": [
+    {
+     "s": "Host",
+     "t": "Your study is often summarised as 'eight hours or nothing'. Is that what you found?"
+    },
+    {
+     "s": "Researcher",
+     "t": "No, and I would like to correct that. We found an association between short sleep and poorer cognitive performance, not a threshold."
+    },
+    {
+     "s": "Host",
+     "t": "So what does the data actually show?"
+    },
+    {
+     "s": "Researcher",
+     "t": "Between six and eight hours, the differences were small. Below six, they became substantial, and below five they were large."
+    },
+    {
+     "s": "Host",
+     "t": "And the headline figure of eight hours?"
+    },
+    {
+     "s": "Researcher",
+     "t": "Eight was the average in our sample, not a target. People vary. Some function well on seven."
+    },
+    {
+     "s": "Host",
+     "t": "What about the claim that sleep cannot be recovered at the weekend?"
+    },
+    {
+     "s": "Researcher",
+     "t": "That one is more supported than people expect. Cognitive measures improved after recovery sleep, but not fully, and not on every measure."
+    },
+    {
+     "s": "Host",
+     "t": "What would you want a listener to take away?"
+    },
+    {
+     "s": "Researcher",
+     "t": "Protect the first six hours before you worry about the eighth. And be suspicious of any advice that gives one number for everybody."
+    },
+    {
+     "s": "Host",
+     "t": "Including yours?"
+    },
+    {
+     "s": "Researcher",
+     "t": "Especially mine."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What did the study actually find?",
+     "options": [
+      "A strict eight-hour threshold",
+      "An association between short sleep and poorer cognitive performance",
+      "That sleep does not matter",
+      "That everyone needs nine hours"
+     ],
+     "answer": 1,
+     "explain": "An association, not a threshold.",
+     "explainAr": "علاقة ارتباط، مش حد فاصل."
+    },
+    {
+     "q": "At what point did the differences become large?",
+     "options": [
+      "Below eight hours",
+      "Below seven",
+      "Below six",
+      "Below five"
+     ],
+     "answer": 3,
+     "explain": "Substantial below six, large below five.",
+     "explainAr": "الفرق بقى كبير تحت الستة، وأكبر تحت الخمسة."
+    },
+    {
+     "q": "What does the researcher say about eight hours?",
+     "options": [
+      "It is a target for everyone",
+      "It was the average in the sample, not a target",
+      "It is too much",
+      "It is the legal minimum"
+     ],
+     "answer": 1,
+     "explain": "\"Eight was the average in our sample, not a target.\"",
+     "explainAr": "تمانية كانت متوسط العينة، مش هدف."
+    },
+    {
+     "q": "What does the evidence say about weekend recovery sleep?",
+     "options": [
+      "It fully repairs the week",
+      "It helps on some measures but not fully",
+      "It makes things worse",
+      "There is no evidence at all"
+     ],
+     "answer": 1,
+     "explain": "Cognitive measures improved but not fully, and not on every measure.",
+     "explainAr": "القياسات اتحسنت بس مش بالكامل ومش في كل حاجة."
+    },
+    {
+     "q": "What is the researcher's main advice?",
+     "options": [
+      "Sleep nine hours",
+      "Protect the first six hours and distrust single-number advice",
+      "Sleep at weekends only",
+      "Take supplements"
+     ],
+     "answer": 1,
+     "explain": "Protect the first six hours; be suspicious of one number for everybody.",
+     "explainAr": "احمي أول ست ساعات، واشك في رقم واحد للكل."
+    }
+   ]
+  },
+  {
+   "id": "council-housing-meeting",
+   "title": "A Council Meeting on Housing",
+   "setting": "A councillor defends a new policy against residents' questions",
+   "accent": "en-GB",
+   "minutes": 3,
+   "lines": [
+    {
+     "s": "Chair",
+     "t": "Item four: the empty homes policy. Councillor Ahmed will present, then we take questions."
+    },
+    {
+     "s": "Ahmed",
+     "t": "Thank you. There are 2,300 homes in this borough that have been empty for over a year. We are introducing a council tax premium of three hundred per cent on those properties."
+    },
+    {
+     "s": "Resident",
+     "t": "My mother's flat has been empty since she went into care. Why should we pay three hundred per cent?"
+    },
+    {
+     "s": "Ahmed",
+     "t": "There are exemptions, and that case is one of them. The premium applies to properties that are empty and not being prepared for sale, rent or occupation."
+    },
+    {
+     "s": "Resident",
+     "t": "And if the owner cannot afford to repair the property?"
+    },
+    {
+     "s": "Ahmed",
+     "t": "Then there is a grant scheme, which is deliberately small and slow, because we want to fund repairs, not landlords."
+    },
+    {
+     "s": "Resident",
+     "t": "How many homes do you expect to come back into use?"
+    },
+    {
+     "s": "Ahmed",
+     "t": "Our estimate is between two and four hundred in the first three years. I would rather give a range than a promise."
+    },
+    {
+     "s": "Chair",
+     "t": "One more question, then we vote."
+    },
+    {
+     "s": "Resident",
+     "t": "Will the money from the premium stay in housing?"
+    },
+    {
+     "s": "Ahmed",
+     "t": "By law, it must. It goes into the housing revenue account, and the figures are published every quarter."
+    },
+    {
+     "s": "Chair",
+     "t": "Thank you. We move to the vote."
+    }
+   ],
+   "questions": [
+    {
+     "q": "How many homes have been empty for over a year?",
+     "options": [
+      "230",
+      "2,300",
+      "300",
+      "23,000"
+     ],
+     "answer": 1,
+     "explain": "\"There are 2,300 homes ... empty for over a year.\"",
+     "explainAr": "٢٣٠٠ وحدة فاضية أكتر من سنة."
+    },
+    {
+     "q": "What is the policy?",
+     "options": [
+      "A ban on empty homes",
+      "A three hundred per cent council tax premium",
+      "A compulsory purchase",
+      "A rent freeze"
+     ],
+     "answer": 1,
+     "explain": "A council tax premium of three hundred per cent.",
+     "explainAr": "زيادة ضريبة عقارية ٣٠٠٪."
+    },
+    {
+     "q": "What happens to the case of a flat whose owner is in care?",
+     "options": [
+      "It pays the premium",
+      "It is exempt",
+      "It is sold",
+      "It is ignored"
+     ],
+     "answer": 1,
+     "explain": "\"There are exemptions, and that case is one of them.\"",
+     "explainAr": "في إعفاءات، والحالة دي واحدة منها."
+    },
+    {
+     "q": "Why is the grant scheme small and slow?",
+     "options": [
+      "To save money",
+      "To fund repairs rather than landlords",
+      "Because nobody applied",
+      "Because it is temporary"
+     ],
+     "answer": 1,
+     "explain": "\"We want to fund repairs, not landlords.\"",
+     "explainAr": "عشان يمولو التصليح مش الملاك."
+    },
+    {
+     "q": "How does the councillor answer the estimate question?",
+     "options": [
+      "With a single number",
+      "With a range of two to four hundred",
+      "By refusing to answer",
+      "By promising a thousand"
+     ],
+     "answer": 1,
+     "explain": "\"Our estimate is between two and four hundred.\"",
+     "explainAr": "قدّر بين ٢٠٠ و٤٠٠."
+    }
+   ]
+  },
+  {
+   "id": "appraisal-conversation",
+   "title": "A Job Appraisal Conversation",
+   "setting": "A manager and an employee discuss a difficult year",
+   "accent": "en-US",
+   "minutes": 3,
+   "lines": [
+    {
+     "s": "Manager",
+     "t": "Let's start with what went well. The migration project landed on time and under budget."
+    },
+    {
+     "s": "Employee",
+     "t": "Thank you. I would like to talk about the second half of the year as well, because it was harder."
+    },
+    {
+     "s": "Manager",
+     "t": "Agreed. Your delivery slipped on two projects in September and October. What happened?"
+    },
+    {
+     "s": "Employee",
+     "t": "My workload doubled when Samira left, and I did not ask for help early enough. That is on me."
+    },
+    {
+     "s": "Manager",
+     "t": "I would accept part of that. The workload decision was mine, and I did not review it until November."
+    },
+    {
+     "s": "Employee",
+     "t": "I would like clearer priorities rather than more hours. Three projects were marked urgent."
+    },
+    {
+     "s": "Manager",
+     "t": "That is fair, and it is something I can change. What would you like to develop this year?"
+    },
+    {
+     "s": "Employee",
+     "t": "I want to lead one project properly, with a budget and a small team, rather than contribute to five."
+    },
+    {
+     "s": "Manager",
+     "t": "There is a candidate in the second quarter. It is not a promotion, but it is a real project lead role."
+    },
+    {
+     "s": "Employee",
+     "t": "I would take that. Can we agree a review after eight weeks rather than at the end?"
+    },
+    {
+     "s": "Manager",
+     "t": "Yes. I will write it up, and we will meet in week eight."
+    },
+    {
+     "s": "Employee",
+     "t": "Thank you. That is more useful than a rating."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What went well according to the manager?",
+     "options": [
+      "The appraisal itself",
+      "The migration project: on time and under budget",
+      "The second half of the year",
+      "The team size"
+     ],
+     "answer": 1,
+     "explain": "The migration project landed on time and under budget.",
+     "explainAr": "مشروع الترحيل خلص في الوقت وتحت الميزانية."
+    },
+    {
+     "q": "Why did delivery slip in September and October?",
+     "options": [
+      "The employee was on holiday",
+      "The workload doubled after a colleague left and help was not requested early",
+      "The budget was cut",
+      "The manager changed priorities weekly"
+     ],
+     "answer": 1,
+     "explain": "The workload doubled when Samira left and he did not ask for help early.",
+     "explainAr": "حجم الشغل اتضاعف بعد ما سامية سابت ومطلبش مساعدة بدري."
+    },
+    {
+     "q": "How does the manager respond to the employee's admission?",
+     "options": [
+      "He denies it",
+      "He accepts part of the responsibility",
+      "He changes the subject",
+      "He offers a pay rise"
+     ],
+     "answer": 1,
+     "explain": "\"I would accept part of that. The workload decision was mine.\"",
+     "explainAr": "قال إنه بياخد جزء من المسؤولية."
+    },
+    {
+     "q": "What does the employee ask for instead of more hours?",
+     "options": [
+      "More money",
+      "Clearer priorities",
+      "Fewer projects overall",
+      "A new team"
+     ],
+     "answer": 1,
+     "explain": "\"I would like clearer priorities rather than more hours.\"",
+     "explainAr": "عايز أولويات أوضح بدل ساعات أكتر."
+    },
+    {
+     "q": "What do they agree about the review?",
+     "options": [
+      "To review at the end of the year",
+      "To review after eight weeks",
+      "No review",
+      "A monthly review"
+     ],
+     "answer": 1,
+     "explain": "They agree to meet in week eight.",
+     "explainAr": "اتفقوا على مراجعة في الأسبوع التامن."
+    }
+   ]
+  }
+ ]
+}
