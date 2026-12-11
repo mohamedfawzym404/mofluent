@@ -1,0 +1,1013 @@
+{
+ "level": "c2",
+ "lessons": [
+  {
+   "id": "c2-aspect",
+   "title": "Aspect: what the tense alone cannot say",
+   "titleAr": "الجهة الزمنية: اللي الزمن لوحده مش بيقوله",
+   "summary": "Perfect continuous forms and the difference between an event and a process.",
+   "explainAr": "الأزمنة في الإنجليزي مش بتقول الوقت بس، لكن كمان بتقول إحنا شايفين الحدث كحدث مكتمل ولا كعملية مستمرة. I have painted the room (خلصت) مقابل I have been painting the room (لسه مستمرة أو أثرها باين). future perfect continuous (will have been working) بيأكد على مدة العملية قبل نقطة في المستقبل. في الأسلوب الرسمي كمان بنستخدم الماضي التام المستمر لتفسير أثر ظاهر: The ground was wet; it had been raining.",
+   "rules": [
+    {
+     "en": "Completed vs ongoing: I have read it / I have been reading it.",
+     "ar": "مكتمل مقابل مستمر."
+    },
+    {
+     "en": "Future perfect continuous emphasises duration: By June I will have been teaching for ten years.",
+     "ar": "مدة العملية لحد نقطة مستقبلية."
+    },
+    {
+     "en": "Past perfect continuous explains visible evidence: had been raining.",
+     "ar": "الماضي التام المستمر لتفسير أثر ظاهر."
+    },
+    {
+     "en": "State verbs resist the continuous: I have known, not I have been knowing.",
+     "ar": "أفعال الحالة مش بتاخد المستمر."
+    },
+    {
+     "en": "Repeated actions with a result: I have been meaning to call you.",
+     "ar": "تكرار بنتيجة حاضرة."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I have been reading the file all morning, and I am still not sure.",
+     "ar": "أنا بقرا الملف الصبح كله، ولسه مش متأكد."
+    },
+    {
+     "en": "By the time she retires she will have been editing this journal for twenty years.",
+     "ar": "لما تتقاعد تكون كملت عشرين سنة في تحرير المجلة دي."
+    },
+    {
+     "en": "The pavement was dry, though it had been raining an hour earlier.",
+     "ar": "الرصيف كان ناشف، رغم إنه كان بيمطر قبلها بساعة."
+    },
+    {
+     "en": "He has been trying to reach you since Monday.",
+     "ar": "هو بيحاول يوصل لك من يوم الاثنين."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I have been knowing her for years.",
+     "right": "I have known her for years.",
+     "whyAr": "know فعل حالة ومش بياخد المستمر."
+    },
+    {
+     "wrong": "She will have worked here for ten years by June, and she is still counting.",
+     "right": "By June she will have been working here for ten years.",
+     "whyAr": "التأكيد على المدة المستمرة محتاج future perfect continuous."
+    },
+    {
+     "wrong": "I have painted the room, so it smells of paint.",
+     "right": "I have been painting the room, so it smells of paint.",
+     "whyAr": "الأثر الظاهر بيرجّح المستمر."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "The road is wet; it ___ all night.",
+     "options": [
+      "has been raining",
+      "has rained",
+      "rains",
+      "rained"
+     ],
+     "answer": 0,
+     "explain": "Visible evidence plus duration: has been raining.",
+     "explainAr": "أثر ظاهر مع مدة: has been raining."
+    },
+    {
+     "q": "By next April he ___ in the department for a decade.",
+     "options": [
+      "will have been working",
+      "will work",
+      "will have worked",
+      "has been working"
+     ],
+     "answer": 0,
+     "explain": "Future perfect continuous stresses the duration.",
+     "explainAr": "المدة المستمرة لحد المستقبل."
+    },
+    {
+     "q": "I ___ her since we were at school.",
+     "options": [
+      "have known",
+      "have been knowing",
+      "know",
+      "had known"
+     ],
+     "answer": 0,
+     "explain": "Know is a state verb; no continuous.",
+     "explainAr": "know فعل حالة بدون مستمر."
+    },
+    {
+     "q": "She ___ the report for three hours when the power failed.",
+     "options": [
+      "had been writing",
+      "was writing",
+      "has been writing",
+      "wrote"
+     ],
+     "answer": 0,
+     "explain": "Duration before a past event: had been writing.",
+     "explainAr": "مدة قبل حدث ماضي: had been writing."
+    },
+    {
+     "q": "Why are your hands blue? — I ___ the shutters.",
+     "options": [
+      "have been painting",
+      "have painted",
+      "paint",
+      "painted"
+     ],
+     "answer": 0,
+     "explain": "Present evidence from an ongoing activity.",
+     "explainAr": "أثر حاضر من نشاط مستمر."
+    }
+   ]
+  },
+  {
+   "id": "c2-fronting",
+   "title": "Fronting: putting something else first",
+   "titleAr": "التقديم: تحط حاجة تانية في الأول",
+   "summary": "Object fronting, adverbial fronting and the emphasis they create.",
+   "explainAr": "الإنجليزي ترتيبه الطبيعي فاعل + فعل + مفعول، لكن في الأسلوب الأدبي والرسمي ممكن نقدّم المفعول أو الظرف للبداية للتأكيد: This I cannot accept. / Down the corridor came a figure. النوع التاني (adverbial fronting) بيعكس ترتيب الفعل والفاعل لو الفعل حركة ومكان. كمان فيه التقديم للتباين: Cheap it is not. القاعدة: التقديم بيلفت النظر، فاستخدمه لما يكون العنصر المقدّم فعلًا هو المهم، ومتحطهوش في كل جملة.",
+   "rules": [
+    {
+     "en": "Object first: That argument I have never found convincing.",
+     "ar": "المفعول في الأول للتأكيد."
+    },
+    {
+     "en": "Adverbial + inversion of movement verbs: On the table lay three letters.",
+     "ar": "ظرف + قلب الترتيب مع أفعال الحركة."
+    },
+    {
+     "en": "Contrastive fronting: Cheap it is not.",
+     "ar": "تقديم للمقابلة."
+    },
+    {
+     "en": "Negative adverbials take inversion: Never have I seen such a thing.",
+     "ar": "الظروف المنفية بتاخد قلب ترتيب."
+    },
+    {
+     "en": "Use sparingly: fronting loses force when repeated.",
+     "ar": "استخدمها بحساب."
+    }
+   ],
+   "examples": [
+    {
+     "en": "This I can accept; the rest I cannot.",
+     "ar": "ده أقدر أقبله؛ الباقي لأ."
+    },
+    {
+     "en": "At the end of the hall stood a single chair.",
+     "ar": "في آخر الصالة كان واقف كرسي واحد."
+    },
+    {
+     "en": "Rarely does a report change a policy this quickly.",
+     "ar": "نادرًا ما تقرير يغيّر سياسة بالسرعة دي."
+    },
+    {
+     "en": "Difficult the work was; dull it was not.",
+     "ar": "الشغل كان صعب؛ لكنه مكانش ممل."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Never I have seen such a thing.",
+     "right": "Never have I seen such a thing.",
+     "whyAr": "الظرف المنفي في الأول بياخد قلب ترتيب."
+    },
+    {
+     "wrong": "At the end of the hall a chair stood single.",
+     "right": "At the end of the hall stood a single chair.",
+     "whyAr": "مع أفعال الحركة والمكان بنقلب الترتيب."
+    },
+    {
+     "wrong": "This I cannot accept it.",
+     "right": "This I cannot accept.",
+     "whyAr": "لو المفعول اتقدم متكررش بـ it."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "Never ___ such a careless mistake.",
+     "options": [
+      "have I seen",
+      "I have seen",
+      "I saw",
+      "did I saw"
+     ],
+     "answer": 0,
+     "explain": "Negative fronting takes inversion.",
+     "explainAr": "الظرف المنفي في الأول بياخد قلب ترتيب."
+    },
+    {
+     "q": "On the wall ___ a map of the old city.",
+     "options": [
+      "hung",
+      "was hanging it",
+      "it hung",
+      "hanging"
+     ],
+     "answer": 0,
+     "explain": "Fronted place + movement verb: hung a map.",
+     "explainAr": "ظرف مكان + فعل حركة: hung."
+    },
+    {
+     "q": "That proposal I ___ support.",
+     "options": [
+      "cannot",
+      "cannot it",
+      "do not it",
+      "not can"
+     ],
+     "answer": 0,
+     "explain": "Fronted object is not repeated with a pronoun.",
+     "explainAr": "المفعول المقدّم مش بيتكرر بضمير."
+    },
+    {
+     "q": "Rarely ___ a decision been so widely criticised.",
+     "options": [
+      "has",
+      "was",
+      "did",
+      "is"
+     ],
+     "answer": 0,
+     "explain": "Rarely + has + subject + p.p.",
+     "explainAr": "Rarely + has + فاعل + p.p."
+    },
+    {
+     "q": "Cheap it ___ not, but it lasts.",
+     "options": [
+      "is",
+      "does",
+      "was being",
+      "has"
+     ],
+     "answer": 0,
+     "explain": "Contrastive fronting keeps normal order after the fronted adjective.",
+     "explainAr": "التقديم للمقابلة بيحافظ على الترتيب بعد الصفة."
+    }
+   ]
+  },
+  {
+   "id": "c2-register",
+   "title": "Register: the same sentence, three ways",
+   "titleAr": "المستوى اللغوي: نفس الجملة بتلات طرق",
+   "summary": "Choosing between formal, neutral and informal wording, and why mixing them reads as error.",
+   "explainAr": "الregister هو مستوى الرسمية. نفس المعنى ممكن يتقال: formal (We regret to inform you that your application has been unsuccessful)، neutral (I'm afraid your application wasn't successful)، informal (Sorry, you didn't get it). الغلط مش في المستوى نفسه، لكن في الخلط: كلمة عامية في خطاب رسمي، أو صيغة بيروقراطية في محادثة. في الكتابة الأكاديمية بنتجنب الاختصارات والأفعال المركبة (get, put off) ونستخدم instead formal equivalents.",
+   "rules": [
+    {
+     "en": "Formal: no contractions, no phrasal verbs where a single verb exists.",
+     "ar": "الرسمي: بدون اختصارات."
+    },
+    {
+     "en": "Neutral: standard contractions are acceptable.",
+     "ar": "المحايد: الاختصارات مقبولة."
+    },
+    {
+     "en": "Informal: phrasal verbs, short clauses, direct address.",
+     "ar": "غير الرسمي: أفعال مركبة وجمل قصيرة."
+    },
+    {
+     "en": "Consistency matters more than level: do not switch mid-paragraph.",
+     "ar": "الثبات أهم من المستوى."
+    },
+    {
+     "en": "Hedging increases with formality; directness with informality.",
+     "ar": "التحفظ بيزيد مع الرسمية."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Formal: The committee will consider the matter at its next meeting.",
+     "ar": "رسمي: اللجنة هتنظر في الموضوع في اجتماعها القادم."
+    },
+    {
+     "en": "Neutral: The committee will talk about it next time.",
+     "ar": "محايد: اللجنة هتتكلم فيه المرة الجاية."
+    },
+    {
+     "en": "Informal: They'll bring it up next meeting.",
+     "ar": "غير رسمي: هما هيرفعوه الاجتماع الجاي."
+    },
+    {
+     "en": "Formal: We regret that we are unable to extend the deadline.",
+     "ar": "رسمي: نأسف إننا مش قادرين نمدد الموعد."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "We regret to inform you that we can't do it.",
+     "right": "We regret to inform you that we are unable to do so.",
+     "whyAr": "الاختصار مش متناسب مع الصيغة الرسمية."
+    },
+    {
+     "wrong": "The committee will look into the matter at its next meeting, innit.",
+     "right": "The committee will look into the matter at its next meeting.",
+     "whyAr": "خلط بين مستويين في جملة واحدة."
+    },
+    {
+     "wrong": "Kindly be advised to check the attachment before replying back.",
+     "right": "Please check the attachment before replying.",
+     "whyAr": "البيروقراطية الزايدة بتضعف الوضوح."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "Which is most appropriate in a formal report?",
+     "options": [
+      "We can't meet the deadline.",
+      "We are unable to meet the deadline.",
+      "We won't make it.",
+      "No way we hit the date."
+     ],
+     "answer": 1,
+     "explain": "No contraction and a formal equivalent.",
+     "explainAr": "بدون اختصار وبصيغة رسمية."
+    },
+    {
+     "q": "Which sentence mixes registers?",
+     "options": [
+      "The board approved the plan.",
+      "The board gave the plan the green light, so to speak, in its formal resolution.",
+      "The board approved the plan in its formal resolution.",
+      "The plan was approved."
+     ],
+     "answer": 1,
+     "explain": "An idiom inside a formal sentence mixes levels.",
+     "explainAr": "تعبير عامي جوه جملة رسمية خلط."
+    },
+    {
+     "q": "The phrasal verb 'put off' in formal writing is better replaced by",
+     "options": [
+      "postpone",
+      "delay it",
+      "push back",
+      "hold"
+     ],
+     "answer": 0,
+     "explain": "Postpone is the single formal verb.",
+     "explainAr": "postpone هو الفعل الرسمي."
+    },
+    {
+     "q": "Hedging tends to",
+     "options": [
+      "decrease with formality",
+      "increase with formality",
+      "disappear in academic writing",
+      "be informal"
+     ],
+     "answer": 1,
+     "explain": "Formal writing hedges more.",
+     "explainAr": "الكتابة الرسمية بتحتوي تحفظ أكتر."
+    },
+    {
+     "q": "The main rule about register is",
+     "options": [
+      "always be formal",
+      "keep it consistent",
+      "always be informal",
+      "use both"
+     ],
+     "answer": 1,
+     "explain": "Consistency matters more than level.",
+     "explainAr": "الثبات أهم من المستوى."
+    }
+   ]
+  },
+  {
+   "id": "c2-noun-phrases",
+   "title": "Complex noun phrases: premodification",
+   "titleAr": "العبارات الاسمية المركبة: التعديل القبلي",
+   "summary": "The dense noun phrase of academic English, and how to unpack it.",
+   "explainAr": "الإنجليزي الأكاديمي بيكثّف المعلومة قبل الاسم: a long-term soil-degradation monitoring programme. ده premodification: أسماء وصفات بتتكدس قبل الاسم الأساسي، وآخر اسم هو الأساسي. القارئ لازم يفكها من الآخر للأول. العيب: التكديس بيخلي الجملة غامضة وصعبة. القاعدة العملية: متحطش أكتر من تلات كلمات قبل الاسم، وفكّ الباقي بـ of أو جملة relative.",
+   "rules": [
+    {
+     "en": "The last noun is the head: a soil degradation study is a study.",
+     "ar": "آخر اسم هو الأساسي."
+    },
+    {
+     "en": "Hyphenate compound modifiers: a long-term plan.",
+     "ar": "شرطة للوصف المركب."
+    },
+    {
+     "en": "Unpack from the right: the monitoring of soil degradation in the long term.",
+     "ar": "فكها من اليمين للشمال."
+    },
+    {
+     "en": "Limit stacking to two or three words.",
+     "ar": "حد أقصى تلات كلمات."
+    },
+    {
+     "en": "Use of-phrases to break ambiguity.",
+     "ar": "استخدم of للتوضيح."
+    }
+   ],
+   "examples": [
+    {
+     "en": "A soil-degradation monitoring programme was launched in 2019.",
+     "ar": "برنامج مراقبة تدهور التربة اتبدأ في ٢٠١٩."
+    },
+    {
+     "en": "Their decision-making process excluded the field staff.",
+     "ar": "عملية اتخاذ القرار عندهم استبعدت موظفي الميدان."
+    },
+    {
+     "en": "A twenty-year follow-up study of the same cohort.",
+     "ar": "دراسة متابعة لعشرين سنة لنفس المجموعة."
+    },
+    {
+     "en": "The committee's long-standing refusal to publish the minutes.",
+     "ar": "رفض اللجنة القديم نشر المحضر."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "A soil degradation monitoring programme long term study results review.",
+     "right": "A review of the long-term results of the soil-degradation monitoring programme.",
+     "whyAr": "التكديس الزايد بيخلي المعنى غير واضح."
+    },
+    {
+     "wrong": "A long term plan.",
+     "right": "A long-term plan.",
+     "whyAr": "الوصف المركب بياخد شرطة."
+    },
+    {
+     "wrong": "The decision making process of them.",
+     "right": "Their decision-making process.",
+     "whyAr": "بنستخدم الضمير المتصل بدل of them."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "In 'a staff training programme', the head noun is",
+     "options": [
+      "staff",
+      "training",
+      "programme",
+      "a"
+     ],
+     "answer": 2,
+     "explain": "The last noun is the head.",
+     "explainAr": "آخر اسم هو الأساسي."
+    },
+    {
+     "q": "Which is correctly punctuated?",
+     "options": [
+      "a long term strategy",
+      "a long-term strategy",
+      "a longterm strategy",
+      "a long, term strategy"
+     ],
+     "answer": 1,
+     "explain": "Compound modifier takes a hyphen.",
+     "explainAr": "الوصف المركب بياخد شرطة."
+    },
+    {
+     "q": "The clearest version of 'a data quality assessment methodology review' is",
+     "options": [
+      "a review of the methodology for assessing data quality",
+      "a data quality assessment methodology review process",
+      "a review data quality",
+      "assessing data review"
+     ],
+     "answer": 0,
+     "explain": "Unpacking with of-phrases clarifies it.",
+     "explainAr": "فكها بـ of بيوضحها."
+    },
+    {
+     "q": "Which sentence avoids over-stacking?",
+     "options": [
+      "The policy implementation failure analysis report was delayed.",
+      "The report analysing why the policy failed was delayed.",
+      "The policy failure implementation analysis report delay occurred.",
+      "Analysis of report policy."
+     ],
+     "answer": 1,
+     "explain": "A clause replaces the stack.",
+     "explainAr": "جملة بدل التكديس."
+    },
+    {
+     "q": "'Their decision-making process' is preferred to",
+     "options": [
+      "the decision-making process of them",
+      "them decision process",
+      "the process decision",
+      "decision process theirs"
+     ],
+     "answer": 0,
+     "explain": "The possessive replaces the of-phrase.",
+     "explainAr": "الملكية بتغني عن of them."
+    }
+   ]
+  },
+  {
+   "id": "c2-idiom-verbs",
+   "title": "Verb patterns that change the meaning",
+   "titleAr": "أنماط الأفعال اللي بتغيّر المعنى",
+   "summary": "remember/forget/stop/try/regret with gerund or infinitive.",
+   "explainAr": "بعض الأفعال بتاخد gerund أو infinitive بمعنى مختلف تمامًا: remember doing (افتكرت إنك عملتها) مقابل remember to do (افتكرت إنك لازم تعملها)، stop doing (بطّلت) مقابل stop to do (وقفت عشان تعمل حاجة)، try doing (جربت كحل) مقابل try to do (حاولت)، regret doing (ندمت على فعل) مقابل regret to say (أسف أقول). الفرق مش شكلي، هو فرق في المعنى نفسه.",
+   "rules": [
+    {
+     "en": "remember doing = recall; remember to do = not forget to do.",
+     "ar": "remember doing مقابل to do."
+    },
+    {
+     "en": "stop doing = cease; stop to do = pause in order to do.",
+     "ar": "stop doing مقابل to do."
+    },
+    {
+     "en": "try doing = experiment; try to do = attempt.",
+     "ar": "try doing مقابل to do."
+    },
+    {
+     "en": "regret doing = be sorry about the past; regret to say = formal announcement.",
+     "ar": "regret doing مقابل to say."
+    },
+    {
+     "en": "go on doing = continue; go on to do = move to the next thing.",
+     "ar": "go on doing مقابل to do."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I remember locking the door, so I am not going back.",
+     "ar": "فاكر إني قفلت الباب، فمش راجع."
+    },
+    {
+     "en": "Remember to lock the door when you leave.",
+     "ar": "افتكر تقفل الباب لما تمشي."
+    },
+    {
+     "en": "He stopped to check his notes before answering.",
+     "ar": "وقف عشان يراجع ملاحظاته قبل ما يجاوب."
+    },
+    {
+     "en": "We regret to inform you that the venue has changed.",
+     "ar": "نأسف نبلغك إن المكان اتغير."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Please remember locking the door.",
+     "right": "Please remember to lock the door.",
+     "whyAr": "التعليمة عن المستقبل محتاجة to + مصدر."
+    },
+    {
+     "wrong": "He stopped smoking to rest.",
+     "right": "He stopped to smoke a cigarette and rest.",
+     "whyAr": "المعنى اختلف: stop to do معناها وقف عشان يعمل حاجة."
+    },
+    {
+     "wrong": "I regret to tell you that I forgot the meeting yesterday.",
+     "right": "I regret telling you that I forgot the meeting.",
+     "whyAr": "الندم على فعل ماضي بـ regret + ing."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "I clearly remember ___ the file before I left.",
+     "options": [
+      "sending",
+      "to send",
+      "send",
+      "sent"
+     ],
+     "answer": 0,
+     "explain": "Remember + gerund means recall.",
+     "explainAr": "remember + ing معناها افتكر."
+    },
+    {
+     "q": "___ to switch off the lights before you go.",
+     "options": [
+      "Remember",
+      "Remembering",
+      "To remember",
+      "Remembered"
+     ],
+     "answer": 0,
+     "explain": "Imperative remember + to do.",
+     "explainAr": "أمر: remember to do."
+    },
+    {
+     "q": "The engine was overheating, so we stopped ___ it.",
+     "options": [
+      "to check",
+      "checking",
+      "check",
+      "checked"
+     ],
+     "answer": 0,
+     "explain": "Stop to do = pause in order to do.",
+     "explainAr": "stop to do = وقف عشان يعمل."
+    },
+    {
+     "q": "He has stopped ___ sugar in his coffee.",
+     "options": [
+      "taking",
+      "to take",
+      "take",
+      "took"
+     ],
+     "answer": 0,
+     "explain": "Stop + gerund means cease.",
+     "explainAr": "stop + ing معناها بطّل."
+    },
+    {
+     "q": "If the page is blank, try ___ the document again.",
+     "options": [
+      "opening",
+      "to open",
+      "open",
+      "opened"
+     ],
+     "answer": 0,
+     "explain": "Try + gerund suggests an experiment.",
+     "explainAr": "try + ing معناها جرب كحل."
+    }
+   ]
+  },
+  {
+   "id": "c2-cohesion",
+   "title": "Cohesion: how a paragraph holds together",
+   "titleAr": "التماسك: إزاي الفقرة بتتماسك",
+   "summary": "Reference chains, substitution and the linking that is invisible when it works.",
+   "explainAr": "الفقرة المتينة مش سلسلة جمل منفصلة، لكن شبكة إحالات: this، that، such، the former، the latter، do so، one. لو الإحالة مش واضحة القارئ بيتوه. القاعدة العملية: كل this أو that لازم يكون واضح بيرجع لإيه، ومتستخدمش this لوحدها للرجوع لفكرة كبيرة من غير اسم: This development... أحسن من This... كمان التكرار المقصود لمصطلح أساسي أفضل من التنويع بمرادفات غامضة.",
+   "rules": [
+    {
+     "en": "This + noun summarises the previous sentence: This shift ...",
+     "ar": "this + اسم لتلخيص السابق."
+    },
+    {
+     "en": "the former / the latter refer to two things in order.",
+     "ar": "the former و the latter."
+    },
+    {
+     "en": "Substitution: do so, one, the same.",
+     "ar": "الاستبدال بـ do so و one."
+    },
+    {
+     "en": "Keep key terms stable rather than varying synonyms.",
+     "ar": "ثبّت المصطلح الأساسي."
+    },
+    {
+     "en": "Each paragraph should have one controlling idea, referred to more than once.",
+     "ar": "فكرة واحدة مسيطرة لكل فقرة."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The rule was withdrawn in 2019. This reversal surprised the staff.",
+     "ar": "القاعدة اتسحبت في ٢٠١٩. الرجوع ده فاجأ الموظفين."
+    },
+    {
+     "en": "Two options were offered: a delay or a smaller scope. The latter was chosen.",
+     "ar": "اتقدم اختيارين: تأخير أو نطاق أصغر. التاني اتختار."
+    },
+    {
+     "en": "The committee asked for the data, and the ministry provided it.",
+     "ar": "اللجنة طلبت البيانات والوزارة قدمتها."
+    },
+    {
+     "en": "Trust, once lost, is expensive to rebuild. That expense is the subject of this report.",
+     "ar": "الثقة لما بتضيع إعادة بنائها غالية. التكلفة دي موضوع التقرير."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "The rule was withdrawn. This surprised everyone.",
+     "right": "The rule was withdrawn. This reversal surprised everyone.",
+     "whyAr": "this لوحدها مش واضحة بيرجع لإيه."
+    },
+    {
+     "wrong": "Two options were offered: a delay or a smaller scope. The former was chosen, meaning the smaller scope.",
+     "right": "Two options were offered: a delay or a smaller scope. The latter was chosen.",
+     "whyAr": "the former بيرجع للأول، مش التاني."
+    },
+    {
+     "wrong": "The committee asked for the data, and the ministry provided the data.",
+     "right": "The committee asked for the data, and the ministry provided it.",
+     "whyAr": "التكرار ممكن يتقلل بالاستبدال."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "Two plans were proposed: one cheap, one fast. ___ was rejected as unsafe.",
+     "options": [
+      "The latter",
+      "The former",
+      "This",
+      "It"
+     ],
+     "answer": 0,
+     "explain": "The latter refers to the second item, the fast one.",
+     "explainAr": "the latter بيرجع للتاني."
+    },
+    {
+     "q": "Which is the clearest reference?",
+     "options": [
+      "The rule was dropped. This was unexpected.",
+      "The rule was dropped. This decision was unexpected.",
+      "The rule was dropped. It was unexpected this.",
+      "The rule was dropped and this."
+     ],
+     "answer": 1,
+     "explain": "This + noun makes the reference explicit.",
+     "explainAr": "this + اسم بيوضح المرجع."
+    },
+    {
+     "q": "The ministry asked for the figures and the agency supplied ___.",
+     "options": [
+      "them",
+      "it",
+      "so",
+      "those ones"
+     ],
+     "answer": 0,
+     "explain": "Plural figures take them.",
+     "explainAr": "الجمع بياخد them."
+    },
+    {
+     "q": "The best way to keep a paragraph coherent is to",
+     "options": [
+      "vary the key term with synonyms",
+      "keep the key term stable",
+      "use long sentences",
+      "avoid pronouns"
+     ],
+     "answer": 1,
+     "explain": "Stable terminology beats synonym variation.",
+     "explainAr": "ثبات المصطلح أفضل من تنويع المرادفات."
+    },
+    {
+     "q": "She was asked to resign and she ___.",
+     "options": [
+      "did so",
+      "did it so",
+      "so did",
+      "was so"
+     ],
+     "answer": 0,
+     "explain": "Do so substitutes the verb phrase.",
+     "explainAr": "do so بتحل محل العبارة الفعلية."
+    }
+   ]
+  },
+  {
+   "id": "c2-hedging-boosting",
+   "title": "Hedging and boosting in academic prose",
+   "titleAr": "التحفظ والتقوية في الكتابة الأكاديمية",
+   "summary": "When to soften a claim and when to state it plainly, and the words for each.",
+   "explainAr": "في الكتابة الأكاديمية كل ادعاء لازم يكون متدرج: hedging (may, appear to, suggests, to some extent) بيقلل الالتزام، وboosting (clearly, demonstrates, undeniably) بيزوده. الاثنين أدوات شرعية، لكن الغلط هو boosting من غير دليل قوي، أو hedging في كل جملة فتبقى الكتابة بلا رأي. القاعدة: قوة الكلمة لازم تساوي قوة الدليل، والادعاء الرئيسي في المقال لازم يكون الأوضح.",
+   "rules": [
+    {
+     "en": "Hedges: may, might, appear to, suggest, tend to, broadly.",
+     "ar": "أدوات التحفظ."
+    },
+    {
+     "en": "Boosters: clearly, demonstrates, consistently, substantially.",
+     "ar": "أدوات التقوية."
+    },
+    {
+     "en": "Match strength to evidence: a single study suggests, several demonstrate.",
+     "ar": "قوة الكلمة = قوة الدليل."
+    },
+    {
+     "en": "Keep the main claim the least hedged sentence in the paragraph.",
+     "ar": "الادعاء الرئيسي أوضح جملة."
+    },
+    {
+     "en": "Avoid double hedging: may possibly suggest.",
+     "ar": "تجنب التحفظ المزدوج."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The results clearly demonstrate a fall in demand.",
+     "ar": "النتايج بتوضح بوضوح انخفاض في الطلب."
+    },
+    {
+     "en": "The pattern appears to hold in smaller firms.",
+     "ar": "النمط بيبان صحيح في الشركات الأصغر."
+    },
+    {
+     "en": "These findings broadly support the earlier work.",
+     "ar": "النتايج دي بتدعم بشكل عام الشغل السابق."
+    },
+    {
+     "en": "There is consistent evidence that the effect fades.",
+     "ar": "في دليل متسق إن التأثير بيخف."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "This may possibly suggest that the policy might have some effect.",
+     "right": "This suggests that the policy had an effect.",
+     "whyAr": "التحفظ المزدوج بيخلي الجملة بلا معنى."
+    },
+    {
+     "wrong": "One small study proves the policy works.",
+     "right": "One small study suggests the policy may work.",
+     "whyAr": "دراسة صغيرة مش بتثبت."
+    },
+    {
+     "wrong": "The data undeniably demonstrates the trend, though the sample is small.",
+     "right": "The data suggests the trend, though the sample is small.",
+     "whyAr": "undeniably مع عينة صغيرة تناقض."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "One interview ___ that staff are unhappy, but it is not evidence of a pattern.",
+     "options": [
+      "suggests",
+      "proves",
+      "demonstrates",
+      "establishes"
+     ],
+     "answer": 0,
+     "explain": "A single interview only suggests.",
+     "explainAr": "مقابلة واحدة بتشير بس."
+    },
+    {
+     "q": "Twelve independent studies ___ the effect.",
+     "options": [
+      "demonstrate",
+      "may demonstrate",
+      "appear to demonstrate",
+      "suggest"
+     ],
+     "answer": 0,
+     "explain": "Twelve independent studies justify a booster.",
+     "explainAr": "١٢ دراسة مستقلة بتبرر التقوية."
+    },
+    {
+     "q": "Which sentence is over-hedged?",
+     "options": [
+      "The data suggests a link.",
+      "The data may possibly suggest a link.",
+      "The data appears to show a link.",
+      "The data broadly supports a link."
+     ],
+     "answer": 1,
+     "explain": "May possibly is double hedging.",
+     "explainAr": "may possibly تحفظ مزدوج."
+    },
+    {
+     "q": "In a paragraph, the least hedged sentence should be",
+     "options": [
+      "the first",
+      "the main claim",
+      "the last",
+      "a citation"
+     ],
+     "answer": 1,
+     "explain": "The main claim carries the most force.",
+     "explainAr": "الادعاء الرئيسي بياخد أقوى صيغة."
+    },
+    {
+     "q": "A booster is appropriate when",
+     "options": [
+      "the writer is confident",
+      "the evidence is strong and consistent",
+      "the paragraph is short",
+      "the reader agrees"
+     ],
+     "answer": 1,
+     "explain": "Strength must match evidence.",
+     "explainAr": "القوة لازم تساوي الدليل."
+    }
+   ]
+  },
+  {
+   "id": "c2-passive-choice",
+   "title": "Choosing the passive, and knowing when not to",
+   "titleAr": "اختيار المبني للمجهول ومتى تتجنبه",
+   "summary": "Information structure, not modesty, decides between active and passive.",
+   "explainAr": "اختيار المبني للمجهول مش مسألة تواضع ولا رسمية، لكن مسألة بنية معلومات: بنبدأ باللي القارئ عارفه وبنسيب المعلومة الجديدة في الآخر. The results were checked by two reviewers vs Two reviewers checked the results: التاني بيبرز الفاعل، الأول بيبرز النتايج. في الكتابة العلمية المبني للمجهول مقبول لما الفاعل غير مهم أو معروف، لكن الإفراط فيه بيخفي المسؤولية: The decision was taken — مين أخده؟ لو المسؤولية مهمة، اكتب بالفاعل.",
+   "rules": [
+    {
+     "en": "Passive puts the known information first and the new information last.",
+     "ar": "المجهول بيقدم المعلوم الموجود."
+    },
+    {
+     "en": "Use active when the agent carries responsibility.",
+     "ar": "المعلوم لما المسؤولية مهمة."
+    },
+    {
+     "en": "Long agent phrases belong at the end: was approved by the committee after two meetings.",
+     "ar": "الفاعل الطويل في الآخر."
+    },
+    {
+     "en": "Avoid agentless passives where blame matters.",
+     "ar": "تجنب المجهول لإخفاء المسؤولية."
+    },
+    {
+     "en": "Not every passive is formal; some are just vague.",
+     "ar": "المجهول مش دايمًا رسمي، ساعات غامض."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The samples were stored at four degrees for six weeks.",
+     "ar": "العينات اتخزنت على أربع درجات لستة أسابيع."
+    },
+    {
+     "en": "The board approved the budget after two meetings.",
+     "ar": "المجلس وافق على الميزانية بعد اجتماعين."
+    },
+    {
+     "en": "The error was discovered during routine checks.",
+     "ar": "الغلط اتكشف في الفحوصات الروتينية."
+    },
+    {
+     "en": "Someone deleted the file, and nobody has explained why.",
+     "ar": "حد مسح الملف، ومحدش فسّر ليه."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Mistakes were made and the report was not published.",
+     "right": "The team missed two deadlines, and the director held back the report.",
+     "whyAr": "المجهول هنا بيخفي المسؤولية."
+    },
+    {
+     "wrong": "The results were checked by two reviewers carefully and thoroughly.",
+     "right": "Two reviewers checked the results carefully.",
+     "whyAr": "الفاعل مهم فالأفضل المعلوم."
+    },
+    {
+     "wrong": "It was decided by us that the plan be changed.",
+     "right": "We decided to change the plan.",
+     "whyAr": "المعلوم أبسط وأوضح لما الفاعل معروف."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "Which sentence best keeps the known information first?",
+     "options": [
+      "Two reviewers checked the results that we had collected.",
+      "The results we had collected were checked by two reviewers.",
+      "Checked were the results by two reviewers.",
+      "The reviewers, the results, checked."
+     ],
+     "answer": 1,
+     "explain": "Known information (the results) comes first.",
+     "explainAr": "المعلوم الموجود بيجي الأول."
+    },
+    {
+     "q": "Where responsibility matters, the better choice is",
+     "options": [
+      "The decision was taken.",
+      "The director took the decision.",
+      "It was decided.",
+      "A decision occurred."
+     ],
+     "answer": 1,
+     "explain": "Name the agent when blame matters.",
+     "explainAr": "اذكر الفاعل لما المسؤولية مهمة."
+    },
+    {
+     "q": "A long agent phrase is best placed",
+     "options": [
+      "at the beginning",
+      "at the end of the passive clause",
+      "in a footnote",
+      "before the verb"
+     ],
+     "answer": 1,
+     "explain": "Long agents go at the end.",
+     "explainAr": "الفاعل الطويل في الآخر."
+    },
+    {
+     "q": "Which passive is justified?",
+     "options": [
+      "The samples were stored at four degrees.",
+      "It was decided to store samples.",
+      "Mistakes were made in storage.",
+      "The storing was done by someone."
+     ],
+     "answer": 0,
+     "explain": "The agent is irrelevant; the procedure matters.",
+     "explainAr": "الفاعل غير مهم والإجراء هو المهم."
+    },
+    {
+     "q": "Overusing the agentless passive mainly risks",
+     "options": [
+      "sounding informal",
+      "hiding who is responsible",
+      "lengthening the text",
+      "losing the data"
+     ],
+     "answer": 1,
+     "explain": "It obscures responsibility.",
+     "explainAr": "بيخفي المسؤولية."
+    }
+   ]
+  }
+ ]
+}

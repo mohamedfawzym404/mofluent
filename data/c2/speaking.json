@@ -1,0 +1,127 @@
+{
+ "level": "c2",
+ "noteEn": "Pronunciation scoring needs a speech-analysis service, which is not connected yet. Recording and playback work; the score does not exist, so we do not show a number.",
+ "noteAr": "تقييم النطق محتاج خدمة تحليل صوت، وهي مش متوصلة لسه. التسجيل والتشغيل شغالين؛ لكن التقييم مش موجود، فإحنا مش بنعرض رقم وهمي.",
+ "sets": [
+  {
+   "id": "c2-precision",
+   "title": "Say it with precision",
+   "titleAr": "قولها بدقة",
+   "type": "repeat",
+   "introEn": "These sentences are built to be heard once and understood. Keep the stress on the contrast, not on the length.",
+   "introAr": "الجمل دي متصممة تتسمع مرة وتتفهم. خلّي النبرة على المقابلة مش على الطول.",
+   "items": [
+    {
+     "en": "The evidence is suggestive rather than conclusive, and the distinction is not academic.",
+     "ar": "الدليل بيشير مش بيحسم، والفرق مش نظري.",
+     "note": "Stress suggestive and conclusive."
+    },
+    {
+     "en": "This I can accept; the rest I cannot.",
+     "ar": "ده أقدر أقبله؛ الباقي لأ.",
+     "note": "Slight pause after This."
+    },
+    {
+     "en": "Rarely does a report of this kind change a policy so quickly.",
+     "ar": "نادرًا ما تقرير من النوع ده يغيّر سياسة بالسرعة دي.",
+     "note": "Rarely takes inversion; keep it smooth."
+    },
+    {
+     "en": "It was not the cost that stopped the project but the timing.",
+     "ar": "اللي وقّف المشروع مش التكلفة، لكن التوقيت.",
+     "note": "Cleft; stress cost and timing."
+    },
+    {
+     "en": "Had the margin been reported, the controversy would not have arisen.",
+     "ar": "لو الهامش كان اتذكر، الخلاف مكانش قام.",
+     "note": "Fast inversion on Had."
+    },
+    {
+     "en": "What the minutes leave out is the argument that produced the resignation.",
+     "ar": "اللي المحضر سايبه بره هو الجدال اللي أدى للاستقالة.",
+     "note": "Pause after out."
+    }
+   ]
+  },
+  {
+   "id": "c2-abstract-talk",
+   "title": "Talk about an abstraction",
+   "titleAr": "اتكلم عن فكرة مجردة",
+   "type": "prompt",
+   "introEn": "Two minutes each. One concrete example is required in every answer; abstraction without an example is just noise.",
+   "introAr": "دقيقتين لكل موضوع. مثال ملموس واحد مطلوب في كل إجابة؛ الكلام المجرد بدون مثال مجرد ضوضاء.",
+   "items": [
+    {
+     "en": "Why some arguments persuade even when they are wrong.",
+     "ar": "ليه بعض الحجج بتقنع حتى وهي غلط.",
+     "note": "Name the mechanism: structure, concession, pause."
+    },
+    {
+     "en": "Whether a translation can be better than its original.",
+     "ar": "هل الترجمة ممكن تكون أحسن من الأصل.",
+     "note": "Use one concrete example of a decision."
+    },
+    {
+     "en": "What is lost when a craft becomes efficient.",
+     "ar": "إيه اللي بيضيع لما الحرفة تبقى أكتر كفاءة.",
+     "note": "Repairability, cost per year, the invisible repair."
+    },
+    {
+     "en": "Why institutions remember some things and forget others.",
+     "ar": "ليه المؤسسات بتفتكر حاجات وتنسى تانية.",
+     "note": "Records, silences, what a minute can hold."
+    },
+    {
+     "en": "The difference between a fact that is checkable and one that is true.",
+     "ar": "الفرق بين حقيقة قابلة للفحص وحقيقة صحيحة.",
+     "note": "Use the margin example."
+    },
+    {
+     "en": "Whether uncertainty makes a claim weaker or stronger.",
+     "ar": "هل اللايقين بيضعّف الادعاء ولا بيقوّيه.",
+     "note": "Answer with a case where it strengthens."
+    }
+   ]
+  },
+  {
+   "id": "c2-debate",
+   "title": "Argue against yourself",
+   "titleAr": "جادل نفسك",
+   "type": "prompt",
+   "introEn": "Two minutes each. Take the position you do not hold, and make it as strong as its best defender would.",
+   "introAr": "دقيقتين لكل موضوع. خد الموقف اللي مش بتتبناه، واعمله قوي زي أقوى مدافع عنه.",
+   "items": [
+    {
+     "en": "Defend a policy you think is wrong, on grounds you find genuinely serious.",
+     "ar": "دافع عن سياسة شايفها غلط، بأسباب بتشوفها جدية فعلًا.",
+     "note": "No irony; no straw man."
+    },
+    {
+     "en": "Argue that expertise should not decide public questions.",
+     "ar": "جادل إن الخبرة مش المفروض تحسم الأسئلة العامة.",
+     "note": "Use a real example of expert failure."
+    },
+    {
+     "en": "Argue that some secrets are worth the risk of being wrong.",
+     "ar": "جادل إن بعض الأسرار تستاهل خطر إنك تكون غلط.",
+     "note": "Distinguish secrecy from deception."
+    },
+    {
+     "en": "Argue that efficiency is overrated in public services.",
+     "ar": "جادل إن الكفاءة مبالغ في قيمتها في الخدمات العامة.",
+     "note": "Cost per year, not purchase price."
+    },
+    {
+     "en": "Argue that forgetting is a virtue in institutions.",
+     "ar": "جادل إن النسيان فضيلة في المؤسسات.",
+     "note": "What a permanent record does to behaviour."
+    },
+    {
+     "en": "Argue that a beautiful sentence is a form of honesty.",
+     "ar": "جادل إن الجملة الجميلة شكل من الصدق.",
+     "note": "Precision as a moral property."
+    }
+   ]
+  }
+ ]
+}

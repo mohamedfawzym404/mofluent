@@ -65,15 +65,15 @@
   "testQuestions": 20
  },
  "c2": {
-  "available": false,
-  "words": 0,
-  "topics": 0,
-  "reading": 0,
-  "readingQuestions": 0,
-  "listening": 0,
-  "grammar": 0,
-  "speaking": 0,
-  "writing": 0,
+  "available": true,
+  "words": 60,
+  "topics": 10,
+  "reading": 6,
+  "readingQuestions": 30,
+  "listening": 4,
+  "grammar": 8,
+  "speaking": 18,
+  "writing": 4,
   "games": 7,
   "testQuestions": 20
  }

@@ -1,0 +1,537 @@
+{
+ "level": "c2",
+ "topics": [
+  {
+   "id": "rhetoric",
+   "en": "Rhetoric and persuasion",
+   "ar": "البلاغة والإقناع"
+  },
+  {
+   "id": "aesthetics",
+   "en": "Art and taste",
+   "ar": "الفن والذوق"
+  },
+  {
+   "id": "ethics",
+   "en": "Ethics and judgement",
+   "ar": "الأخلاق والحكم"
+  },
+  {
+   "id": "psychology",
+   "en": "Mind and behaviour",
+   "ar": "العقل والسلوك"
+  },
+  {
+   "id": "history",
+   "en": "History and memory",
+   "ar": "التاريخ والذاكرة"
+  },
+  {
+   "id": "science",
+   "en": "Science and uncertainty",
+   "ar": "العلم واللايقين"
+  },
+  {
+   "id": "politics",
+   "en": "Politics and power",
+   "ar": "السياسة والسلطة"
+  },
+  {
+   "id": "language",
+   "en": "Language and meaning",
+   "ar": "اللغة والمعنى"
+  },
+  {
+   "id": "craft",
+   "en": "Craft and workmanship",
+   "ar": "الحرفة والإتقان"
+  },
+  {
+   "id": "time",
+   "en": "Time and transience",
+   "ar": "الوقت والزوال"
+  }
+ ],
+ "words": [
+  {
+   "word": "ephemeral",
+   "type": "adjective",
+   "ar": "زائل سريعًا",
+   "topic": "time",
+   "example": "Fame of that kind is ephemeral, and the people who chase it know it.",
+   "exampleAr": "الشهرة من النوع ده زائلة، واللي بيجروا وراها عارفين كده."
+  },
+  {
+   "word": "perennial",
+   "type": "adjective",
+   "ar": "متجدد / دائم",
+   "topic": "time",
+   "example": "The perennial question returns every generation in a new vocabulary.",
+   "exampleAr": "السؤال المتجدد بيرجع كل جيل بمفردات جديدة."
+  },
+  {
+   "word": "transience",
+   "type": "noun",
+   "ar": "زوال سريع",
+   "topic": "time",
+   "example": "The poem's subject is transience: flowers, youth, and the light at five o'clock.",
+   "exampleAr": "موضوع القصيدة هو الزوال: الزهور والشباب ونور الخمسة."
+  },
+  {
+   "word": "belated",
+   "type": "adjective",
+   "ar": "متأخر عن وقته",
+   "topic": "time",
+   "example": "His apology was belated and, for that reason, unconvincing.",
+   "exampleAr": "اعتذاره جه متأخر، وعلشان كده مكانش مقنع."
+  },
+  {
+   "word": "retrospect",
+   "type": "noun",
+   "ar": "نظرة إلى الماضي",
+   "topic": "time",
+   "example": "In retrospect the decision looks obvious; at the time it was not.",
+   "exampleAr": "بالنظر للماضي القرار يبان بديهي؛ وقتها مكانش."
+  },
+  {
+   "word": "protracted",
+   "type": "adjective",
+   "ar": "ممتد ومطول",
+   "topic": "time",
+   "example": "The protracted negotiations exhausted both delegations.",
+   "exampleAr": "المفاوضات المطولة هدّت الفريقين."
+  },
+  {
+   "word": "vociferous",
+   "type": "adjective",
+   "ar": "عالٍ صوته ومصمم",
+   "topic": "rhetoric",
+   "example": "The opposition was vociferous and, on this point, correct.",
+   "exampleAr": "المعارضة كانت عالية الصوت، وفي النقطة دي كانت صح."
+  },
+  {
+   "word": "laconic",
+   "type": "adjective",
+   "ar": "مقتضب شديد",
+   "topic": "rhetoric",
+   "example": "His laconic reply told the room more than a speech would have.",
+   "exampleAr": "ردّه المقتضب قال للقاعة أكتر من خطاب."
+  },
+  {
+   "word": "reticent",
+   "type": "adjective",
+   "ar": "متحفظ قليل الكلام",
+   "topic": "rhetoric",
+   "example": "She was reticent about her reasons, and nobody pressed her.",
+   "exampleAr": "كانت متحفظة في أسبابها، ومحدش ضغط عليها."
+  },
+  {
+   "word": "trenchant",
+   "type": "adjective",
+   "ar": "حاد وقاطع",
+   "topic": "rhetoric",
+   "example": "A trenchant paragraph in the middle of the report did more than the summary.",
+   "exampleAr": "فقرة حادة في وسط التقرير عملت أكتر من الملخص."
+  },
+  {
+   "word": "emollient",
+   "type": "adjective",
+   "ar": "ملطّف مهدئ",
+   "topic": "rhetoric",
+   "example": "The minister chose an emollient phrase and said nothing.",
+   "exampleAr": "الوزير اختار عبارة ملطّفة ومقالش حاجة."
+  },
+  {
+   "word": "hyperbole",
+   "type": "noun",
+   "ar": "مبالغة بلاغية",
+   "topic": "rhetoric",
+   "example": "Hyperbole is useful for applause and useless for argument.",
+   "exampleAr": "المبالغة مفيدة للتصفيق وغير مفيدة للحجة."
+  },
+  {
+   "word": "perfunctory",
+   "type": "adjective",
+   "ar": "شكلي بلا اهتمام",
+   "topic": "craft",
+   "example": "The inspection was perfunctory: two minutes and a signature.",
+   "exampleAr": "التفتيش كان شكلي: دقيقتين وتوقيع."
+  },
+  {
+   "word": "assiduous",
+   "type": "adjective",
+   "ar": "مجتهد مثابر",
+   "topic": "craft",
+   "example": "Assiduous note-taking is the least glamorous and most reliable advantage.",
+   "exampleAr": "تدوين الملاحظات المثابر أقل حاجة بريقًا وأكترها موثوقية."
+  },
+  {
+   "word": "meticulous",
+   "type": "adjective",
+   "ar": "بالغ الدقة",
+   "topic": "craft",
+   "example": "The joinery is meticulous; you can find no gap with a fingernail.",
+   "exampleAr": "النجارة بالغة الدقة؛ مش هتلاقي فرجة بظفرك."
+  },
+  {
+   "word": "hackneyed",
+   "type": "adjective",
+   "ar": "مستهلك من كثرة الاستخدام",
+   "topic": "craft",
+   "example": "The ending is hackneyed, and the film knows it.",
+   "exampleAr": "النهاية مستهلكة، والفيلم عارف كده."
+  },
+  {
+   "word": "pastiche",
+   "type": "noun",
+   "ar": "محاكاة مركبة",
+   "topic": "aesthetics",
+   "example": "The novel is a pastiche of three styles, none of them quite mastered.",
+   "exampleAr": "الرواية محاكاة لتلات أساليب، مفيش واحد منهم متقن تمامًا."
+  },
+  {
+   "word": "austere",
+   "type": "adjective",
+   "ar": "متقشف بلا زينة",
+   "topic": "aesthetics",
+   "example": "The building is austere, and the austerity is the point.",
+   "exampleAr": "المبنى متقشف، والتقشف نفسه هو المقصود."
+  },
+  {
+   "word": "ornate",
+   "type": "adjective",
+   "ar": "مزخرف بكثرة",
+   "topic": "aesthetics",
+   "example": "Ornate prose usually hides a simple idea in a hurry.",
+   "exampleAr": "النثر المزخرف عادةً بيخبي فكرة بسيطة على عجل."
+  },
+  {
+   "word": "platitude",
+   "type": "noun",
+   "ar": "كلام مبتذل عام",
+   "topic": "aesthetics",
+   "example": "The speech was a sequence of platitudes arranged in ascending order.",
+   "exampleAr": "الخطاب كان سلسلة عبارات مبتذلة مرتبة تصاعديًا."
+  },
+  {
+   "word": "dissonance",
+   "type": "noun",
+   "ar": "تنافر / تعارض",
+   "topic": "aesthetics",
+   "example": "The dissonance between the music and the image is deliberate.",
+   "exampleAr": "التنافر بين الموسيقى والصورة مقصود."
+  },
+  {
+   "word": "verisimilitude",
+   "type": "noun",
+   "ar": "شبه الواقع في العمل الفني",
+   "topic": "aesthetics",
+   "example": "The detail gives the story verisimilitude without making it true.",
+   "exampleAr": "التفصيل بيدي القصة شبه واقع من غير ما يخليها حقيقية."
+  },
+  {
+   "word": "obdurate",
+   "type": "adjective",
+   "ar": "عنيد لا يلين",
+   "topic": "ethics",
+   "example": "He was obdurate on the principle and flexible on everything else.",
+   "exampleAr": "كان عنيد في المبدأ ومرن في كل حاجة تانية."
+  },
+  {
+   "word": "duplicity",
+   "type": "noun",
+   "ar": "خداع مزدوج",
+   "topic": "ethics",
+   "example": "The duplicity was not in the lie but in the second set of accounts.",
+   "exampleAr": "الخداع مكانش في الكذبة، لكن في الدفاتر التانية."
+  },
+  {
+   "word": "probity",
+   "type": "noun",
+   "ar": "نزاهة مالية وأخلاقية",
+   "topic": "ethics",
+   "example": "Her probity was never questioned, even by people who opposed her.",
+   "exampleAr": "نزاهتها محدش شكك فيها، حتى اللي عارضوها."
+  },
+  {
+   "word": "venal",
+   "type": "adjective",
+   "ar": "قابل للشراء",
+   "topic": "ethics",
+   "example": "The system was not venal; it was merely indifferent.",
+   "exampleAr": "النظام مكانش قابل للشراء؛ كان بس غير مبالٍ."
+  },
+  {
+   "word": "iniquity",
+   "type": "noun",
+   "ar": "إثم وظلم فادح",
+   "topic": "ethics",
+   "example": "The report named the iniquity and then recommended a committee.",
+   "exampleAr": "التقرير سمّى الظلم الفادح وبعدين أوصى بلجنة."
+  },
+  {
+   "word": "atone",
+   "type": "verb",
+   "ar": "يكفّر عن ذنب",
+   "topic": "ethics",
+   "example": "There is no way to atone for a decision that cannot be reversed.",
+   "exampleAr": "مفيش طريقة تكفّر عن قرار مش ممكن عكسه."
+  },
+  {
+   "word": "sanguine",
+   "type": "adjective",
+   "ar": "متفائل مطمئن",
+   "topic": "psychology",
+   "example": "The board was sanguine about the risk until the second quarter.",
+   "exampleAr": "المجلس كان مطمئن للمخاطرة لحد الربع التاني."
+  },
+  {
+   "word": "querulous",
+   "type": "adjective",
+   "ar": "كثير الشكوى",
+   "topic": "psychology",
+   "example": "The querulous tone of the emails told you more than their content.",
+   "exampleAr": "نبرة الشكوى في الإيميلات قالت أكتر من المحتوى."
+  },
+  {
+   "word": "diffident",
+   "type": "adjective",
+   "ar": "خجول متردد",
+   "topic": "psychology",
+   "example": "He was diffident in meetings and decisive in writing.",
+   "exampleAr": "كان متردد في الاجتماعات وحاسم في الكتابة."
+  },
+  {
+   "word": "equanimity",
+   "type": "noun",
+   "ar": "رباطة جأش",
+   "topic": "psychology",
+   "example": "She received the news with equanimity, which unnerved everyone else.",
+   "exampleAr": "استقبلت الخبر برباطة جأش، وده قلقل كل اللي حوالينها."
+  },
+  {
+   "word": "compunction",
+   "type": "noun",
+   "ar": "تأنيب ضمير",
+   "topic": "psychology",
+   "example": "He felt no compunction about the shortcut, only about being caught.",
+   "exampleAr": "محسش بتأنيب ضمير على الطريق المختصر، بس على إنه اتكشف."
+  },
+  {
+   "word": "ennui",
+   "type": "noun",
+   "ar": "سأم وجودي",
+   "topic": "psychology",
+   "example": "The second half of the film is about ennui, and it induces it.",
+   "exampleAr": "النص التاني من الفيلم عن السأم، وهو بيخلّي المشاهد يحسه."
+  },
+  {
+   "word": "conflate",
+   "type": "verb",
+   "ar": "يدمج بين شيئين خطأً",
+   "topic": "science",
+   "example": "The argument conflates two different kinds of uncertainty.",
+   "exampleAr": "الحجة بتدمج نوعين مختلفين من اللايقين."
+  },
+  {
+   "word": "spurious",
+   "type": "adjective",
+   "ar": "زائف غير صحيح",
+   "topic": "science",
+   "example": "The correlation was spurious: both variables tracked the weather.",
+   "exampleAr": "الارتباط كان زائفًا: المتغيرين كانوا بيتحركوا مع الطقس."
+  },
+  {
+   "word": "anomaly",
+   "type": "noun",
+   "ar": "شذوذ عن القاعدة",
+   "topic": "science",
+   "example": "The anomaly was dismissed for thirty years and then became the discovery.",
+   "exampleAr": "الشذوذ اتجاهل تلاتين سنة وبعدين بقى الاكتشاف."
+  },
+  {
+   "word": "falsifiable",
+   "type": "adjective",
+   "ar": "قابل للتكذيب",
+   "topic": "science",
+   "example": "A claim that cannot be falsified is not a scientific claim.",
+   "exampleAr": "الادعاء اللي مش ممكن يتكذب مش ادعاء علمي."
+  },
+  {
+   "word": "heuristic",
+   "type": "noun",
+   "ar": "قاعدة تقريبية عملية",
+   "topic": "science",
+   "example": "The rule is a heuristic: fast, useful, and wrong at the edges.",
+   "exampleAr": "القاعدة تقريبية: سريعة ومفيدة وغلط عند الحدود."
+  },
+  {
+   "word": "consilience",
+   "type": "noun",
+   "ar": "توافق الأدلة من حقول مختلفة",
+   "topic": "science",
+   "example": "The strength of the case lies in its consilience, not in any single study.",
+   "exampleAr": "قوة الحجة في توافق الأدلة من حقول مختلفة، مش في دراسة واحدة."
+  },
+  {
+   "word": "polemic",
+   "type": "noun",
+   "ar": "جدال هجومي",
+   "topic": "politics",
+   "example": "The book is a polemic, and it is honest about being one.",
+   "exampleAr": "الكتاب جدال هجومي، وهو صادق إنه كده."
+  },
+  {
+   "word": "hegemony",
+   "type": "noun",
+   "ar": "هيمنة ثقافية أو سياسية",
+   "topic": "politics",
+   "example": "Cultural hegemony is cheaper to maintain than an army.",
+   "exampleAr": "الهيمنة الثقافية أرخص في صيانتها من جيش."
+  },
+  {
+   "word": "insurgent",
+   "type": "adjective",
+   "ar": "ثائر / متمرد",
+   "topic": "politics",
+   "example": "The insurgent faction won the vote and lost the committee.",
+   "exampleAr": "الفصيل المتمرد كسب التصويت وخسر اللجنة."
+  },
+  {
+   "word": "apparatchik",
+   "type": "noun",
+   "ar": "بيروقراطي حزبي",
+   "topic": "politics",
+   "example": "The apparatchik survived four ministers without ever expressing a view.",
+   "exampleAr": "البيروقراطي عاش مع أربع وزراء من غير ما يعبّر عن رأي."
+  },
+  {
+   "word": "quiescent",
+   "type": "adjective",
+   "ar": "ساكن مؤقتًا",
+   "topic": "politics",
+   "example": "The dispute was quiescent, not resolved.",
+   "exampleAr": "الخلاف كان ساكن، مش محلول."
+  },
+  {
+   "word": "despotism",
+   "type": "noun",
+   "ar": "استبداد",
+   "topic": "politics",
+   "example": "Despotism is often efficient at exactly the things nobody wants done.",
+   "exampleAr": "الاستبداد كتير بيكون فعّال في الحاجات اللي محدش عايزها تتعمل."
+  },
+  {
+   "word": "truism",
+   "type": "noun",
+   "ar": "حقيقة بديهية مبتذلة",
+   "topic": "language",
+   "example": "It is a truism that meaning depends on context; the difficulty is in the details.",
+   "exampleAr": "من البديهيات إن المعنى بيعتمد على السياق؛ الصعوبة في التفاصيل."
+  },
+  {
+   "word": "circumlocution",
+   "type": "noun",
+   "ar": "اللف والدوران في الكلام",
+   "topic": "language",
+   "example": "Circumlocution is sometimes courtesy and sometimes concealment.",
+   "exampleAr": "اللف والدوران ساعات مجاملة وساعات إخفاء."
+  },
+  {
+   "word": "neologism",
+   "type": "noun",
+   "ar": "لفظ مستحدث",
+   "topic": "language",
+   "example": "A neologism succeeds when it names something people already felt.",
+   "exampleAr": "اللفظ المستحدث بينجح لما يسمّي حاجة الناس حسّت بيها بالفعل."
+  },
+  {
+   "word": "gloss",
+   "type": "verb",
+   "ar": "يفسّر بإيجاز / يجمّل",
+   "topic": "language",
+   "example": "The official history glosses over the two years nobody discusses.",
+   "exampleAr": "التاريخ الرسمي بيعدّي على السنتين اللي محدش بيتكلم فيهم."
+  },
+  {
+   "word": "palimpsest",
+   "type": "noun",
+   "ar": "نص فوقه طبقات من الكتابة",
+   "topic": "history",
+   "example": "The city is a palimpsest: every layer visible where the plaster has fallen.",
+   "exampleAr": "المدينة طبقات متراكبة: كل طبقة باينة حيث الطرطشة وقعت."
+  },
+  {
+   "word": "anachronism",
+   "type": "noun",
+   "ar": "خطأ زمني / شيء خارج عصره",
+   "topic": "history",
+   "example": "The clock in the painting is an anachronism of forty years.",
+   "exampleAr": "الساعة في اللوحة خطأ زمني بأربعين سنة."
+  },
+  {
+   "word": "revisionism",
+   "type": "noun",
+   "ar": "إعادة كتابة التاريخ",
+   "topic": "history",
+   "example": "Revisionism is not automatically dishonest; some revisions are corrections.",
+   "exampleAr": "إعادة كتابة التاريخ مش خيانة تلقائيًا؛ بعض التصحيحات تصحيح فعلاً."
+  },
+  {
+   "word": "hagiography",
+   "type": "noun",
+   "ar": "سيرة تبالغ في التقديس",
+   "topic": "history",
+   "example": "The biography is hagiography with footnotes.",
+   "exampleAr": "السيرة دي تقديس بحواشي."
+  },
+  {
+   "word": "excavate",
+   "type": "verb",
+   "ar": "ينقّب / يستخرج بالحفر",
+   "topic": "history",
+   "example": "They excavated the courtyard and found a second floor beneath it.",
+   "exampleAr": "نقّبوا في الحوش ولقوا دور تاني تحته."
+  },
+  {
+   "word": "sediment",
+   "type": "noun",
+   "ar": "ترسيب / رواسب",
+   "topic": "history",
+   "example": "The sediment of small decisions is what a constitution is made of.",
+   "exampleAr": "رواسب القرارات الصغيرة هي اللي الدستور بيتكوّن منها."
+  },
+  {
+   "word": "epistemic",
+   "type": "adjective",
+   "ar": "متعلق بالمعرفة",
+   "topic": "science",
+   "example": "The disagreement is epistemic: they do not accept the same evidence.",
+   "exampleAr": "الخلاف معرفي: هما مش بيقبلوا نفس الأدلة."
+  },
+  {
+   "word": "salient",
+   "type": "adjective",
+   "ar": "بارز وملحوظ",
+   "topic": "psychology",
+   "example": "The salient detail was the date, which nobody had checked.",
+   "exampleAr": "التفصيل البارز كان التاريخ، ومحدش كان راجعه."
+  },
+  {
+   "word": "tacit",
+   "type": "adjective",
+   "ar": "ضمني غير معلن",
+   "topic": "language",
+   "example": "The agreement was tacit: nobody said it, and everybody acted on it.",
+   "exampleAr": "الاتفاق كان ضمني: محدش قاله، والكل تصرف على أساسه."
+  },
+  {
+   "word": "tautology",
+   "type": "noun",
+   "ar": "تكرار بلا إضافة معنى",
+   "topic": "language",
+   "example": "Saying the plan failed because it did not succeed is a tautology.",
+   "exampleAr": "إنك تقول الخطة فشلت لأنها منجحتش ده تكرار بلا معنى."
+  }
+ ]
+}

@@ -1,0 +1,467 @@
+{
+ "level": "c2",
+ "pieces": [
+  {
+   "id": "c2-palimpsest",
+   "title": "The Wall Under the Wall",
+   "summary": "A conservation architect reads a building the way others read a manuscript.",
+   "minutes": 5,
+   "accent": "British",
+   "paragraphs": [
+    "The house on the corner has been four buildings. The first was a merchant's store, and one wall of it survives inside what is now a kitchen, because the wall was good and the merchant's heirs were not rich enough to rebuild. The second was a residence, built around that wall, which explains a corridor that leads nowhere and a window that opens onto a second wall twelve inches away. The third was a workshop, which added a roof of corrugated iron over the courtyard and, with it, a permanent damp that has been quietly eating the plaster for seventy years.",
+    "The architect who showed me round does not describe this as decay. She describes it as a text. Every layer is legible if you know what you are looking at: the lime plaster of the first period, the cement of the second, the cement's failure where it trapped water against the older wall. The building, she says, is a palimpsest, and the job is not to restore it to one period but to stop the most recent layer from destroying the earlier ones.",
+    "This is a controversial position in her profession. The orthodox approach is to choose a period, remove what came later, and present the result as the building's true form. It photographs well and it is easier to fund. It also, she argues, destroys the evidence: once you have removed the workshop, you have removed the reason the corridor exists, and a visitor can no longer see how the house was actually used.",
+    "Her method is slower and less photogenic. Water is excluded, structurally rather than chemically. Later additions are kept where they are doing no harm. Where an addition is failing, it is replaced with something visually distinct, so that a future architect can tell the difference between the original and the repair. The result looks, to an untrained eye, unfinished.",
+    "I asked her whether the building would ever be finished. She said that the question contains the assumption she is arguing against: that a building has a true state, and that the work of conservation is to return to it. A building that has been in use for two hundred years has no true state. It has a history, and the honest thing to do with a history is to keep it readable."
+   ],
+   "questions": [
+    {
+     "q": "The corridor that leads nowhere exists because",
+     "options": [
+      "it was designed badly",
+      "a later building was constructed around an earlier wall",
+      "the plan was lost",
+      "it was a servant's passage"
+     ],
+     "answer": 1,
+     "explain": "The second building was built around the surviving wall.",
+     "explainAr": "المبنى التاني اتبني حول الحيطة الباقية."
+    },
+    {
+     "q": "The architect describes the building as a text in order to argue that",
+     "options": [
+      "it should be demolished",
+      "each layer is legible and worth preserving",
+      "it needs a new roof",
+      "it is beyond repair"
+     ],
+     "answer": 1,
+     "explain": "She treats layers as legible evidence.",
+     "explainAr": "هي بتتعامل مع الطبقات كأدلة مقروءة."
+    },
+    {
+     "q": "The orthodox approach she criticises is to",
+     "options": [
+      "keep every layer",
+      "choose one period and remove what came later",
+      "rebuild in modern materials",
+      "leave the building empty"
+     ],
+     "answer": 1,
+     "explain": "The orthodox method presents a single period.",
+     "explainAr": "الطريقة التقليدية بتعرض فترة واحدة."
+    },
+    {
+     "q": "Her repairs are made visually distinct so that",
+     "options": [
+      "they look better",
+      "a future architect can distinguish original from repair",
+      "they cost less",
+      "visitors are impressed"
+     ],
+     "answer": 1,
+     "explain": "Distinct repairs keep the record readable.",
+     "explainAr": "الإصلاح المميز بيخلي السجل مقروء."
+    },
+    {
+     "q": "Her answer to 'will it ever be finished' challenges the idea that",
+     "options": [
+      "buildings decay",
+      "a building has a single true state to return to",
+      "conservation is expensive",
+      "history is important"
+     ],
+     "answer": 1,
+     "explain": "She rejects the notion of a true state.",
+     "explainAr": "هي بترفض فكرة الحالة الأصلية الواحدة."
+    }
+   ],
+   "words": 388
+  },
+  {
+   "id": "c2-uncertainty",
+   "title": "The Honest Margin",
+   "summary": "A statistician argues that the most useful thing a number can carry is its own uncertainty.",
+   "minutes": 5,
+   "accent": "American",
+   "paragraphs": [
+    "There is a particular sentence that appears in almost every newspaper report of a scientific finding, and it is almost always wrong. The sentence gives a single number, to two decimal places, and omits the range within which that number might plausibly lie. The omission is not a conspiracy. A range is harder to write, harder to read, and it spoils the story, because the story requires that something definite has been discovered.",
+    "The statistician I spoke to puts it more sharply. A number without a margin, she says, is a rhetorical object rather than a measurement. It invites the reader to treat a model's output as an observation, which is the single most common error in the public discussion of evidence. The margin is not a technical footnote. It is the part of the number that tells you what you are allowed to do with it.",
+    "She gives an example from her own field. Two studies estimate the effect of a policy at four per cent and at six per cent. Reported without margins, they appear to disagree, and a newspaper will describe a controversy. Reported with their margins, both are consistent with an effect somewhere between three and seven, and the controversy evaporates. The two studies did not disagree. The reporting did.",
+    "The same logic explains why so much published research fails to replicate. A finding that sits just inside the threshold of statistical significance is, by construction, a finding near the edge of what the data can distinguish from nothing. Report it as though it were a solid result and the next study, with different data, will land on the other side of the edge. The original result was not fraudulent. It was reported as more certain than it was.",
+    "Her proposal is unglamorous and, she admits, only partly achievable. Report intervals in the headline. Describe what the interval means in a sentence a reader can follow. Refuse to describe a difference as a change when the two intervals overlap. None of this makes the science better. It makes the reporting honest, which is a different and more urgent problem, because the science already knows about its margins and the public does not."
+   ],
+   "questions": [
+    {
+     "q": "The statistician calls a number without a margin",
+     "options": [
+      "useless",
+      "a rhetorical object rather than a measurement",
+      "a lie",
+      "a technical necessity"
+     ],
+     "answer": 1,
+     "explain": "She distinguishes rhetoric from measurement.",
+     "explainAr": "هي بتفرق بين البلاغة والقياس."
+    },
+    {
+     "q": "In her example, the two studies",
+     "options": [
+      "contradicted each other",
+      "were consistent once their margins were shown",
+      "used different policies",
+      "were both wrong"
+     ],
+     "answer": 1,
+     "explain": "Both intervals overlapped between three and seven.",
+     "explainAr": "الفترتين متداخلتين بين ٣ و٧."
+    },
+    {
+     "q": "Findings just inside the significance threshold tend to",
+     "options": [
+      "replicate reliably",
+      "fail to replicate because they sit near the edge of what the data can distinguish",
+      "be fraudulent",
+      "be ignored"
+     ],
+     "answer": 1,
+     "explain": "Being near the edge makes replication fragile.",
+     "explainAr": "القرب من الحد بيخلي التكرار هش."
+    },
+    {
+     "q": "The author says the proposal would make",
+     "options": [
+      "the science better",
+      "the reporting honest",
+      "the public sceptical of all science",
+      "the studies cheaper"
+     ],
+     "answer": 1,
+     "explain": "It improves reporting, not the science.",
+     "explainAr": "بيحسّن التقرير مش العلم."
+    },
+    {
+     "q": "The tone of the piece toward journalists is",
+     "options": [
+      "contemptuous",
+      "critical but not conspiratorial",
+      "approving",
+      "indifferent"
+     ],
+     "answer": 1,
+     "explain": "The omission is called not a conspiracy.",
+     "explainAr": "النص بيقول إن الحذف مش مؤامرة."
+    }
+   ],
+   "words": 366
+  },
+  {
+   "id": "c2-translation-of-law",
+   "title": "Two Words for the Same Thing",
+   "summary": "A legal translator on why a treaty can be signed in two languages and mean two different things.",
+   "minutes": 4,
+   "accent": "British",
+   "paragraphs": [
+    "A treaty is usually drafted in one language and translated into others, and the translations are usually declared equally authentic. The declaration is a diplomatic courtesy that creates a legal problem, because two texts cannot be guaranteed to mean the same thing, and the parties have just promised that they do.",
+    "The problem is not incompetence. It is that legal systems carry concepts that do not travel. The common-law notion of consideration, the civil-law notion of good faith as a general duty, the Islamic notion of a contract's underlying purpose: each of these is a load-bearing structure in its own system, and none has an exact counterpart in the others. A translator must choose between a word that is accurate within the source system and a word that will be understood, differently, in the target system.",
+    "The professional practice is to choose, and then to make the choice visible. A good translation of a legal text is full of small acts of disclosure: a term left in the original with a footnote, a phrase that is slightly longer than elegance would allow because the shorter phrase would import a concept from the wrong system. These choices are invisible to the reader who does not compare the two texts, which is to say almost every reader.",
+    "Disputes arise precisely where the disclosure was omitted. In one case I was shown, a clause requiring 'reasonable endeavours' was translated with a phrase that, in the target language, meant something closer to 'best efforts'. In the source system those are different standards, with different costs. The tribunal spent eleven days on the difference, and the judgment turned on which text was treated as authoritative.",
+    "Her conclusion is that the fiction of equal authenticity is worth maintaining, but only if it is understood as a fiction. The alternative, a single authoritative language, solves the legal problem by handing the advantage to whoever drafted in their own tongue. The fiction is expensive. It is also, she says, the price of a treaty that more than one country can sign without losing."
+   ],
+   "questions": [
+    {
+     "q": "Declaring translations equally authentic creates a problem because",
+     "options": [
+      "translators are careless",
+      "two texts cannot be guaranteed to mean the same thing",
+      "it is expensive",
+      "it delays signing"
+     ],
+     "answer": 1,
+     "explain": "The declaration promises what cannot be guaranteed.",
+     "explainAr": "الإعلان بيوعد بحاجة مش مضمونة."
+    },
+    {
+     "q": "Legal concepts fail to travel because",
+     "options": [
+      "languages are poor",
+      "each is load-bearing within its own system and has no exact counterpart",
+      "lawyers resist change",
+      "treaties are short"
+     ],
+     "answer": 1,
+     "explain": "Concepts are structural within their own system.",
+     "explainAr": "المفاهيم بنيوية داخل نظامها."
+    },
+    {
+     "q": "Good practice is to",
+     "options": [
+      "choose silently",
+      "choose and make the choice visible",
+      "leave everything untranslated",
+      "use the drafting language only"
+     ],
+     "answer": 1,
+     "explain": "Disclosure accompanies the choice.",
+     "explainAr": "الإفصاح بيصاحب الاختيار."
+    },
+    {
+     "q": "The dispute described turned on",
+     "options": [
+      "the price",
+      "the difference between reasonable and best efforts",
+      "a missing signature",
+      "the date of signature"
+     ],
+     "answer": 1,
+     "explain": "Those are different standards with different costs.",
+     "explainAr": "دول معيارين مختلفين بتكاليف مختلفة."
+    },
+    {
+     "q": "She defends the fiction because the alternative would",
+     "options": [
+      "be cheaper",
+      "give the advantage to whoever drafted in their own language",
+      "be clearer",
+      "end treaty-making"
+     ],
+     "answer": 1,
+     "explain": "A single authoritative language favours the drafter.",
+     "explainAr": "لغة واحدة مرجعية بتفضّل اللي كتب بلغته."
+    }
+   ],
+   "words": 345
+  },
+  {
+   "id": "c2-applause",
+   "title": "The Speech That Was Applauded",
+   "summary": "A reading of a famous speech, and of the sentence that made it famous for the wrong reason.",
+   "minutes": 4,
+   "accent": "American",
+   "paragraphs": [
+    "The speech is remembered for one sentence, and the sentence is remembered out of context, which has made it both more quotable and less true. In its place in the argument it is a concession. Quoted alone, it reads as a declaration. The difference matters, because the concession was the point.",
+    "The structure is classical and almost mechanical. The speaker establishes what everyone in the room already believes, grants it fully, and then turns: granted, but this follows. The turn is where the argument lives, and it is signalled by a single word, which in the printed text occupies four letters and in the recording occupies almost a second of silence before it.",
+    "The silence is not in the transcript. It is in the delivery, and it is why the recording is studied in schools of rhetoric while the text is studied in schools of law. A pause before a concession tells the audience that the speaker is not conceding under pressure but choosing to, and an audience that hears a choice will accept a conclusion it would reject if it arrived without one.",
+    "What the speech does not do is answer its opponents. It names their strongest point, grants it, and moves on to a different question. This is a legitimate move and it is also, on inspection, a limited one: the strongest objection to the policy the speaker proposed was not the one granted. It was a question about implementation, which the speech does not address at all, and which the following decade answered badly.",
+    "The speech is therefore a masterpiece of a particular kind, and the kind matters. It is a masterpiece of the audible structure: of pause, concession and turn. It is not a masterpiece of policy, and the habit of treating it as one, which is now general, has taught two generations of speakers to imitate the shape of an argument without doing the work of one."
+   ],
+   "questions": [
+    {
+     "q": "The famous sentence is a concession in context but reads as",
+     "options": [
+      "a joke",
+      "a declaration when quoted alone",
+      "a question",
+      "an apology"
+     ],
+     "answer": 1,
+     "explain": "Quoted alone it reads as a declaration.",
+     "explainAr": "لما تتقال لوحدها بتبان إعلان."
+    },
+    {
+     "q": "The pause before the concession tells the audience that the speaker is",
+     "options": [
+      "nervous",
+      "choosing to concede rather than being forced",
+      "forgetting the text",
+      "finishing"
+     ],
+     "answer": 1,
+     "explain": "The pause signals choice, not pressure.",
+     "explainAr": "السكوت بيدل على اختيار مش ضغط."
+    },
+    {
+     "q": "The speech does not address",
+     "options": [
+      "its opponents' strongest point",
+      "the question of implementation",
+      "the audience",
+      "the policy at all"
+     ],
+     "answer": 1,
+     "explain": "Implementation is named as unanswered.",
+     "explainAr": "التنفيذ هو اللي اتساب من غير إجابة."
+    },
+    {
+     "q": "The author's judgement of the speech is",
+     "options": [
+      "wholly negative",
+      "admiring of its structure and critical of its use as a model for policy",
+      "indifferent",
+      "that it was never delivered"
+     ],
+     "answer": 1,
+     "explain": "A masterpiece of the audible structure, not of policy.",
+     "explainAr": "تحفة في البنية المسموعة مش في السياسة."
+    },
+    {
+     "q": "The risk of imitating it is that speakers copy",
+     "options": [
+      "the policy",
+      "the shape of an argument without the work",
+      "the accent",
+      "the length"
+     ],
+     "answer": 1,
+     "explain": "Shape without substance is the danger named.",
+     "explainAr": "الشكل بدون الجوهر هو الخطر المذكور."
+    }
+   ],
+   "words": 322
+  },
+  {
+   "id": "c2-craft",
+   "title": "Forty Years of the Same Joint",
+   "summary": "A furniture maker explains why a technique that is slower and more expensive has outlived three cheaper ones.",
+   "minutes": 4,
+   "accent": "British",
+   "paragraphs": [
+    "The joint is a dovetail, and it has been cut by hand in roughly the same way for four hundred years. It is slower than a screw, weaker than a modern biscuit in a laboratory test, and more expensive than either. It survives because of a property that laboratory tests do not measure: it can be repaired.",
+    "A screwed joint fails at the screw, and when it fails the hole in the wood has enlarged, so the repair is a bigger screw in a bigger hole, and the second repair is worse than the first. A dovetail fails at the glue line, and when it fails the wood itself is intact, so the joint can be taken apart, cleaned, and reassembled. The maker I spoke to has repaired furniture made in 1780 with the same technique he uses on new work.",
+    "He is not sentimental about it. He uses machines where machines are better: the planing, the thicknessing, the initial cuts. He draws the line at the joint, and he draws it for a reason that is economic rather than romantic. His customers keep furniture for decades and pass it on. A piece that cannot be repaired is, for them, a piece with a shorter life, and a shorter life is a higher cost per year even when the purchase price is lower.",
+    "The argument generalises, and he is aware that it does. Any technique that is cheap at the point of manufacture and expensive at the point of repair is a technique that has moved the cost to a person who is not in the room when the decision is made. The person who repairs the table in 2060 has no vote in how the table was built in 2024.",
+    "He showed me a chair he had made in 1986 and repaired twice. The repairs are visible if you look: a slightly darker patch where the seat meets the leg. He does not hide them. A repair, he says, is part of the object's history, and an object with a visible history is one that someone chose to keep. The alternative is a chair that looks new for fifteen years and then goes to the tip, and it is cheaper, and it is not what he does."
+   ],
+   "questions": [
+    {
+     "q": "The dovetail survives because it",
+     "options": [
+      "is stronger in tests",
+      "can be repaired",
+      "is cheaper",
+      "is faster"
+     ],
+     "answer": 1,
+     "explain": "Repairability is the property tests do not measure.",
+     "explainAr": "قابلية الإصلاح هي اللي الاختبارات مش بتقيسها."
+    },
+    {
+     "q": "A screwed joint's repair is worse than the first repair because",
+     "options": [
+      "the screw is lost",
+      "the hole has enlarged, requiring a bigger screw",
+      "the wood is new",
+      "glue fails"
+     ],
+     "answer": 1,
+     "explain": "The hole grows with each repair.",
+     "explainAr": "الخرم بيكبر مع كل إصلاح."
+    },
+    {
+     "q": "He draws the line at the joint for a reason that is",
+     "options": [
+      "romantic",
+      "economic",
+      "traditional",
+      "aesthetic"
+     ],
+     "answer": 1,
+     "explain": "Cost per year of a shorter-lived piece.",
+     "explainAr": "التكلفة السنوية لقطعة عمرها أقصر."
+    },
+    {
+     "q": "The general argument is that cheap-at-manufacture techniques",
+     "options": [
+      "always fail",
+      "move the cost to someone not present at the decision",
+      "are illegal",
+      "are better for the environment"
+     ],
+     "answer": 1,
+     "explain": "The repairer in 2060 has no vote in 2024.",
+     "explainAr": "اللي هيصلح سنة ٢٠٦٠ مش له صوت في قرار ٢٠٢٤."
+    },
+    {
+     "q": "He leaves the repairs visible because",
+     "options": [
+      "he is careless",
+      "a visible history shows someone chose to keep the object",
+      "it is cheaper",
+      "customers ask for it"
+     ],
+     "answer": 1,
+     "explain": "Visible history signals a kept object.",
+     "explainAr": "التاريخ الظاهر بيدل على إن حد اختار يحتفظ بالقطعة."
+    }
+   ],
+   "words": 378
+  },
+  {
+   "id": "c2-silence",
+   "title": "What the Minutes Left Out",
+   "summary": "A historian reads a committee's minutes for the things that were never written down.",
+   "minutes": 5,
+   "accent": "American",
+   "paragraphs": [
+    "The minutes are three pages long and cover four hours. They record seven decisions, two votes and one resignation, and they say nothing at all about the argument that produced the resignation. This is not unusual, and it is not evidence of concealment. It is what minutes are for: they record what a body decided, not what it thought.",
+    "The historian I spoke to treats such documents as evidence of absence rather than absence of evidence. A silence in a record is a fact about the record, and it can be read. If a topic that everyone in the room cared about appears nowhere in the minutes, the likely explanation is that the secretary judged it unsafe to write down, or that it was settled before the meeting, or that it was conducted in a register the minutes could not capture: a word in a corridor, a look, a decision taken elsewhere and ratified here.",
+    "She is careful to distinguish these. The first, the unsafe topic, leaves traces: a gap in the numbering, a paragraph that begins with a conclusion, a decision recorded without a discussion. The second, the prior settlement, leaves a different trace: a proposal that arrives fully formed and is approved in four minutes after four hours on something minor. The third leaves almost nothing, which is why it is the hardest to argue for and the most often asserted.",
+    "Her own work is on a committee that met weekly for eleven years. Of the two thousand items it considered, roughly a fifth produced no written record beyond the decision. She has reconstructed the unwritten fifth from three sources: the private letters of two members, the diary of the secretary, and the expense claims, which are, she says, the most honest documents in any archive, because nobody thinks to falsify a taxi.",
+    "I asked whether the reconstruction could be trusted. She said that the reconstruction is not the point. The point is that the written record, taken alone, would have described a committee that never disagreed, and that description is not merely incomplete; it is a different institution from the one that existed. Reading a record honestly means reading it as a record: a thing made by someone, for a purpose, with a shape that the purpose imposed."
+   ],
+   "questions": [
+    {
+     "q": "The minutes record decisions rather than arguments because",
+     "options": [
+      "the secretary was lazy",
+      "that is what minutes are for",
+      "the argument was secret",
+      "the meeting was short"
+     ],
+     "answer": 1,
+     "explain": "Minutes record what a body decided.",
+     "explainAr": "المحضر بيسجل القرارات."
+    },
+    {
+     "q": "The historian treats a silence as",
+     "options": [
+      "meaningless",
+      "a fact about the record that can be read",
+      "proof of conspiracy",
+      "an error"
+     ],
+     "answer": 1,
+     "explain": "Evidence of absence rather than absence of evidence.",
+     "explainAr": "غياب في السجل حقيقة عن السجل."
+    },
+    {
+     "q": "An unsafe topic typically leaves",
+     "options": [
+      "no trace at all",
+      "a gap in numbering or a decision recorded without discussion",
+      "a longer paragraph",
+      "an appendix"
+     ],
+     "answer": 1,
+     "explain": "Traces include numbering gaps and undiscussed decisions.",
+     "explainAr": "آثار زي فراغ في الترقيم أو قرار بدون نقاش."
+    },
+    {
+     "q": "She considers expense claims unusually honest because",
+     "options": [
+      "they are audited",
+      "nobody thinks to falsify a taxi",
+      "they are written by the secretary",
+      "they are public"
+     ],
+     "answer": 1,
+     "explain": "Nobody falsifies a taxi fare.",
+     "explainAr": "محدش بيفكر يزوّر أجرة تكسي."
+    },
+    {
+     "q": "The central argument is that a record must be read",
+     "options": [
+      "as the truth",
+      "as a thing made for a purpose, with that purpose's shape",
+      "only with other records",
+      "as fiction"
+     ],
+     "answer": 1,
+     "explain": "The closing paragraph insists on reading it as a made object.",
+     "explainAr": "الفقرة الأخيرة بتصر على قراءته كشيء مصنوع لغرض."
+    }
+   ],
+   "words": 381
+  }
+ ]
+}

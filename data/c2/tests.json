@@ -1,0 +1,280 @@
+{
+ "level": "c2",
+ "tests": [
+  {
+   "id": "c2-test",
+   "title": "C2 level test",
+   "titleAr": "اختبار المستوى C2",
+   "minutes": 25,
+   "aboutEn": "20 questions: vocabulary, grammar, reading and listening. A score of 16 or more means you are working at C2: you can read demanding texts and argue precisely in writing and speech.",
+   "aboutAr": "٢٠ سؤال: مفردات، قواعد، قراءة واستماع. نتيجة ١٦ أو أكتر معناها إنك بتشتغل على مستوى C2: تقدر تقرا نصوص صعبة وتجادل بدقة في الكتابة والكلام.",
+   "passMark": 16,
+   "sections": [
+    {
+     "name": "Vocabulary",
+     "nameAr": "المفردات",
+     "questions": [
+      {
+       "q": "The apology was belated. It came",
+       "options": [
+        "too late",
+        "too early",
+        "by letter",
+        "twice"
+       ],
+       "answer": 0,
+       "explain": "Belated means late, after the proper time.",
+       "explainAr": "belated يعني متأخر عن وقته."
+      },
+      {
+       "q": "A perfunctory inspection is one carried out",
+       "options": [
+        "thoroughly",
+        "as a formality, without real care",
+        "by two people",
+        "in secret"
+       ],
+       "answer": 1,
+       "explain": "Perfunctory means done as a routine duty.",
+       "explainAr": "perfunctory يعني شكلي بدون اهتمام."
+      },
+      {
+       "q": "The argument conflates two kinds of risk. It",
+       "options": [
+        "separates them",
+        "treats them as one",
+        "ignores both",
+        "reverses them"
+       ],
+       "answer": 1,
+       "explain": "To conflate is to merge two things wrongly.",
+       "explainAr": "conflate يعني يدمج اتنين غلط."
+      },
+      {
+       "q": "A spurious correlation is one that is",
+       "options": [
+        "strong",
+        "not genuine",
+        "unmeasured",
+        "temporary"
+       ],
+       "answer": 1,
+       "explain": "Spurious means false or not genuine.",
+       "explainAr": "spurious يعني زائف."
+      },
+      {
+       "q": "The city is a palimpsest. The image suggests",
+       "options": [
+        "a single original design",
+        "layers of use visible one over another",
+        "a recent rebuild",
+        "a planned grid"
+       ],
+       "answer": 1,
+       "explain": "A palimpsest is a surface reused, with earlier writing visible.",
+       "explainAr": "palimpsest سطح معاد استخدامه وطبقاته باينة."
+      }
+     ]
+    },
+    {
+     "name": "Grammar",
+     "nameAr": "القواعد",
+     "questions": [
+      {
+       "q": "The road is wet; it ___ all night.",
+       "options": [
+        "has been raining",
+        "has rained",
+        "rains",
+        "rained"
+       ],
+       "answer": 0,
+       "explain": "Visible evidence with duration: has been raining.",
+       "explainAr": "أثر ظاهر مع مدة: has been raining."
+      },
+      {
+       "q": "Never ___ such a careless error in a published report.",
+       "options": [
+        "have I seen",
+        "I have seen",
+        "I saw",
+        "did I saw"
+       ],
+       "answer": 0,
+       "explain": "Negative fronting requires inversion.",
+       "explainAr": "الظرف المنفي في الأول بياخد قلب ترتيب."
+      },
+      {
+       "q": "I clearly remember ___ the door, so I did not go back.",
+       "options": [
+        "locking",
+        "to lock",
+        "lock",
+        "locked"
+       ],
+       "answer": 0,
+       "explain": "Remember + gerund means recall.",
+       "explainAr": "remember + ing معناها افتكر."
+      },
+      {
+       "q": "The engine was overheating, so we stopped ___ it.",
+       "options": [
+        "to check",
+        "checking",
+        "check",
+        "checked"
+       ],
+       "answer": 0,
+       "explain": "Stop to do = pause in order to do.",
+       "explainAr": "stop to do = وقف عشان يعمل."
+      },
+      {
+       "q": "In 'a staff training programme', the head noun is",
+       "options": [
+        "staff",
+        "training",
+        "programme",
+        "a"
+       ],
+       "answer": 2,
+       "explain": "The last noun in the stack is the head.",
+       "explainAr": "آخر اسم في التكديس هو الأساسي."
+      }
+     ]
+    },
+    {
+     "name": "Reading",
+     "nameAr": "القراءة",
+     "questions": [
+      {
+       "q": "A statistician calls a number without a margin 'a rhetorical object'. She means it",
+       "options": [
+        "is false",
+        "functions as persuasion rather than measurement",
+        "is unpublished",
+        "is too precise"
+       ],
+       "answer": 1,
+       "explain": "Rhetoric is opposed to measurement in her argument.",
+       "explainAr": "البلاغة هنا مقابل القياس."
+      },
+      {
+       "q": "'The material survives and the context does not' refers to the cost of",
+       "options": [
+        "poor storage",
+        "closing a collection for fifty years",
+        "publishing archives",
+        "copying documents"
+       ],
+       "answer": 1,
+       "explain": "The closure is the cause named.",
+       "explainAr": "الإغلاق هو السبب المذكور."
+      },
+      {
+       "q": "A craft argument says a cheap-at-manufacture technique",
+       "options": [
+        "always fails early",
+        "moves the cost to whoever repairs it later",
+        "is illegal",
+        "is more efficient overall"
+       ],
+       "answer": 1,
+       "explain": "The repairer in 2060 has no vote in 2024.",
+       "explainAr": "اللي هيصلح سنة ٢٠٦٠ مش له صوت."
+      },
+      {
+       "q": "'The two texts are evidence of intention, not the intention itself' supports the view that a tribunal should",
+       "options": [
+        "ignore both texts",
+        "read the texts together to find the coherent reading",
+        "prefer the shorter text",
+        "appoint a translator"
+       ],
+       "answer": 1,
+       "explain": "Read both together and seek coherence.",
+       "explainAr": "يقرأ الاتنين مع بعض ويدور على الاتساق."
+      },
+      {
+       "q": "'A record that has been shaped is still evidence.' The author means it is",
+       "options": [
+        "unreliable and should be ignored",
+        "evidence of a different kind, read with its shape in view",
+        "a work of fiction",
+        "only useful for dates"
+       ],
+       "answer": 1,
+       "explain": "Shaped records are evidence read with their shape in view.",
+       "explainAr": "السجل المشكّل دليل يتقرأ مع شكله."
+      }
+     ]
+    },
+    {
+     "name": "Listening",
+     "nameAr": "الاستماع",
+     "questions": [
+      {
+       "q": "An editor says 'the reviewers were asked whether the work is sound; I was asked whether it belongs here'. He is distinguishing",
+       "options": [
+        "quality from fit",
+        "method from data",
+        "length from depth",
+        "authors from editors"
+       ],
+       "answer": 0,
+       "explain": "Soundness versus fit for the journal.",
+       "explainAr": "الجودة مقابل الملاءمة للمجلة."
+      },
+      {
+       "q": "An architect says a building 'will not photograph as well' but 'will be worth more in fifteen years'. He is arguing for",
+       "options": [
+        "cheaper materials",
+        "spending on the parts nobody photographs",
+        "a taller building",
+        "a famous designer"
+       ],
+       "answer": 1,
+       "explain": "Corridor width, daylight, distances.",
+       "explainAr": "عرض الممر والنور والمسافات."
+      },
+      {
+       "q": "An archivist says donors who refuse item-level cataloguing are usually",
+       "options": [
+        "hiding their own conduct",
+        "protecting a third person",
+        "confused",
+        "opposed to research"
+       ],
+       "answer": 1,
+       "explain": "Usually a third person is being protected.",
+       "explainAr": "عادة بيحميوا شخص تالت."
+      },
+      {
+       "q": "A counsel argues the later agreed amendment should govern because",
+       "options": [
+        "it is shorter",
+        "the parties had already moved past the drafting language",
+        "it was signed first",
+        "the tribunal prefers it"
+       ],
+       "answer": 1,
+       "explain": "The final round was in the other language.",
+       "explainAr": "الجولة الأخيرة كانت باللغة التانية."
+      },
+      {
+       "q": "An architect notes a beautiful stair and a lift queue reaching the entrance. The detail illustrates",
+       "options": [
+        "good design",
+        "a conflict between photographic form and daily use",
+        "high construction cost",
+        "poor maintenance"
+       ],
+       "answer": 1,
+       "explain": "Form that photographs well versus use at eight in the morning.",
+       "explainAr": "الشكل اللي بيتصور حلو مقابل الاستخدام الصبح."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

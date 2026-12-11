@@ -1,0 +1,417 @@
+{
+ "level": "c2",
+ "tracks": [
+  {
+   "id": "c2-tribunal",
+   "title": "A Tribunal on Translation",
+   "setting": "Two counsel arguing over which text of a contract governs.",
+   "accent": "British",
+   "minutes": 4,
+   "lines": [
+    {
+     "s": "Chair",
+     "t": "The clause exists in two languages, both declared authentic. Counsel, which text governs?"
+    },
+    {
+     "s": "Counsel A",
+     "t": "Neither, and both. The tribunal's task is to find the meaning the parties intended, and the two texts are evidence of that intention, not the intention itself."
+    },
+    {
+     "s": "Counsel B",
+     "t": "With respect, that is a licence to choose whichever text suits my learned friend. The clause was drafted in English and translated afterwards. The drafting language should govern."
+    },
+    {
+     "s": "Counsel A",
+     "t": "The drafting history does not support that. The final round of negotiation was conducted in the other language, and two words were changed there. If we privilege the drafting language, we privilege a version the parties had already moved past."
+    },
+    {
+     "s": "Chair",
+     "t": "Then what do you propose?"
+    },
+    {
+     "s": "Counsel A",
+     "t": "That the tribunal read the two texts together and ask which reading makes both of them coherent. Where they cannot be reconciled, the later agreed amendment should govern, and the amendment was in the second language."
+    },
+    {
+     "s": "Counsel B",
+     "t": "That reading gives the translator the pen. I would accept it only if the tribunal records that the discrepancy itself is evidence of a drafting failure, not of a shared intention."
+    },
+    {
+     "s": "Chair",
+     "t": "The tribunal will take that as the narrow point it is. We adjourn until Thursday."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Counsel A argues that the two texts are",
+     "options": [
+      "irrelevant",
+      "evidence of intention rather than the intention itself",
+      "identical in meaning",
+      "invalid"
+     ],
+     "answer": 1,
+     "explain": "The texts are evidence of intention, not the intention.",
+     "explainAr": "النصين دليل على النية مش النية نفسها."
+    },
+    {
+     "q": "Counsel B's position is that",
+     "options": [
+      "the drafting language should govern",
+      "both texts are void",
+      "the translator decides",
+      "the tribunal should redraft"
+     ],
+     "answer": 0,
+     "explain": "He privileges the drafting language.",
+     "explainAr": "هو بيفضّل لغة الصياغة الأصلية."
+    },
+    {
+     "q": "Counsel A undermines that by pointing to",
+     "options": [
+      "a later amendment made in the other language",
+      "a missing signature",
+      "the translator's notes",
+      "the date of signature"
+     ],
+     "answer": 0,
+     "explain": "The final round changed two words in the other language.",
+     "explainAr": "الجولة الأخيرة غيرت كلمتين باللغة التانية."
+    },
+    {
+     "q": "Counsel A's proposed test is that the tribunal should",
+     "options": [
+      "prefer the shorter text",
+      "find the reading that makes both texts coherent",
+      "appoint a new translator",
+      "ignore the clause"
+     ],
+     "answer": 1,
+     "explain": "Read both and seek a coherent reading.",
+     "explainAr": "يقرأ الاتنين ويدور على قراءة متسقة."
+    },
+    {
+     "q": "Counsel B accepts that reading only if the tribunal records the discrepancy as",
+     "options": [
+      "a shared intention",
+      "evidence of a drafting failure",
+      "a minor error",
+      "irrelevant"
+     ],
+     "answer": 1,
+     "explain": "He wants it recorded as a drafting failure.",
+     "explainAr": "عايز يتسجل كفشل في الصياغة."
+    }
+   ]
+  },
+  {
+   "id": "c2-architect",
+   "title": "The Architect Refuses the Brief",
+   "setting": "A client asking for a building that will photograph well.",
+   "accent": "American",
+   "minutes": 4,
+   "lines": [
+    {
+     "s": "Client",
+     "t": "We want a building that says something. Something people photograph."
+    },
+    {
+     "s": "Architect",
+     "t": "Then you want a sculpture with a door. That is a legitimate thing to want, but it is not the building your programme describes."
+    },
+    {
+     "s": "Client",
+     "t": "Why not both?"
+    },
+    {
+     "s": "Architect",
+     "t": "Because the photograph is taken from one place, and the building is used from every place. A form that reads well from the street corner usually produces a corridor that reads badly at eight in the morning with four hundred people in it."
+    },
+    {
+     "s": "Client",
+     "t": "Our last building won an award."
+    },
+    {
+     "s": "Architect",
+     "t": "I know it. I have been in it. The stair is beautiful and the queue for the lift reaches the entrance. The award was given to the photograph."
+    },
+    {
+     "s": "Client",
+     "t": "So what do you propose?"
+    },
+    {
+     "s": "Architect",
+     "t": "Spend the budget on the parts nobody photographs: the width of the corridor, the daylight in the room where people spend six hours, the distance from the desk to the toilet. Then let the form come out of those decisions. It will not photograph as well. It will be worth more in fifteen years."
+    }
+   ],
+   "questions": [
+    {
+     "q": "The architect says the client's brief describes",
+     "options": [
+      "a sculpture with a door",
+      "an efficient office",
+      "a cheap building",
+      "a listed building"
+     ],
+     "answer": 0,
+     "explain": "He names the brief as a sculpture with a door.",
+     "explainAr": "بيسمي الطلب نحت بباب."
+    },
+    {
+     "q": "His objection is that a photograph is taken",
+     "options": [
+      "from every angle",
+      "from one place while the building is used from every place",
+      "at night",
+      "by professionals"
+     ],
+     "answer": 1,
+     "explain": "One viewpoint versus daily use.",
+     "explainAr": "زاوية واحدة مقابل الاستخدام اليومي."
+    },
+    {
+     "q": "He criticises the award-winning building because",
+     "options": [
+      "it was too expensive",
+      "the beautiful stair produced a lift queue reaching the entrance",
+      "it was too small",
+      "it had no daylight"
+     ],
+     "answer": 1,
+     "explain": "The stair is beautiful and the queue is at the entrance.",
+     "explainAr": "السلم جميل والطابور عند المدخل."
+    },
+    {
+     "q": "His proposal is to spend the budget on",
+     "options": [
+      "the facade",
+      "the parts nobody photographs",
+      "artwork",
+      "marketing"
+     ],
+     "answer": 1,
+     "explain": "Corridor width, daylight, distances.",
+     "explainAr": "عرض الممر والنور والمسافات."
+    },
+    {
+     "q": "He predicts the result will be",
+     "options": [
+      "less photographed and worth more in fifteen years",
+      "cheaper and uglier",
+      "award-winning",
+      "delayed"
+     ],
+     "answer": 0,
+     "explain": "It will not photograph as well but will hold value.",
+     "explainAr": "مش هيتصور حلو بس قيمته هتزيد."
+    }
+   ]
+  },
+  {
+   "id": "c2-archive",
+   "title": "In the Archive",
+   "setting": "A historian and an archivist discussing a collection that is being closed.",
+   "accent": "British",
+   "minutes": 4,
+   "lines": [
+    {
+     "s": "Historian",
+     "t": "The family has asked for the last four boxes to be closed for fifty years."
+    },
+    {
+     "s": "Archivist",
+     "t": "They are entitled to. It is their deposit. But I should tell you what closing them does: nobody will be able to check what is in them, including the people who later write about this period."
+    },
+    {
+     "s": "Historian",
+     "t": "And in fifty years, the people who could have explained them will be dead."
+    },
+    {
+     "s": "Archivist",
+     "t": "That is the ordinary cost of a closure, yes. The material survives and the context does not."
+    },
+    {
+     "s": "Historian",
+     "t": "Is there a middle course?"
+    },
+    {
+     "s": "Archivist",
+     "t": "There is. We can catalogue the closed boxes at item level, with the description public and the contents restricted. A researcher can then know that a letter exists, and from whom to whom, without reading it. That is often enough to correct a false impression, and it is much easier to defend than an open box."
+    },
+    {
+     "s": "Historian",
+     "t": "Some donors refuse even that."
+    },
+    {
+     "s": "Archivist",
+     "t": "Some do. In my experience the ones who refuse are usually protecting a third person, not themselves, and if you can say who, they often agree."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Closing the boxes for fifty years means",
+     "options": [
+      "they are destroyed",
+      "nobody can check their contents",
+      "they move elsewhere",
+      "they are sold"
+     ],
+     "answer": 1,
+     "explain": "No one can check what is inside.",
+     "explainAr": "محدش يقدر يتحقق من اللي جواها."
+    },
+    {
+     "q": "The cost of a closure, according to the archivist, is that",
+     "options": [
+      "the material survives but the context does not",
+      "the material is lost",
+      "the family objects",
+      "the archive closes"
+     ],
+     "answer": 0,
+     "explain": "Material survives, context dies with the people.",
+     "explainAr": "المادة تبقى والسياق يموت مع الناس."
+    },
+    {
+     "q": "The middle course proposed is to",
+     "options": [
+      "open everything",
+      "catalogue at item level with public description and restricted contents",
+      "destroy the boxes",
+      "copy the letters"
+     ],
+     "answer": 1,
+     "explain": "Public description, restricted contents.",
+     "explainAr": "وصف عام ومحتوى مقيد."
+    },
+    {
+     "q": "The archivist says donors who refuse even that are usually",
+     "options": [
+      "hiding their own conduct",
+      "protecting a third person",
+      "confused",
+      "hostile to research"
+     ],
+     "answer": 1,
+     "explain": "Usually protecting a third person.",
+     "explainAr": "عادة بيحميوا شخص تالت."
+    },
+    {
+     "q": "The historian's worry about a fifty-year closure is that",
+     "options": [
+      "the boxes will rot",
+      "the people who could explain them will be dead",
+      "the family will sell them",
+      "the archive will move"
+     ],
+     "answer": 1,
+     "explain": "Context dies with the witnesses.",
+     "explainAr": "السياق بيموت مع الشهود."
+    }
+   ]
+  },
+  {
+   "id": "c2-journal",
+   "title": "Rejecting a Paper Kindly",
+   "setting": "An editor explaining a rejection to an author who has appealed.",
+   "accent": "American",
+   "minutes": 4,
+   "lines": [
+    {
+     "s": "Author",
+     "t": "Two reviewers recommended minor revisions. The editor rejected it. I would like to understand the decision."
+    },
+    {
+     "s": "Editor",
+     "t": "You are entitled to that, and I will be direct. Both reviewers accepted your framing, and your framing is the problem. The paper assumes that the effect it measures is the effect that matters, and neither reviewer was asked whether that assumption holds."
+    },
+    {
+     "s": "Author",
+     "t": "That is not a matter of method."
+    },
+    {
+     "s": "Editor",
+     "t": "It is a matter of what the paper claims. You claim a policy implication. A policy implication requires that the measured effect be the one a policymaker would care about, and I am not persuaded that it is."
+    },
+    {
+     "s": "Author",
+     "t": "Then the reviewers were wrong to recommend revision."
+    },
+    {
+     "s": "Editor",
+     "t": "The reviewers were asked whether the work is sound. It is sound. I was asked whether it belongs in this journal, and that is a different question, which is why it is my decision and not theirs."
+    },
+    {
+     "s": "Author",
+     "t": "What would make it publishable here?"
+    },
+    {
+     "s": "Editor",
+     "t": "Either drop the policy claim and publish the measurement as a measurement, or add the analysis that would support the claim. The first is a shorter paper and, in my view, a better one."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Both reviewers recommended",
+     "options": [
+      "rejection",
+      "minor revisions",
+      "a new study",
+      "a longer paper"
+     ],
+     "answer": 1,
+     "explain": "Two reviewers recommended minor revisions.",
+     "explainAr": "اتنين راجعوا وأوصوا بتعديلات بسيطة."
+    },
+    {
+     "q": "The editor's objection concerns",
+     "options": [
+      "the method",
+      "the framing and the policy claim",
+      "the length",
+      "the data"
+     ],
+     "answer": 1,
+     "explain": "The framing is named as the problem.",
+     "explainAr": "الإطار هو المشكلة المذكورة."
+    },
+    {
+     "q": "Reviewers assess whether the work is sound; the editor decides",
+     "options": [
+      "whether it is sound",
+      "whether it belongs in the journal",
+      "who the authors are",
+      "the length"
+     ],
+     "answer": 1,
+     "explain": "Fit for the journal is the editor's question.",
+     "explainAr": "الملاءمة للمجلة قرار المحرر."
+    },
+    {
+     "q": "The editor offers two routes, one of which is to",
+     "options": [
+      "add more authors",
+      "drop the policy claim and publish the measurement",
+      "shorten the methods",
+      "resubmit elsewhere"
+     ],
+     "answer": 1,
+     "explain": "Drop the claim or support it.",
+     "explainAr": "يسيب الادعاء أو يدعمه."
+    },
+    {
+     "q": "The editor's manner is best described as",
+     "options": [
+      "evasive",
+      "direct and reasoned",
+      "hostile",
+      "apologetic"
+     ],
+     "answer": 1,
+     "explain": "I will be direct, and reasons are given.",
+     "explainAr": "بيقولها مباشرة مع تبرير."
+    }
+   ]
+  }
+ ]
+}

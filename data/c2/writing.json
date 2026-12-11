@@ -1,0 +1,99 @@
+{
+ "level": "c2",
+ "noteEn": "Correction here is done on your device: it checks spelling against the course dictionary, capital letters, punctuation, sentence length and repeated words. An AI writing corrector is not connected, so we do not pretend to give one.",
+ "noteAr": "التصحيح هنا بيحصل على جهازك: بيتأكد من الإملاء من قاموس الكورس، والحروف الكبيرة، والعلامات، وطول الجمل، وتكرار الكلمات. مصحح كتابة بالذكاء الاصطناعي مش متوصل، فإحنا مش بندّعي إننا بنقدمه.",
+ "tasks": [
+  {
+   "id": "c2-essay-uncertainty",
+   "title": "An essay on uncertainty",
+   "titleAr": "مقال عن اللايقين",
+   "promptEn": "Write about 250 words: 'A number without a margin is an opinion.' Discuss, using at least one concrete example.",
+   "promptAr": "اكتب حوالي ٢٥٠ كلمة: 'رقم بدون هامش هو رأي'. ناقش، مستخدمًا مثال ملموس واحد على الأقل.",
+   "minWords": 220,
+   "checklistEn": [
+    "The claim restated fairly in the first paragraph",
+    "One concrete example with details",
+    "A counter-argument that is genuinely strong",
+    "At least three hedges and one booster used deliberately",
+    "A conclusion that qualifies rather than repeats"
+   ],
+   "checklistAr": [
+    "الادعاء معاد صياغته بعدل في الفقرة الأولى",
+    "مثال ملموس بتفاصيل",
+    "حجة مضادة قوية فعلاً",
+    "تلات أدوات تحفظ وأداة تقوية باستخدام مقصود",
+    "خاتمة بتقيّد مش بتكرر"
+   ],
+   "model": "The claim that a number without a margin is an opinion is deliberately provocative, and it is nearly right. A measurement is a statement about the world that carries its own precision; strip the precision away and what remains is a claim about the world that the measurement cannot support. The two are not the same kind of object, and the difference is exactly the margin.\n\nConsider the two studies that estimated a policy's effect at four per cent and six per cent. Reported bare, they appear to contradict each other, and a reader is entitled to conclude that the research is unreliable. Reported with their intervals, both are consistent with an effect between three and seven per cent, and the contradiction dissolves. Nothing about the underlying work changed. The margin was the part of the number that made it a measurement rather than a slogan.\n\nThe strongest objection is that margins are routinely misread, and that a range can be used to suggest doubt where none exists. That is a real risk: a well-funded interest can quote the lower bound of an interval indefinitely and call it caution. But the misuse of a margin is an argument for explaining margins better, not for removing them. A number without one can be misused in precisely the same way, and with less chance of being caught.\n\nSo the claim is right in substance and too absolute in form. A number without a margin is not an opinion, but it functions as one: it asks the reader to supply a confidence the measurement never claimed. The honest version is smaller and more useful: a number without a margin has stopped being evidence and become rhetoric."
+  },
+  {
+   "id": "c2-essay-craft",
+   "title": "An essay on repair",
+   "titleAr": "مقال عن الإصلاح",
+   "promptEn": "Write about 250 words: what does a society lose when its objects can no longer be repaired? Argue a case, do not list examples.",
+   "promptAr": "اكتب حوالي ٢٥٠ كلمة: إيه اللي المجتمع بيخسره لما حاجاته تبقى مش قابلة للإصلاح؟ اعمل حجة، متعملش قائمة أمثلة.",
+   "minWords": 220,
+   "checklistEn": [
+    "One central claim, stated early",
+    "A mechanism, not a list",
+    "An acknowledged cost of the position you take",
+    "Complex noun phrases used at least twice, without stacking",
+    "An ending that opens rather than closes"
+   ],
+   "checklistAr": [
+    "ادعاء مركزي واحد مبكر",
+    "آلية مش قائمة",
+    "تكلفة معترف بها لموقفك",
+    "عبارات اسمية مركبة مرتين على الأقل بدون تكديس",
+    "نهاية بتفتح مش بتقفل"
+   ],
+   "model": "A society that cannot repair its objects loses more than the objects. It loses the habit of expecting that things can be maintained, and with that habit it loses the ordinary skills and relationships that maintenance requires: the person who knows how the thing works, the shop that keeps the part, the assumption that a fault is a problem rather than a verdict.\n\nThe mechanism is not mysterious. Repair requires that the object be built so that it can be opened, that its parts be identifiable, and that its failure occur somewhere a person can reach. Each of these is a design decision, and each can be traded away for a lower manufacturing cost or a thinner product. When all three are traded away, the object does not become bad; it becomes disposable, which is a different property and a more consequential one, because it moves the cost of failure to a person who was not present when the decision was taken.\n\nThere is a cost to my position and it should be stated. Repairable objects are often heavier, more expensive and less efficient, and a society that insists on repairability will pay for it in resources and in the price of everything it buys. That is a real trade-off, not an illusion.\n\nWhat makes the trade defensible is that the two sides are not measured in the same currency. The saving is visible in a purchase price; the loss is spread across skills, expectations and the quiet competence of people who could once fix things. We are good at counting the first and bad at noticing the second, which is a reason to be suspicious of decisions that look obviously cheaper."
+  },
+  {
+   "id": "c2-legal-memo",
+   "title": "A short memo on a discrepancy",
+   "titleAr": "مذكرة قصيرة عن تعارض نصي",
+   "promptEn": "Write about 220 words as a memo to a client: two language versions of a contract clause differ. Set out the problem, the options, and your recommendation.",
+   "promptAr": "اكتب حوالي ٢٢٠ كلمة كمذكرة لعميل: نسختين بلغتين لبند في عقد مختلفتين. اعرض المشكلة والاختيارات وتوصيتك.",
+   "minWords": 190,
+   "checklistEn": [
+    "The discrepancy stated precisely, without overclaiming",
+    "Two options with their risks",
+    "Formal register throughout, no contractions",
+    "Passive used only where the agent is genuinely unknown",
+    "A clear recommendation"
+   ],
+   "checklistAr": [
+    "التعارض مذكور بدقة بدون مبالغة",
+    "اختيارين بمخاطرهما",
+    "أسلوب رسمي بدون اختصارات",
+    "المجهول بس لما الفاعل مجهول فعلاً",
+    "توصية واضحة"
+   ],
+   "model": "You asked me to advise on the discrepancy between the English and Arabic texts of clause 7.2, both of which the contract declares authentic.\n\nThe English text requires 'reasonable endeavours'; the Arabic text, as drafted, imposes an obligation closer to 'best efforts'. In the source system these are different standards, and the difference is material: reasonable endeavours permits a party to weigh cost against benefit, while best efforts has been read in several awards as requiring the party to subordinate its own interests. The discrepancy is not a translation error in the ordinary sense. It reflects a genuine difference between two legal traditions.\n\nTwo options are available. The first is to proceed on the basis that the English text governs, relying on the fact that the contract was negotiated in English. That argument is available but not decisive, because the final round of negotiation was conducted in Arabic and the clause was amended there. The second is to seek a written side letter recording that the parties intended reasonable endeavours, which resolves the point prospectively without litigation.\n\nI recommend the second. It is cheaper than an argument about which text governs, and it removes the risk that the ambiguity is resolved against you by a tribunal that prefers the later amendment."
+  },
+  {
+   "id": "c2-critical-essay",
+   "title": "A critical reading of a document",
+   "titleAr": "قراءة نقدية لوثيقة",
+   "promptEn": "Write about 220 words analysing a document you know well (minutes, a report, a policy). Say what it records, what it silences, and what it cannot tell you.",
+   "promptAr": "اكتب حوالي ٢٢٠ كلمة تحلل فيها وثيقة تعرفها كويس (محضر، تقرير، سياسة). قول بتسجل إيه، وبتسكت عن إيه، ومش ممكن تقوله.",
+   "minWords": 190,
+   "checklistEn": [
+    "The document's purpose named",
+    "One silence identified with the trace it leaves",
+    "A distinction between absence of evidence and evidence of absence",
+    "No speculation presented as fact",
+    "A conclusion about how to read such documents"
+   ],
+   "checklistAr": [
+    "غرض الوثيقة مذكور",
+    "سكوت واحد محدد بالأثر اللي بيسيبه",
+    "تفريق بين غياب الدليل ودليل الغياب",
+    "بدون تخمين معروض كحقيقة",
+    "خاتمة عن إزاي نقرأ الوثائق دي"
+   ],
+   "model": "The document is a set of minutes, and its purpose is narrow: to record what a body decided. That purpose explains almost everything about its shape, including the things it leaves out.\n\nThe first silence is the argument. Four hours of discussion produce three pages of decisions, and the reasoning appears only where a decision required it. This is not concealment; it is the genre. But the effect is that a reader who consults the minutes for the reasons behind a decision will find conclusions and no premises.\n\nThe second silence is more interesting because it leaves a trace. Two items in the numbering are missing, and the decision that follows the gap is recorded without any discussion. A missing item number is a small thing, and it is the kind of small thing that a secretary leaves when a topic was judged unsafe to write down. I offer this as a reading, not a finding: the gap is consistent with several explanations, and only one of them involves deliberate omission.\n\nThe distinction matters. Absence of evidence is what the minutes give us; evidence of absence would require a second source, and there is none in this collection.\n\nWhat follows is a rule for reading such documents rather than a conclusion about this one: read them as objects made by someone, for a purpose, with a shape that the purpose imposed. A record that has been shaped is still evidence. It is evidence of a different kind, and it has to be read with its shape in view."
+  }
+ ]
+}
