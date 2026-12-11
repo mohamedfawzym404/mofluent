@@ -523,7 +523,12 @@ html[dir="rtl"] .ex,
 html[dir="rtl"] .line,
 html[dir="rtl"] .q,
 html[dir="rtl"] .opt,
-html[dir="rtl"] .example{
+html[dir="rtl"] .example,
+html[dir="rtl"] .player-title,
+html[dir="rtl"] .player-sub,
+html[dir="rtl"] .player-row span,
+html[dir="rtl"] #pos,
+html[dir="rtl"] #now{
   unicode-bidi:plaintext;
   text-align:start;
 }
