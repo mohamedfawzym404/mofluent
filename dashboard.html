@@ -76,7 +76,7 @@ MF.ready(function () {
   MF.loadJSON("data/levels.json").then(function (m) {
     var L = m[LVL];
     if (!L) return;
-    TOTAL = { words: L.words, reading: L.reading, listening: L.listening, grammar: L.grammar, tests: L.tests };
+    TOTAL = { words: L.words, reading: L.reading, listening: L.listening, grammar: L.grammar, tests: 1 };
     if (typeof paint === "function") paint();
   }).catch(function () { });
 
@@ -106,6 +106,7 @@ MF.ready(function () {
     var sum = parts.reduce(function (a, p) { return a + Math.min(1, p.v / p.t); }, 0);
     var testsDone = Math.min(1, Object.keys(s.tests).length / TOTAL.tests);
     var pct = Math.round((sum + testsDone) / (parts.length + 1) * 100);
+    if (!isFinite(pct)) pct = 0;
     document.getElementById("bar").style.width = pct + "%";
     document.getElementById("pct-badge").textContent = pct + "%";
     document.getElementById("parts").innerHTML = parts.map(function (p) {
