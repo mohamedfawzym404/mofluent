@@ -353,7 +353,7 @@ textarea{min-height:130px;resize:vertical;line-height:1.7}
   display:grid;gap:14px;position:sticky;top:82px;z-index:30;
 }
 .player-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-.player-title{font-family:var(--font-display);font-weight:700;font-size:.95rem;margin:0}
+.player-title{font-family:var(--font-display);font-weight:700;font-size:.95rem;margin:0;overflow-wrap:anywhere;line-height:1.45}
 .player-sub{font-size:.78rem;color:#A9C4DE}
 .player-controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .play-btn{
