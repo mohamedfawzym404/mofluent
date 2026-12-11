@@ -343,7 +343,10 @@
 
   /* wrap words for click-to-look-up */
   MF.markWords = (sentence) =>
-    MF.escape(sentence).replace(/([A-Za-z][A-Za-z'’-]*)/g, '<span class="word">$1</span>');
+    String(sentence)
+      .split(/([A-Za-z][A-Za-z'’-]*)/)
+      .map((part, i) => (i % 2 ? '<span class="word">' + MF.escape(part) + "</span>" : MF.escape(part)))
+      .join("");
 
   /* ---------------- word popup ---------------- */
   MF.dict = null; // loaded per level
