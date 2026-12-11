@@ -1,0 +1,91 @@
+{
+ "level": "a2",
+ "noteEn": "Correction here is done on your device: it checks spelling against the course dictionary, capital letters, punctuation, sentence length and repeated words. An AI writing corrector is not connected, so we do not pretend to give one.",
+ "noteAr": "التصحيح هنا بيحصل على جهازك: بيتأكد من الإملاء من قاموس الكورس، والحروف الكبيرة، والعلامات، وطول الجمل، وتكرار الكلمات. مصحح كتابة بالذكاء الاصطناعي مش متوصل، فإحنا مش بندّعي إننا بنقدمه.",
+ "tasks": [
+  {
+   "id": "a2-message",
+   "title": "A message that changes a plan",
+   "titleAr": "رسالة تغيّر خطة",
+   "promptEn": "Write a short message to a friend. You were going to meet on Saturday, but you have to work. Say sorry, give the reason, and suggest a new day and time.",
+   "promptAr": "اكتب رسالة قصيرة لصاحبك. كنتوا هتتقابلوا السبت، لكن لازم تشتغل. اعتذر، اقول السبب، واقترح يوم ووقت جديد.",
+   "minWords": 45,
+   "checklistEn": [
+    "Say sorry at the start",
+    "Give a reason with because",
+    "Suggest a new time with going to",
+    "End with a friendly line"
+   ],
+   "checklistAr": [
+    "اعتذر في الأول",
+    "قول السبب بـ because",
+    "اقترح وقت جديد بـ going to",
+    "اقفل بجملة ودودة"
+   ],
+   "model": "Hi Karim, I am really sorry, but I can't meet you on Saturday. My manager asked me to work the morning shift because two people are on holiday. I am going to be free on Sunday afternoon instead. Are you free at four? We can still have tea near the station. Sorry again, and tell me if Sunday is good for you. Ahmed"
+  },
+  {
+   "id": "a2-email-info",
+   "title": "An email asking for information",
+   "titleAr": "إيميل يسأل عن معلومات",
+   "promptEn": "Write an email to a hotel. You want to book a room for two nights. Ask about the price, breakfast and the car park, and say when you are arriving.",
+   "promptAr": "اكتب إيميل لفندق. عايز تحجز أوضة لليلتين. اسأل عن السعر والفطار والجراج، وقول هتوصل إمتى.",
+   "minWords": 55,
+   "checklistEn": [
+    "Start with Dear ...",
+    "Ask three clear questions",
+    "Use some / any correctly",
+    "Finish with a closing line"
+   ],
+   "checklistAr": [
+    "ابدأ بـ Dear ...",
+    "اسأل تلات أسئلة واضحة",
+    "استخدم some / any صح",
+    "اقفل بجملة ختامية"
+   ],
+   "model": "Dear Sir or Madam, I would like to book a double room for two nights, from Friday the nineteenth to Sunday the twenty-first. Could you tell me the price per night, and does it include breakfast? I also need some information about the car park: is there any space for a small car, and is it free? I am going to arrive at about eight in the evening. Thank you for your help. Yours faithfully, Hana Saleh"
+  },
+  {
+   "id": "a2-describe-place",
+   "title": "Describe a place you know well",
+   "titleAr": "وصف مكان تعرفه كويس",
+   "promptEn": "Describe a street, market or square you know well in about 70 words. Use at least two comparisons (bigger than, the busiest) and one so or because.",
+   "promptAr": "وصف شارع أو سوق أو ميدان تعرفه كويس في حوالي ٧٠ كلمة. استخدم مقارنتين على الأقل (bigger than، the busiest) و so أو because مرة.",
+   "minWords": 60,
+   "checklistEn": [
+    "Two comparisons",
+    "One so or because",
+    "Present simple for facts",
+    "A last sentence about why you like it"
+   ],
+   "checklistAr": [
+    "مقارنتين",
+    "so أو because مرة",
+    "المضارع البسيط للحقائق",
+    "جملة أخيرة عن سبب حبك للمكان"
+   ],
+   "model": "The market near my house is the busiest place in our area. It is much bigger than the small shops on the main street, and the fruit is cheaper than in the supermarket. On Fridays it is crowded, so I go early in the morning. The bread stall is my favourite because the bread is still hot at seven o'clock. I like it there, even when it is noisy."
+  },
+  {
+   "id": "a2-short-story",
+   "title": "Tell a short story in the past",
+   "titleAr": "احكي حكاية قصيرة في الماضي",
+   "promptEn": "Write a short story (about 80 words) about a day when something went wrong. Use the past simple, one past continuous sentence with while or when, and one because or so.",
+   "promptAr": "اكتب حكاية قصيرة (حوالي ٨٠ كلمة) عن يوم حصل فيه مشكلة. استخدم الماضي البسيط، وجملة ماضي مستمر بـ while أو when، و because أو so مرة.",
+   "minWords": 70,
+   "checklistEn": [
+    "Past simple for the events",
+    "One while or when sentence",
+    "A clear order: first, then, finally",
+    "A last line about what you learned"
+   ],
+   "checklistAr": [
+    "ماضي بسيط للأحداث",
+    "جملة while أو when",
+    "ترتيب واضح: الأول، بعدين، في الآخر",
+    "جملة أخيرة عن اللي اتعلمته"
+   ],
+   "model": "Last winter I missed my train to Alexandria. I left home early, but while I was waiting for the bus, a taxi stopped and I took it because I was late. Then the taxi got stuck in a traffic jam near the bridge. When I finally arrived at the station, the platform was empty. The train left five minutes before. I bought another ticket for the next train and waited two hours. Now I always leave twenty minutes earlier than necessary."
+  }
+ ]
+}

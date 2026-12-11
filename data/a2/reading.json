@@ -1,0 +1,498 @@
+{
+ "level": "a2",
+ "pieces": [
+  {
+   "id": "the-train-without-us",
+   "title": "The Train That Left Without Us",
+   "summary": "Two friends miss a train because of a small mistake, and learn something about planning a journey.",
+   "minutes": 2,
+   "accent": "en-GB",
+   "words": [
+    "platform",
+    "luggage",
+    "return ticket",
+    "journey",
+    "boarding pass"
+   ],
+   "paragraphs": [
+    "Last Friday my friend Karim and I decided to spend the weekend in Alexandria. We bought a return ticket online, packed one small bag each, and left home at six in the morning. The station was quiet. Only a few people were waiting, and the café near the entrance was still closed.",
+    "Our train was at seven fifteen. We sat on a bench and talked about the sea. At seven five we walked slowly towards platform four. When we arrived, the platform was empty. A man in a uniform looked at our tickets and said, \"This train left five minutes early. It happens sometimes.\" We did not believe him at first, but the board above us showed the same thing.",
+    "We went to the ticket office. A woman listened to our story and smiled. \"You can take the next train at nine,\" she said. \"It is slower, so the journey takes four hours instead of three.\" We paid a small extra charge and waited. Karim bought tea and we watched the station wake up: families with heavy luggage, students with headphones, and a man selling bread from a box.",
+    "We arrived in Alexandria at one o'clock, tired but laughing. We lost two hours and some money, but we learned something useful: arrive at the platform early, because trains do not always wait. This year we travel again in June, and this time we plan to be there twenty minutes before the doors close."
+   ],
+   "questions": [
+    {
+     "q": "Where were the two friends going?",
+     "options": [
+      "To Aswan for the weekend",
+      "To Alexandria for the weekend",
+      "To the sea for a month",
+      "To work in another city"
+     ],
+     "answer": 1,
+     "explain": "The first line says they decided to spend the weekend in Alexandria.",
+     "explainAr": "أول سطر بيقول إنهم قرروا يقضوا الويك إند في الإسكندرية."
+    },
+    {
+     "q": "Why did they miss the train?",
+     "options": [
+      "They bought the wrong ticket",
+      "The train left earlier than the timetable",
+      "They were in the wrong station",
+      "Their luggage was too heavy"
+     ],
+     "answer": 1,
+     "explain": "The man in uniform says the train left five minutes early.",
+     "explainAr": "الراجل اللي بالزي قال إن القطر قام قبل ميعاده بخمس دقايق."
+    },
+    {
+     "q": "How long did the next journey take?",
+     "options": [
+      "Three hours",
+      "Two hours",
+      "Four hours",
+      "Five hours"
+     ],
+     "answer": 2,
+     "explain": "\"It is slower, so the journey takes four hours instead of three.\"",
+     "explainAr": "القطر التاني أبطأ، فالرحلة بتاخد أربع ساعات بدل تلاتة."
+    },
+    {
+     "q": "What did they do while they waited?",
+     "options": [
+      "They slept on a bench",
+      "They went home",
+      "They watched the station and drank tea",
+      "They bought new tickets for another city"
+     ],
+     "answer": 2,
+     "explain": "Karim bought tea and they watched the station wake up.",
+     "explainAr": "كريم اشترى شاي واتفرجوا على المحطة وهي بتصحى."
+    },
+    {
+     "q": "What did they learn from the day?",
+     "options": [
+      "Trains are always late",
+      "To arrive at the platform early",
+      "To travel by bus",
+      "To buy tickets at the station"
+     ],
+     "answer": 1,
+     "explain": "The last paragraph: arrive at the platform early, because trains do not always wait.",
+     "explainAr": "آخر فقرة: اوصل الرصيف بدري، لأن القطر مش دايمًا بيستنى."
+    }
+   ]
+  },
+  {
+   "id": "the-market-in-marrakech",
+   "title": "A Market in Marrakech",
+   "summary": "A visitor compares three shops and learns how to ask for a discount without being rude.",
+   "minutes": 3,
+   "accent": "en-US",
+   "words": [
+    "discount",
+    "try on",
+    "size",
+    "refund",
+    "receipt"
+   ],
+   "paragraphs": [
+    "The market in Marrakech is bigger than any shop I know at home. It has hundreds of small stalls, and every stall sells something different: leather bags, lamps, spices, shoes, tea glasses. The colours are louder than the noise, and the noise is louder than my voice.",
+    "I wanted a leather bag. The first shop was the most expensive: three hundred dirhams, and the man did not smile. The second shop was smaller and friendlier. The owner showed me four bags and said, \"Try them on. Look in the mirror. Take your time.\" The third shop was the cheapest, but the bags were thinner and the zip was broken on two of them.",
+    "I chose a bag from the second shop. It cost two hundred and forty dirhams, which was more than the cheapest but much less than the first. I asked politely: \"Is there a discount if I pay in cash?\" The owner thought for a moment and said, \"Two hundred and twenty, and I will give you a receipt.\" I paid, and he put the bag in a paper bag with a small smile.",
+    "At home, a friend asked me why I did not buy the cheapest one. The answer is simple: in a market, the cheapest price is not always the best price. The bag I chose is stronger, the shop gave me a receipt, and if something goes wrong I can go back and ask for a refund. That is worth twenty dirhams to me."
+   ],
+   "questions": [
+    {
+     "q": "How does the writer describe the market?",
+     "options": [
+      "Quiet and small",
+      "Bigger than any shop at home",
+      "More expensive than a mall",
+      "Empty in the morning"
+     ],
+     "answer": 1,
+     "explain": "\"The market in Marrakech is bigger than any shop I know at home.\"",
+     "explainAr": "الكاتب بيقول إن السوق أكبر من أي محل يعرفه في بلده."
+    },
+    {
+     "q": "Which shop did the writer choose?",
+     "options": [
+      "The first, most expensive one",
+      "The cheapest one",
+      "The second, friendlier one",
+      "A shop outside the market"
+     ],
+     "answer": 2,
+     "explain": "The second shop was friendlier and the writer chose a bag there.",
+     "explainAr": "اختار المحل التاني لأنه كان أرحب وأسعاره معقولة."
+    },
+    {
+     "q": "Why were two bags in the third shop not good?",
+     "options": [
+      "They were the wrong colour",
+      "Their zips were broken",
+      "They were too small",
+      "They had no receipt"
+     ],
+     "answer": 1,
+     "explain": "The third shop was cheapest, but the bags were thinner and the zip was broken on two of them.",
+     "explainAr": "المحل التالت كان أرخص بس الشنط أرفع والسستة كانت مكسورة في اتنين."
+    },
+    {
+     "q": "How much did the writer pay?",
+     "options": [
+      "300 dirhams",
+      "240 dirhams",
+      "220 dirhams",
+      "200 dirhams"
+     ],
+     "answer": 2,
+     "explain": "The owner agreed to 220 dirhams for cash.",
+     "explainAr": "صاحب المحل وافق على ٢٢٠ درهم كاش."
+    },
+    {
+     "q": "Why does the writer think the choice was right?",
+     "options": [
+      "The bag was the cheapest",
+      "The shop was the biggest",
+      "The bag is stronger and there is a receipt for a refund",
+      "The owner gave the bag as a gift"
+     ],
+     "answer": 2,
+     "explain": "Stronger bag, a receipt, and a refund if something goes wrong.",
+     "explainAr": "شنطة أقوى، وإيصال، وإمكانية استرداد لو حصل مشكلة."
+    }
+   ]
+  },
+  {
+   "id": "the-week-i-broke-my-arm",
+   "title": "The Week I Broke My Arm",
+   "summary": "A football accident, a long wait at the hospital, and a lesson about asking for help.",
+   "minutes": 3,
+   "accent": "en-GB",
+   "words": [
+    "appointment",
+    "prescription",
+    "recover",
+    "dizzy",
+    "chemist"
+   ],
+   "paragraphs": [
+    "I was playing football with my cousins when I fell. I was running towards the ball, and my foot hit a stone. I put my hand down to stop the fall, and I heard a sound I did not like. My arm was broken just above the wrist.",
+    "My cousin drove me to the hospital. While we were waiting, my arm was getting bigger and I was feeling dizzy, so a nurse gave me water and an ice pack. We waited for two hours because the hospital was very busy that evening. When the doctor finally saw me, he was kind and quick. He looked at the X-ray and said, \"It is a small break. You will wear a cast for five weeks.\"",
+    "Before we left, he wrote me a prescription for painkillers and told me to make an appointment for the following week. My mother went to the chemist that night because I could not sleep with the pain. The next morning I could not write, could not open a bottle, and could not even put on my shirt without help.",
+    "The five weeks were long. I learned to use my left hand for everything, and my friends carried my books without being asked. I recovered completely, and now I am more careful when I run on a rough field. The strangest part? I miss the cast a little. For five weeks, everybody was kinder to me than usual."
+   ],
+   "questions": [
+    {
+     "q": "How did the writer break his arm?",
+     "options": [
+      "He fell off a bike",
+      "He fell while playing football",
+      "He dropped a heavy box",
+      "He slipped in the bathroom"
+     ],
+     "answer": 1,
+     "explain": "He was playing football with his cousins when he fell.",
+     "explainAr": "كان بيلعب كورة مع ولاد عمه ووقع."
+    },
+    {
+     "q": "Why did they wait two hours at the hospital?",
+     "options": [
+      "The doctor was on holiday",
+      "They arrived too early",
+      "The hospital was very busy",
+      "They had no appointment"
+     ],
+     "answer": 2,
+     "explain": "\"We waited for two hours because the hospital was very busy that evening.\"",
+     "explainAr": "المستشفى كان زحمة جدًا المسا، فاستنوا ساعتين."
+    },
+    {
+     "q": "How long did he wear a cast?",
+     "options": [
+      "Two weeks",
+      "Three weeks",
+      "Five weeks",
+      "Five months"
+     ],
+     "answer": 2,
+     "explain": "\"You will wear a cast for five weeks.\"",
+     "explainAr": "الدكتور قال إنه هيلبس الجبس خمس أسابيع."
+    },
+    {
+     "q": "Who went to the chemist that night?",
+     "options": [
+      "The writer",
+      "His cousin",
+      "His mother",
+      "The nurse"
+     ],
+     "answer": 2,
+     "explain": "\"My mother went to the chemist that night because I could not sleep with the pain.\"",
+     "explainAr": "أمه هي اللي راحت الصيدلية بالليل."
+    },
+    {
+     "q": "How does the writer feel about that time now?",
+     "options": [
+      "Angry about the hospital",
+      "He misses the cast a little because people were kind",
+      "He wants to stop playing football",
+      "He thinks the doctor made a mistake"
+     ],
+     "answer": 1,
+     "explain": "The last lines: he misses the cast a little, because everybody was kinder than usual.",
+     "explainAr": "بيقول إنه بيوحشه الجبس شوية، لأن كل الناس كانت أرحم معاه."
+    }
+   ]
+  },
+  {
+   "id": "my-first-week-at-the-new-job",
+   "title": "My First Week at the New Job",
+   "summary": "A new employee learns the names, the coffee machine and the real rules of an office.",
+   "minutes": 3,
+   "accent": "en-US",
+   "words": [
+    "colleague",
+    "overtime",
+    "apply",
+    "shift",
+    "deadline"
+   ],
+   "paragraphs": [
+    "I applied for eleven jobs before somebody called me back. It was a small company near the river: twelve people, one kitchen, and a coffee machine that only worked if you hit it. On my first morning I arrived twenty minutes early because I was nervous, and I sat in the car park until nine o'clock.",
+    "The first week was mostly names. Samira sits on my left and answers the phone. Youssef, who has worked there for nine years, knows everything and explains it in two sentences. My manager, Nadia, said one thing I still remember: \"Ask me questions in the morning. In the afternoon I belong to the deadlines.\"",
+    "There was one problem: I did not understand the coffee machine, and I was too shy to ask. For three days I drank tea. On Thursday a colleague saw me looking at it and laughed. \"You press this, then wait for the light. Never press it twice.\" I have not made tea since.",
+    "On Friday Nadia asked me to stay a little longer to finish a report. That was my first overtime, and it was only forty minutes. I stayed, finished the report, and walked home along the river. Eleven applications, one phone call, and a week later I had a desk, a colleague who makes me laugh, and a job I like. The lesson is simple: keep applying, and ask about the coffee machine."
+   ],
+   "questions": [
+    {
+     "q": "How many jobs did the writer apply for?",
+     "options": [
+      "Three",
+      "Seven",
+      "Eleven",
+      "Twelve"
+     ],
+     "answer": 2,
+     "explain": "\"I applied for eleven jobs before somebody called me back.\"",
+     "explainAr": "قدّم على ١١ وظيفة قبل ما حد يرد عليه."
+    },
+    {
+     "q": "Why did he arrive twenty minutes early?",
+     "options": [
+      "The bus was early",
+      "He was nervous",
+      "He wanted to meet the manager",
+      "He had an appointment"
+     ],
+     "answer": 1,
+     "explain": "\"I arrived twenty minutes early because I was nervous.\"",
+     "explainAr": "وصل بدري ٢٠ دقيقة لأنه كان متوتر."
+    },
+    {
+     "q": "What does Nadia say about questions?",
+     "options": [
+      "Never ask questions",
+      "Ask in the morning",
+      "Write questions in an email",
+      "Ask only Youssef"
+     ],
+     "answer": 1,
+     "explain": "\"Ask me questions in the morning. In the afternoon I belong to the deadlines.\"",
+     "explainAr": "نادية بتقول اسألها الصبح، بعد الضهر بتبقى مشغولة بالمواعيد."
+    },
+    {
+     "q": "What did he drink for three days?",
+     "options": [
+      "Coffee",
+      "Water",
+      "Tea",
+      "Juice"
+     ],
+     "answer": 2,
+     "explain": "He did not understand the coffee machine, so he drank tea.",
+     "explainAr": "مافهمش ماكينة القهوة، فشرب شاي تلات أيام."
+    },
+    {
+     "q": "What was his first overtime?",
+     "options": [
+      "Four hours on Friday",
+      "Forty minutes to finish a report",
+      "A whole weekend",
+      "One hour on Thursday"
+     ],
+     "answer": 1,
+     "explain": "\"That was my first overtime, and it was only forty minutes.\"",
+     "explainAr": "أول أوفر تايم كان ٤٠ دقيقة بس عشان يخلص تقرير."
+    }
+   ]
+  },
+  {
+   "id": "the-flat-on-the-fourth-floor",
+   "title": "The Flat on the Fourth Floor",
+   "summary": "A young couple compares two flats and discovers what a landlord will not tell you.",
+   "minutes": 2,
+   "accent": "en-GB",
+   "words": [
+    "landlord",
+    "furniture",
+    "move in",
+    "rent",
+    "upstairs",
+    "bill"
+   ],
+   "paragraphs": [
+    "My wife and I looked at six flats in one week. The first was beautiful and expensive. The second was cheap and dark. The third, on the fourth floor of an old building, was neither beautiful nor cheap, but it had a balcony and a lot of light, and we both stopped talking when we walked in.",
+    "The landlord was a quiet man with a notebook. He told us the rent, the deposit, and the day we could move in. He did not tell us about the stairs. There is no lift in the building, and we carried everything up four floors: books, plates, a small sofa, and forty boxes. It took two days and three friends.",
+    "He also did not tell us about the water. In summer, the water in the building is weak in the evening, so we shower in the morning. And he did not tell us about the neighbours upstairs, who play music on Friday nights. We hear every song, but they always stop at midnight.",
+    "After three months we still like the flat. The furniture is old but strong, the balcony is perfect for tea, and the bills are lower than in our old place. Next time we will ask more questions before we sign: about the stairs, the water, and the neighbours. But we would choose this flat again."
+   ],
+   "questions": [
+    {
+     "q": "Why did they choose the third flat?",
+     "options": [
+      "It was the cheapest",
+      "It was the most beautiful",
+      "It had a balcony and a lot of light",
+      "It had a lift"
+     ],
+     "answer": 2,
+     "explain": "It was neither beautiful nor cheap, but it had a balcony and a lot of light.",
+     "explainAr": "ماكانش أجمل ولا أرخص، بس كان فيه بلكونة ونور كتير."
+    },
+    {
+     "q": "What did the landlord not tell them about?",
+     "options": [
+      "The rent",
+      "The deposit",
+      "The stairs",
+      "The move-in date"
+     ],
+     "answer": 2,
+     "explain": "\"He did not tell us about the stairs. There is no lift in the building.\"",
+     "explainAr": "مقلهمش إن مفيش أسانسير وإنهم هيلعبوا الشنط أربع أدوار."
+    },
+    {
+     "q": "What happens to the water in summer?",
+     "options": [
+      "It is cold all day",
+      "It is weak in the evening",
+      "It stops completely",
+      "It is hotter than usual"
+     ],
+     "answer": 1,
+     "explain": "\"In summer, the water in the building is weak in the evening, so we shower in the morning.\"",
+     "explainAr": "في الصيف المية بتضعف بالليل، فبيستحموا الصبح."
+    },
+    {
+     "q": "What do the neighbours upstairs do?",
+     "options": [
+      "They cook late",
+      "They play music on Friday nights",
+      "They have a dog",
+      "They repair furniture"
+     ],
+     "answer": 1,
+     "explain": "They play music on Friday nights and stop at midnight.",
+     "explainAr": "بيشغلوا مزيكا ليالي الجمعة وبيقفو عند نص الليل."
+    },
+    {
+     "q": "What will they do differently next time?",
+     "options": [
+      "Pay more rent",
+      "Ask more questions before signing",
+      "Choose a new building",
+      "Buy new furniture"
+     ],
+     "answer": 1,
+     "explain": "\"Next time we will ask more questions before we sign.\"",
+     "explainAr": "المرة الجاية هيسألوا أسئلة أكتر قبل ما يوقّعوا."
+    }
+   ]
+  },
+  {
+   "id": "the-storm-that-closed-the-road",
+   "title": "The Storm That Closed the Road",
+   "summary": "A driver, a closed road and a night in a small hotel teach a lesson about the weather forecast.",
+   "minutes": 3,
+   "accent": "en-US",
+   "words": [
+    "forecast",
+    "storm",
+    "temperature",
+    "humid",
+    "flood"
+   ],
+   "paragraphs": [
+    "I was driving home from a work meeting when the sky turned grey. The forecast that morning said light rain, so I was not worried. Twenty minutes later, the rain was so heavy that I could only see two cars in front of me. The temperature dropped quickly, and the road became a river.",
+    "Then the police closed the road. A small flood was covering the bridge, and a tree had fallen across the other way. A policeman knocked on my window and said, \"You cannot pass tonight. There is a hotel two kilometres back. Many people are going there.\"",
+    "The hotel was old, warm, and almost full. The woman at the desk gave me the last room and a towel for my wet coat. In the restaurant, eight strangers sat around one table and talked about the storm: a teacher, two students, a driver with a broken phone, and a family with a baby who slept through everything.",
+    "In the morning the sky was blue and the road was open again. I paid for the room and drove home slowly, past broken branches and a field that looked like a lake. Now I check the forecast twice before a long drive, and I always keep a jacket and a bottle of water in the car. A small storm can change a whole night."
+   ],
+   "questions": [
+    {
+     "q": "What did the morning forecast say?",
+     "options": [
+      "A heavy storm",
+      "Light rain",
+      "Snow",
+      "Very hot weather"
+     ],
+     "answer": 1,
+     "explain": "\"The forecast that morning said light rain, so I was not worried.\"",
+     "explainAr": "توقعات الصبح قالت مطر خفيف، فماقلقش."
+    },
+    {
+     "q": "Why did the police close the road?",
+     "options": [
+      "There was an accident",
+      "A flood covered the bridge and a tree fell",
+      "There was a football match",
+      "The road was being repaired"
+     ],
+     "answer": 1,
+     "explain": "A small flood was covering the bridge and a tree had fallen.",
+     "explainAr": "غرقان صغير كان مغطي الكوبري وشجرة واقعة في الطريق التاني."
+    },
+    {
+     "q": "Where did he spend the night?",
+     "options": [
+      "In his car",
+      "At a friend's house",
+      "In a small hotel",
+      "At the police station"
+     ],
+     "answer": 2,
+     "explain": "He went to the hotel two kilometres back.",
+     "explainAr": "راح الفندق اللي على بعد كيلومترين ورا."
+    },
+    {
+     "q": "What was the restaurant like that night?",
+     "options": [
+      "Empty and quiet",
+      "Full of strangers talking about the storm",
+      "Closed because of the weather",
+      "Loud with music"
+     ],
+     "answer": 1,
+     "explain": "Eight strangers sat around one table and talked about the storm.",
+     "explainAr": "تمانية غرب كانوا قاعدين على طربيزة واحدة وبيتكلموا عن العاصفة."
+    },
+    {
+     "q": "What does he do now before a long drive?",
+     "options": [
+      "He drives faster",
+      "He checks the forecast twice and keeps water and a jacket",
+      "He never drives at night",
+      "He takes the train"
+     ],
+     "answer": 1,
+     "explain": "The last paragraph: he checks the forecast twice and keeps a jacket and water in the car.",
+     "explainAr": "بقى يشيك على التوقعات مرتين ويسيب جاكيت ومية في العربية."
+    }
+   ]
+  }
+ ]
+}

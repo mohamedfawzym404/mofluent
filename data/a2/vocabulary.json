@@ -1,0 +1,537 @@
+{
+ "level": "a2",
+ "topics": [
+  {
+   "id": "travel",
+   "en": "Travel & Tickets",
+   "ar": "السفر والتذاكر"
+  },
+  {
+   "id": "shopping",
+   "en": "Shopping & Money Back",
+   "ar": "التسوق والاسترجاع"
+  },
+  {
+   "id": "health",
+   "en": "Health & the Doctor",
+   "ar": "الصحة والدكتور"
+  },
+  {
+   "id": "work",
+   "en": "Work & Interviews",
+   "ar": "الشغل والمقابلات"
+  },
+  {
+   "id": "home",
+   "en": "Home & Renting",
+   "ar": "البيت والإيجار"
+  },
+  {
+   "id": "weather",
+   "en": "Weather & Seasons",
+   "ar": "الجو والفصول"
+  },
+  {
+   "id": "city",
+   "en": "City & Getting Around",
+   "ar": "المدينة والتنقل"
+  },
+  {
+   "id": "food-out",
+   "en": "Eating Out",
+   "ar": "الأكل برة"
+  },
+  {
+   "id": "technology",
+   "en": "Phones & Devices",
+   "ar": "الموبايل والأجهزة"
+  },
+  {
+   "id": "feelings",
+   "en": "Feelings & Reactions",
+   "ar": "المشاعر وردود الفعل"
+  }
+ ],
+ "words": [
+  {
+   "word": "platform",
+   "type": "noun",
+   "ar": "رصيف القطر",
+   "topic": "travel",
+   "example": "The train to Aswan leaves from platform four.",
+   "exampleAr": "القطر المتجه لأسوان بيقوم من رصيف أربعة."
+  },
+  {
+   "word": "luggage",
+   "type": "noun",
+   "ar": "الشنط والأمتعة",
+   "topic": "travel",
+   "example": "My luggage was too heavy, so I paid extra.",
+   "exampleAr": "شنطي كانت تقيلة أوي، فدفعت زيادة."
+  },
+  {
+   "word": "abroad",
+   "type": "adverb",
+   "ar": "برة البلد",
+   "topic": "travel",
+   "example": "He worked abroad for two years in Dubai.",
+   "exampleAr": "اشتغل برة البلد سنتين في دبي."
+  },
+  {
+   "word": "journey",
+   "type": "noun",
+   "ar": "الرحلة (المشوار)",
+   "topic": "travel",
+   "example": "The journey to Alexandria takes about three hours.",
+   "exampleAr": "الرحلة للإسكندرية بتاخد حوالي تلات ساعات."
+  },
+  {
+   "word": "return ticket",
+   "type": "noun",
+   "ar": "تذكرة رايح جاي",
+   "topic": "travel",
+   "example": "A return ticket is cheaper than two single tickets.",
+   "exampleAr": "تذكرة رايح جاي أرخص من تذكرتين منفصلين."
+  },
+  {
+   "word": "boarding pass",
+   "type": "noun",
+   "ar": "بطاقة الصعود للطيارة",
+   "topic": "travel",
+   "example": "Show your boarding pass at the gate.",
+   "exampleAr": "ورّي بطاقة الصعود عند البوابة."
+  },
+  {
+   "word": "receipt",
+   "type": "noun",
+   "ar": "إيصال الشراء",
+   "topic": "shopping",
+   "example": "Keep the receipt in case you want to change it.",
+   "exampleAr": "احتفظ بالإيصال في حالة إنك عايز تبدّله."
+  },
+  {
+   "word": "discount",
+   "type": "noun",
+   "ar": "خصم",
+   "topic": "shopping",
+   "example": "There is a twenty percent discount on shoes this week.",
+   "exampleAr": "في خصم ٢٠٪ على الجزم الأسبوع ده."
+  },
+  {
+   "word": "try on",
+   "type": "phrasal verb",
+   "ar": "يقيس (هدوم)",
+   "topic": "shopping",
+   "example": "Can I try on this jacket, please?",
+   "exampleAr": "ممكن أقيس الجاكيت ده، لو سمحت؟"
+  },
+  {
+   "word": "size",
+   "type": "noun",
+   "ar": "المقاس",
+   "topic": "shopping",
+   "example": "Do you have this shirt in a larger size?",
+   "exampleAr": "عندك القميص ده مقاس أكبر؟"
+  },
+  {
+   "word": "queue",
+   "type": "noun",
+   "ar": "طابور",
+   "topic": "shopping",
+   "example": "The queue at the checkout was very long.",
+   "exampleAr": "الطابور عند الكاشير كان طويل جدًا."
+  },
+  {
+   "word": "refund",
+   "type": "noun",
+   "ar": "استرداد الفلوس",
+   "topic": "shopping",
+   "example": "I asked for a refund because the phone did not work.",
+   "exampleAr": "طلبت استرداد الفلوس لأن الموبايل ماكانش شغال."
+  },
+  {
+   "word": "appointment",
+   "type": "noun",
+   "ar": "ميعاد (عند دكتور)",
+   "topic": "health",
+   "example": "I have an appointment with the dentist at four.",
+   "exampleAr": "عندي ميعاد عند دكتور الأسنان الساعة أربعة."
+  },
+  {
+   "word": "prescription",
+   "type": "noun",
+   "ar": "روشتة",
+   "topic": "health",
+   "example": "The doctor wrote me a prescription for antibiotics.",
+   "exampleAr": "الدكتور كتبلي روشتة مضاد حيوي."
+  },
+  {
+   "word": "sore throat",
+   "type": "noun",
+   "ar": "التهاب في الزور",
+   "topic": "health",
+   "example": "I have a sore throat and a slight fever.",
+   "exampleAr": "عندي التهاب في الزور وسخونية خفيفة."
+  },
+  {
+   "word": "recover",
+   "type": "verb",
+   "ar": "يتعافى",
+   "topic": "health",
+   "example": "It took her a week to recover from the flu.",
+   "exampleAr": "خدت أسبوع تتعافى من الأنفلونزا."
+  },
+  {
+   "word": "dizzy",
+   "type": "adjective",
+   "ar": "دايخ / حاسس بدوخة",
+   "topic": "health",
+   "example": "I felt dizzy when I stood up quickly.",
+   "exampleAr": "حسيت بدوخة لما قومت بسرعة."
+  },
+  {
+   "word": "chemist",
+   "type": "noun",
+   "ar": "صيدلية (في بريطانيا)",
+   "topic": "health",
+   "example": "The chemist on our street stays open until ten.",
+   "exampleAr": "الصيدلية اللي في شارعنا فاضلة فاتحة لحد عشرة."
+  },
+  {
+   "word": "colleague",
+   "type": "noun",
+   "ar": "زميل شغل",
+   "topic": "work",
+   "example": "A colleague helped me finish the report.",
+   "exampleAr": "زميل ساعدني أخلص التقرير."
+  },
+  {
+   "word": "overtime",
+   "type": "noun",
+   "ar": "ساعات إضافية",
+   "topic": "work",
+   "example": "She worked overtime three days last week.",
+   "exampleAr": "اشتغلت ساعات إضافية تلات أيام الأسبوع اللي فات."
+  },
+  {
+   "word": "apply",
+   "type": "verb",
+   "ar": "يتقدّم (لوظيفة)",
+   "topic": "work",
+   "example": "I applied for a job at a hotel near the beach.",
+   "exampleAr": "قدّمت على شغل في فندق قريب من البحر."
+  },
+  {
+   "word": "shift",
+   "type": "noun",
+   "ar": "وردية / نوبة عمل",
+   "topic": "work",
+   "example": "I am on the night shift this week.",
+   "exampleAr": "أنا في الوردية الليلية الأسبوع ده."
+  },
+  {
+   "word": "deadline",
+   "type": "noun",
+   "ar": "آخر ميعاد تسليم",
+   "topic": "work",
+   "example": "The deadline for the project is next Friday.",
+   "exampleAr": "آخر ميعاد لتسليم المشروع الجمعة الجاية."
+  },
+  {
+   "word": "interview",
+   "type": "noun",
+   "ar": "مقابلة عمل",
+   "topic": "work",
+   "example": "My interview is at ten o'clock on Monday.",
+   "exampleAr": "مقابلتي الساعة عشرة يوم الاتنين."
+  },
+  {
+   "word": "landlord",
+   "type": "noun",
+   "ar": "صاحب العقار",
+   "topic": "home",
+   "example": "The landlord fixed the water heater on Saturday.",
+   "exampleAr": "صاحب العقار صلّح السخان السبت."
+  },
+  {
+   "word": "furniture",
+   "type": "noun",
+   "ar": "أثاث",
+   "topic": "home",
+   "example": "We bought new furniture for the living room.",
+   "exampleAr": "اشترينا أثاث جديد للصالون."
+  },
+  {
+   "word": "move in",
+   "type": "phrasal verb",
+   "ar": "ينتقل للسكن",
+   "topic": "home",
+   "example": "We moved in on the first of March.",
+   "exampleAr": "انتقلنا للسكن أول مارس."
+  },
+  {
+   "word": "rent",
+   "type": "noun",
+   "ar": "إيجار",
+   "topic": "home",
+   "example": "The rent is eight thousand pounds a month.",
+   "exampleAr": "الإيجار تمنت آلاف جنيه في الشهر."
+  },
+  {
+   "word": "upstairs",
+   "type": "adverb",
+   "ar": "الدور العلوي",
+   "topic": "home",
+   "example": "The bedrooms are upstairs, next to the bathroom.",
+   "exampleAr": "غرف النوم فوق، جنب الحمام."
+  },
+  {
+   "word": "bill",
+   "type": "noun",
+   "ar": "فاتورة",
+   "topic": "home",
+   "example": "The electricity bill arrived this morning.",
+   "exampleAr": "فاتورة الكهربا وصلت النهاردة الصبح."
+  },
+  {
+   "word": "forecast",
+   "type": "noun",
+   "ar": "توقعات الجو",
+   "topic": "weather",
+   "example": "The forecast says it will rain on Thursday.",
+   "exampleAr": "توقعات الجو بتقول هتمطر الخميس."
+  },
+  {
+   "word": "storm",
+   "type": "noun",
+   "ar": "عاصفة",
+   "topic": "weather",
+   "example": "The storm closed the road for two hours.",
+   "exampleAr": "العاصفة قفلت الطريق لمدة ساعتين."
+  },
+  {
+   "word": "temperature",
+   "type": "noun",
+   "ar": "درجة الحرارة",
+   "topic": "weather",
+   "example": "The temperature reached forty degrees yesterday.",
+   "exampleAr": "درجة الحرارة وصلت ٤٠ أمس."
+  },
+  {
+   "word": "humid",
+   "type": "adjective",
+   "ar": "رطب (جو)",
+   "topic": "weather",
+   "example": "It is very humid in August, so I sleep with the fan on.",
+   "exampleAr": "الجو رطب جدًا في أغسطس، فبنام والمراوح شغالة."
+  },
+  {
+   "word": "freeze",
+   "type": "verb",
+   "ar": "يتجمد",
+   "topic": "weather",
+   "example": "Water freezes at zero degrees.",
+   "exampleAr": "المية بتتجمد عند صفر درجة."
+  },
+  {
+   "word": "flood",
+   "type": "noun",
+   "ar": "فيضان / غرقان",
+   "topic": "weather",
+   "example": "The heavy rain caused a flood in the main street.",
+   "exampleAr": "المطر الغزير عمل غرقان في الشارع الرئيسي."
+  },
+  {
+   "word": "traffic jam",
+   "type": "noun",
+   "ar": "زحمة مرور",
+   "topic": "city",
+   "example": "We were late because of a traffic jam near the bridge.",
+   "exampleAr": "اتأخرنا بسبب زحمة مرور عند الكوبري."
+  },
+  {
+   "word": "crowded",
+   "type": "adjective",
+   "ar": "مزدحم",
+   "topic": "city",
+   "example": "The market is crowded on Friday evenings.",
+   "exampleAr": "السوق بيكون مزدحم مساء الجمعة."
+  },
+  {
+   "word": "pavement",
+   "type": "noun",
+   "ar": "رصيف المشاة",
+   "topic": "city",
+   "example": "Walk on the pavement, not in the road.",
+   "exampleAr": "امشي على الرصيف، مش في الطريق."
+  },
+  {
+   "word": "suburb",
+   "type": "noun",
+   "ar": "ضواحي",
+   "topic": "city",
+   "example": "They live in a quiet suburb outside the city.",
+   "exampleAr": "ساكنين في ضاحية هادية برة المدينة."
+  },
+  {
+   "word": "crossroads",
+   "type": "noun",
+   "ar": "تقاطع طرق",
+   "topic": "city",
+   "example": "Turn left at the crossroads after the school.",
+   "exampleAr": "خد شمال عند التقاطع اللي بعد المدرسة."
+  },
+  {
+   "word": "car park",
+   "type": "noun",
+   "ar": "جراج / موقف سيارات",
+   "topic": "city",
+   "example": "The car park behind the mall is free on Sundays.",
+   "exampleAr": "الموقف اللي ورا المول مجاني يوم الحد."
+  },
+  {
+   "word": "menu",
+   "type": "noun",
+   "ar": "قائمة الأكل",
+   "topic": "food-out",
+   "example": "Could we see the menu, please?",
+   "exampleAr": "ممكن نشوف المنيو، لو سمحت؟"
+  },
+  {
+   "word": "order",
+   "type": "verb",
+   "ar": "يطلب أكل",
+   "topic": "food-out",
+   "example": "We ordered grilled chicken and rice.",
+   "exampleAr": "طلبنا فراخ مشوية ورز."
+  },
+  {
+   "word": "tip",
+   "type": "noun",
+   "ar": "بقشيش",
+   "topic": "food-out",
+   "example": "We left a tip because the service was excellent.",
+   "exampleAr": "سبنا بقشيش لأن الخدمة كانت ممتازة."
+  },
+  {
+   "word": "spicy",
+   "type": "adjective",
+   "ar": "حرّاق",
+   "topic": "food-out",
+   "example": "This soup is too spicy for me.",
+   "exampleAr": "الشوربة دي حرّاقة أوي عليّا."
+  },
+  {
+   "word": "vegetarian",
+   "type": "adjective",
+   "ar": "نباتي",
+   "topic": "food-out",
+   "example": "My sister is vegetarian, so she ordered the pasta.",
+   "exampleAr": "أختي نباتية، فطلبت المكرونة."
+  },
+  {
+   "word": "waiter",
+   "type": "noun",
+   "ar": "ويتر / جرسون",
+   "topic": "food-out",
+   "example": "The waiter brought us two glasses of water.",
+   "exampleAr": "الويتر جابلنا كوبايتين مية."
+  },
+  {
+   "word": "battery",
+   "type": "noun",
+   "ar": "بطارية",
+   "topic": "technology",
+   "example": "The battery lasts about two days if I do not play games.",
+   "exampleAr": "البطارية بتعيش حوالي يومين لو مبلعبتش ألعاب."
+  },
+  {
+   "word": "download",
+   "type": "verb",
+   "ar": "ينزّل (ملف)",
+   "topic": "technology",
+   "example": "I downloaded the app to practise English on the bus.",
+   "exampleAr": "نزّلت التطبيق عشان أتمرن على الإنجليزي في الأتوبيس."
+  },
+  {
+   "word": "update",
+   "type": "verb",
+   "ar": "يحدّث",
+   "topic": "technology",
+   "example": "My phone updated itself during the night.",
+   "exampleAr": "الموبايل حدّث نفسه بالليل."
+  },
+  {
+   "word": "charger",
+   "type": "noun",
+   "ar": "شاحن",
+   "topic": "technology",
+   "example": "I left my charger at the office again.",
+   "exampleAr": "سيبت الشاحن في المكتب تاني."
+  },
+  {
+   "word": "wifi",
+   "type": "noun",
+   "ar": "واي فاي",
+   "topic": "technology",
+   "example": "The wifi in the café is faster than mine at home.",
+   "exampleAr": "الواي فاي في الكافيه أسرع من اللي في بيتي."
+  },
+  {
+   "word": "keyboard",
+   "type": "noun",
+   "ar": "كيبورد / لوحة مفاتيح",
+   "topic": "technology",
+   "example": "Some keys on my keyboard stopped working.",
+   "exampleAr": "بعض أزرار الكيبورد بتاعي وقفت عن الشغل."
+  },
+  {
+   "word": "proud",
+   "type": "adjective",
+   "ar": "فخور",
+   "topic": "feelings",
+   "example": "My parents were proud of my exam result.",
+   "exampleAr": "أهلي كانوا فخورين بنتيجة امتحاني."
+  },
+  {
+   "word": "nervous",
+   "type": "adjective",
+   "ar": "متوتر",
+   "topic": "feelings",
+   "example": "I always feel nervous before an interview.",
+   "exampleAr": "بحس إني متوتر دايمًا قبل أي مقابلة."
+  },
+  {
+   "word": "disappointed",
+   "type": "adjective",
+   "ar": "محبط / مخيبة أمله",
+   "topic": "feelings",
+   "example": "She was disappointed with the film.",
+   "exampleAr": "الفيلم خيّب أملها."
+  },
+  {
+   "word": "relieved",
+   "type": "adjective",
+   "ar": "مرتاح (بعد قلق)",
+   "topic": "feelings",
+   "example": "I was relieved when the results finally arrived.",
+   "exampleAr": "ارتاحت نفسي لما النتايج وصلت أخيرًا."
+  },
+  {
+   "word": "bored",
+   "type": "adjective",
+   "ar": "زهقان",
+   "topic": "feelings",
+   "example": "The children were bored during the long drive.",
+   "exampleAr": "العيال زهقوا في المشوار الطويل."
+  },
+  {
+   "word": "confident",
+   "type": "adjective",
+   "ar": "واثق",
+   "topic": "feelings",
+   "example": "He is confident about the test on Monday.",
+   "exampleAr": "هو واثق في اختبار الاتنين."
+  }
+ ]
+}

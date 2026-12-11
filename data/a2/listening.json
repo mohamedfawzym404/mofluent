@@ -1,0 +1,485 @@
+{
+ "level": "a2",
+ "tracks": [
+  {
+   "id": "changing-a-booking",
+   "title": "Changing a Booking",
+   "setting": "A guest calls a small hotel to move her reservation",
+   "accent": "en-GB",
+   "minutes": 2,
+   "lines": [
+    {
+     "s": "Reception",
+     "t": "Good morning, Hotel Nour. How can I help you?"
+    },
+    {
+     "s": "Guest",
+     "t": "Hello. I have a booking for this Friday, but I need to change it."
+    },
+    {
+     "s": "Reception",
+     "t": "Of course. Can I have your name, please?"
+    },
+    {
+     "s": "Guest",
+     "t": "It is under Hana Saleh, two nights, a double room."
+    },
+    {
+     "s": "Reception",
+     "t": "Thank you. I can see it here. Which dates would you like instead?"
+    },
+    {
+     "s": "Guest",
+     "t": "The following weekend, Friday the nineteenth and Saturday the twentieth."
+    },
+    {
+     "s": "Reception",
+     "t": "One moment. Yes, we have a room. It is ten pounds more per night because it is a holiday weekend."
+    },
+    {
+     "s": "Guest",
+     "t": "That is fine. Does the price include breakfast?"
+    },
+    {
+     "s": "Reception",
+     "t": "It does. Breakfast is from seven to ten in the restaurant."
+    },
+    {
+     "s": "Guest",
+     "t": "Perfect. And is there a car park?"
+    },
+    {
+     "s": "Reception",
+     "t": "There is, but it is small. I will reserve a space for you."
+    },
+    {
+     "s": "Guest",
+     "t": "Thank you very much. See you on the nineteenth."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the guest want to do?",
+     "options": [
+      "Cancel her booking",
+      "Change the dates of her booking",
+      "Book a second room",
+      "Ask for a refund"
+     ],
+     "answer": 1,
+     "explain": "She says she has a booking for Friday but needs to change it.",
+     "explainAr": "بتقول عندها حجز يوم الجمعة وعايزة تغيّره."
+    },
+    {
+     "q": "How long was the original booking?",
+     "options": [
+      "One night",
+      "Two nights",
+      "Three nights",
+      "One week"
+     ],
+     "answer": 1,
+     "explain": "\"Two nights, a double room.\"",
+     "explainAr": "ليلتين في أوضة دبل."
+    },
+    {
+     "q": "Why is the new booking more expensive?",
+     "options": [
+      "It is a bigger room",
+      "It is a holiday weekend",
+      "Breakfast is extra",
+      "Parking is included"
+     ],
+     "answer": 1,
+     "explain": "\"Ten pounds more per night because it is a holiday weekend.\"",
+     "explainAr": "أغلى بعشرة جنيه في الليلة لأنه ويك إند إجازة."
+    },
+    {
+     "q": "What time does breakfast finish?",
+     "options": [
+      "Nine",
+      "Ten",
+      "Eleven",
+      "Seven"
+     ],
+     "answer": 1,
+     "explain": "\"Breakfast is from seven to ten.\"",
+     "explainAr": "الفطار من سبعة لعشرة."
+    },
+    {
+     "q": "What does the receptionist offer to do about the car park?",
+     "options": [
+      "Nothing",
+      "Reserve a space",
+      "Give a discount",
+      "Send a map"
+     ],
+     "answer": 1,
+     "explain": "\"I will reserve a space for you.\"",
+     "explainAr": "قالت إنها هتحجزله مكان في الجراج."
+    }
+   ]
+  },
+  {
+   "id": "at-the-pharmacy",
+   "title": "At the Pharmacy",
+   "setting": "Buying medicine for a bad cough without a prescription",
+   "accent": "en-US",
+   "minutes": 2,
+   "lines": [
+    {
+     "s": "Pharmacist",
+     "t": "Good afternoon. Can I help you?"
+    },
+    {
+     "s": "Customer",
+     "t": "Yes, please. I have had a bad cough for four days."
+    },
+    {
+     "s": "Pharmacist",
+     "t": "Do you have a fever or a sore throat?"
+    },
+    {
+     "s": "Customer",
+     "t": "No fever. My throat hurts a little in the morning."
+    },
+    {
+     "s": "Pharmacist",
+     "t": "Are you taking any other medicine?"
+    },
+    {
+     "s": "Customer",
+     "t": "Just vitamins. Nothing else."
+    },
+    {
+     "s": "Pharmacist",
+     "t": "Then I can give you this syrup. Take one spoon three times a day, after food."
+    },
+    {
+     "s": "Customer",
+     "t": "Is it safe to drive after I take it?"
+    },
+    {
+     "s": "Pharmacist",
+     "t": "Yes, this one does not make you sleepy. But if the cough is still bad in a week, see a doctor."
+    },
+    {
+     "s": "Customer",
+     "t": "How much is it?"
+    },
+    {
+     "s": "Pharmacist",
+     "t": "It is nine dollars, and here is your receipt."
+    },
+    {
+     "s": "Customer",
+     "t": "Thank you. Do you have anything for a headache too?"
+    },
+    {
+     "s": "Pharmacist",
+     "t": "This small box is fine, and you can take it with the syrup."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the customer's main problem?",
+     "options": [
+      "A headache",
+      "A bad cough",
+      "A broken arm",
+      "A stomach ache"
+     ],
+     "answer": 1,
+     "explain": "\"I have had a bad cough for four days.\"",
+     "explainAr": "عنده كحة شديدة بقالها أربع أيام."
+    },
+    {
+     "q": "How long has he had it?",
+     "options": [
+      "Two days",
+      "Four days",
+      "A week",
+      "A month"
+     ],
+     "answer": 1,
+     "explain": "\"For four days.\"",
+     "explainAr": "أربع أيام."
+    },
+    {
+     "q": "How often should he take the syrup?",
+     "options": [
+      "Once a day",
+      "Twice a day",
+      "Three times a day",
+      "Every hour"
+     ],
+     "answer": 2,
+     "explain": "\"One spoon three times a day, after food.\"",
+     "explainAr": "معلقة تلات مرات في اليوم بعد الأكل."
+    },
+    {
+     "q": "What should he do if the cough continues?",
+     "options": [
+      "Take more syrup",
+      "See a doctor",
+      "Stop eating",
+      "Come back for vitamins"
+     ],
+     "answer": 1,
+     "explain": "\"If the cough is still bad in a week, see a doctor.\"",
+     "explainAr": "لو الكحة فضلت وحشة بعد أسبوع، يروح لدكتور."
+    },
+    {
+     "q": "Can he drive after taking the medicine?",
+     "options": [
+      "No, it makes him sleepy",
+      "Yes, it does not make him sleepy",
+      "Only at night",
+      "Only after food"
+     ],
+     "answer": 1,
+     "explain": "\"This one does not make you sleepy.\"",
+     "explainAr": "الدوا ده مبيجيبش نعاس."
+    }
+   ]
+  },
+  {
+   "id": "asking-the-way",
+   "title": "Asking the Way to the Station",
+   "setting": "A visitor asks a stranger for directions in a city centre",
+   "accent": "en-GB",
+   "minutes": 2,
+   "lines": [
+    {
+     "s": "Visitor",
+     "t": "Excuse me, sorry to stop you. Is the station near here?"
+    },
+    {
+     "s": "Local",
+     "t": "It is about ten minutes on foot. Are you going to the main station or the small one?"
+    },
+    {
+     "s": "Visitor",
+     "t": "The main one. I am catching a train to Manchester at five."
+    },
+    {
+     "s": "Local",
+     "t": "Then go straight along this street until the crossroads, and turn right."
+    },
+    {
+     "s": "Visitor",
+     "t": "Straight, then right at the crossroads. Is there a sign?"
+    },
+    {
+     "s": "Local",
+     "t": "There is a big blue sign after the bank. You cannot miss it."
+    },
+    {
+     "s": "Visitor",
+     "t": "And after the crossroads?"
+    },
+    {
+     "s": "Local",
+     "t": "You will see a car park on your left. The station entrance is behind it."
+    },
+    {
+     "s": "Visitor",
+     "t": "Is it faster by bus?"
+    },
+    {
+     "s": "Local",
+     "t": "At this time of day, no. The traffic is terrible. Walk, it is quicker."
+    },
+    {
+     "s": "Visitor",
+     "t": "Thank you so much. You have saved me."
+    },
+    {
+     "s": "Local",
+     "t": "No problem. Have a good journey."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which station does the visitor want?",
+     "options": [
+      "The small one",
+      "The main one",
+      "The bus station",
+      "The airport"
+     ],
+     "answer": 1,
+     "explain": "\"The main one. I am catching a train to Manchester at five.\"",
+     "explainAr": "عايز المحطة الرئيسية عشان قطره لمانشستر."
+    },
+    {
+     "q": "How long does the walk take?",
+     "options": [
+      "Two minutes",
+      "Five minutes",
+      "About ten minutes",
+      "Twenty minutes"
+     ],
+     "answer": 2,
+     "explain": "\"It is about ten minutes on foot.\"",
+     "explainAr": "المشوار حوالي عشر دقايق على الرجل."
+    },
+    {
+     "q": "Where should the visitor turn?",
+     "options": [
+      "Left at the bank",
+      "Right at the crossroads",
+      "Left after the car park",
+      "Right at the station"
+     ],
+     "answer": 1,
+     "explain": "\"Go straight until the crossroads, and turn right.\"",
+     "explainAr": "يمشي عدل لحد التقاطع وبعدين يخد يمين."
+    },
+    {
+     "q": "What is behind the car park?",
+     "options": [
+      "A bank",
+      "The station entrance",
+      "A blue sign",
+      "A bus stop"
+     ],
+     "answer": 1,
+     "explain": "\"The station entrance is behind it.\"",
+     "explainAr": "مدخل المحطة ورا الجراج."
+    },
+    {
+     "q": "Why does the local say not to take the bus?",
+     "options": [
+      "It is expensive",
+      "The traffic is terrible",
+      "Buses stop at four",
+      "There is no bus"
+     ],
+     "answer": 1,
+     "explain": "\"At this time of day, no. The traffic is terrible.\"",
+     "explainAr": "الزحمة وحشة في الوقت ده، فالمشي أسرع."
+    }
+   ]
+  },
+  {
+   "id": "the-interview",
+   "title": "The Job Interview",
+   "setting": "A short interview for a job in a bookshop",
+   "accent": "en-US",
+   "minutes": 2,
+   "lines": [
+    {
+     "s": "Manager",
+     "t": "Come in, please. Sit down. You are Ahmed, is that right?"
+    },
+    {
+     "s": "Ahmed",
+     "t": "Yes. Thank you for seeing me."
+    },
+    {
+     "s": "Manager",
+     "t": "So, tell me a little about your last job."
+    },
+    {
+     "s": "Ahmed",
+     "t": "I worked in a supermarket for two years. I was on the evening shift, and I helped customers find things."
+    },
+    {
+     "s": "Manager",
+     "t": "Why do you want to work in a bookshop?"
+    },
+    {
+     "s": "Ahmed",
+     "t": "Because I read a lot, and I like talking to people about books. I also want to work in the daytime."
+    },
+    {
+     "s": "Manager",
+     "t": "The job is four days a week, including Saturday. Is that a problem?"
+    },
+    {
+     "s": "Ahmed",
+     "t": "No, that is fine. Saturday is my free day at the moment."
+    },
+    {
+     "s": "Manager",
+     "t": "Good. And what would you do if a customer asked for a book we did not have?"
+    },
+    {
+     "s": "Ahmed",
+     "t": "I would ask if they needed it quickly. If not, I would order it and call them when it arrived."
+    },
+    {
+     "s": "Manager",
+     "t": "That is exactly what we do. We will call you on Thursday."
+    },
+    {
+     "s": "Ahmed",
+     "t": "Thank you very much. I look forward to hearing from you."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where did Ahmed work before?",
+     "options": [
+      "In a bookshop",
+      "In a supermarket",
+      "In a library",
+      "In a café"
+     ],
+     "answer": 1,
+     "explain": "\"I worked in a supermarket for two years.\"",
+     "explainAr": "اشتغل في سوبر ماركت سنتين."
+    },
+    {
+     "q": "How long did he stay in that job?",
+     "options": [
+      "Two months",
+      "One year",
+      "Two years",
+      "Four years"
+     ],
+     "answer": 2,
+     "explain": "\"For two years.\"",
+     "explainAr": "سنتين."
+    },
+    {
+     "q": "Why does he want this job?",
+     "options": [
+      "The money is better",
+      "He reads a lot and wants daytime work",
+      "It is near his house",
+      "His friend works there"
+     ],
+     "answer": 1,
+     "explain": "He reads a lot, likes talking about books, and wants to work in the daytime.",
+     "explainAr": "بيقرأ كتير وبيحب يتكلم عن الكتب وعايز يشتغل بالنهار."
+    },
+    {
+     "q": "How many days a week is the job?",
+     "options": [
+      "Three",
+      "Four",
+      "Five",
+      "Six"
+     ],
+     "answer": 1,
+     "explain": "\"The job is four days a week, including Saturday.\"",
+     "explainAr": "الشغل أربع أيام في الأسبوع بما فيهم السبت."
+    },
+    {
+     "q": "When will the manager call him?",
+     "options": [
+      "On Thursday",
+      "On Saturday",
+      "Tomorrow morning",
+      "Next month"
+     ],
+     "answer": 0,
+     "explain": "\"We will call you on Thursday.\"",
+     "explainAr": "هيكلموه يوم الخميس."
+    }
+   ]
+  }
+ ]
+}

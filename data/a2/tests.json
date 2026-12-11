@@ -1,0 +1,280 @@
+{
+ "level": "a2",
+ "tests": [
+  {
+   "id": "a2-test",
+   "title": "A2 level test",
+   "titleAr": "اختبار المستوى A2",
+   "minutes": 18,
+   "aboutEn": "20 questions: vocabulary, grammar, reading and listening. A score of 14 or more means you are ready for B1.",
+   "aboutAr": "٢٠ سؤال: مفردات، قواعد، قراءة واستماع. نتيجة ١٤ أو أكتر معناها إنك جاهز لـ B1.",
+   "passMark": 14,
+   "sections": [
+    {
+     "name": "Vocabulary",
+     "nameAr": "المفردات",
+     "questions": [
+      {
+       "q": "My ___ was too heavy, so I paid extra at the airport.",
+       "options": [
+        "luggage",
+        "platform",
+        "receipt",
+        "queue"
+       ],
+       "answer": 0,
+       "explain": "Luggage is what you carry when you travel.",
+       "explainAr": "luggage هي الشنط اللي بتسافر بيها."
+      },
+      {
+       "q": "Keep the ___ if you want to change the shirt.",
+       "options": [
+        "size",
+        "receipt",
+        "discount",
+        "tip"
+       ],
+       "answer": 1,
+       "explain": "You need the receipt to change or return something.",
+       "explainAr": "محتاج الإيصال عشان تبدّل أو ترجّع حاجة."
+      },
+      {
+       "q": "I have a ___ with the dentist at four.",
+       "options": [
+        "prescription",
+        "appointment",
+        "forecast",
+        "deadline"
+       ],
+       "answer": 1,
+       "explain": "You make an appointment to see a doctor or dentist.",
+       "explainAr": "بتاخد ميعاد appointment عند الدكتور."
+      },
+      {
+       "q": "The ___ says it will rain on Thursday.",
+       "options": [
+        "forecast",
+        "flood",
+        "storm",
+        "battery"
+       ],
+       "answer": 0,
+       "explain": "The forecast tells you the weather.",
+       "explainAr": "التوقعات forecast بتقولك الجو."
+      },
+      {
+       "q": "She felt ___ before the interview, so she practised again.",
+       "options": [
+        "proud",
+        "nervous",
+        "relieved",
+        "bored"
+       ],
+       "answer": 1,
+       "explain": "Nervous fits before a stressful event.",
+       "explainAr": "nervous معناها متوتر، وده مناسب قبل المقابلة."
+      }
+     ]
+    },
+    {
+     "name": "Grammar",
+     "nameAr": "القواعد",
+     "questions": [
+      {
+       "q": "We ___ the train because we left late.",
+       "options": [
+        "miss",
+        "missed",
+        "were missing",
+        "have miss"
+       ],
+       "answer": 1,
+       "explain": "Finished past action: missed.",
+       "explainAr": "حاجة خلصت في الماضي: missed."
+      },
+      {
+       "q": "While I ___ home, it started to rain.",
+       "options": [
+        "walked",
+        "was walking",
+        "walk",
+        "am walking"
+       ],
+       "answer": 1,
+       "explain": "While + past continuous for the longer action.",
+       "explainAr": "while + ماضي مستمر للحاجة الأطول."
+      },
+      {
+       "q": "Look at those clouds. It ___ rain.",
+       "options": [
+        "will",
+        "is going to",
+        "would",
+        "is raining"
+       ],
+       "answer": 1,
+       "explain": "Evidence you can see: going to.",
+       "explainAr": "في دليل قدامك، فـ going to."
+      },
+      {
+       "q": "This bag is ___ than the black one.",
+       "options": [
+        "cheap",
+        "cheaper",
+        "cheapest",
+        "more cheap"
+       ],
+       "answer": 1,
+       "explain": "Comparison of two things: cheaper.",
+       "explainAr": "مقارنة بين حاجتين: cheaper."
+      },
+      {
+       "q": "You ___ pay now. You can pay at the hotel.",
+       "options": [
+        "mustn't",
+        "don't have to",
+        "shouldn't",
+        "must"
+       ],
+       "answer": 1,
+       "explain": "Not necessary = don't have to.",
+       "explainAr": "مش لازم = don't have to."
+      }
+     ]
+    },
+    {
+     "name": "Reading",
+     "nameAr": "القراءة",
+     "questions": [
+      {
+       "q": "Read: \"The landlord did not tell us about the stairs.\" What did the landlord hide?",
+       "options": [
+        "The rent",
+        "The stairs and no lift",
+        "The balcony",
+        "The neighbours' names"
+       ],
+       "answer": 1,
+       "explain": "He did not mention the stairs or that there is no lift.",
+       "explainAr": "مقالش عن السلم ولا إن مفيش أسانسير."
+      },
+      {
+       "q": "Read: \"We paid a small extra charge and waited.\" What did they pay for?",
+       "options": [
+        "A new ticket for a later train",
+        "Breakfast",
+        "A taxi",
+        "A hotel room"
+       ],
+       "answer": 0,
+       "explain": "They paid extra for the next train.",
+       "explainAr": "دفعوا زيادة على القطر اللي بعده."
+      },
+      {
+       "q": "Read: \"He wrote me a prescription for painkillers.\" Who wrote it?",
+       "options": [
+        "The nurse",
+        "The chemist",
+        "The doctor",
+        "His cousin"
+       ],
+       "answer": 2,
+       "explain": "The doctor wrote the prescription.",
+       "explainAr": "الدكتور هو اللي كتب الروشتة."
+      },
+      {
+       "q": "Read: \"Ask me questions in the morning. In the afternoon I belong to the deadlines.\" What does this mean?",
+       "options": [
+        "She is free all day",
+        "She is too busy in the afternoon",
+        "She does not like questions",
+        "She works only in the morning"
+       ],
+       "answer": 1,
+       "explain": "In the afternoon her deadlines take all her time.",
+       "explainAr": "بعد الضهر مواعيد التسليم بتاخد كل وقتها."
+      },
+      {
+       "q": "Read: \"A small storm can change a whole night.\" What is the writer telling us?",
+       "options": [
+        "Storms are always dangerous",
+        "Small things can have big effects",
+        "Hotels are expensive",
+        "Weather forecasts are useless"
+       ],
+       "answer": 1,
+       "explain": "A small event changed his whole night.",
+       "explainAr": "حاجة صغيرة غيّرت ليلته كلها."
+      }
+     ]
+    },
+    {
+     "name": "Listening",
+     "nameAr": "الاستماع",
+     "questions": [
+      {
+       "q": "In the hotel call, why is the new booking more expensive?",
+       "options": [
+        "A bigger room",
+        "A holiday weekend",
+        "Breakfast included",
+        "Parking"
+       ],
+       "answer": 1,
+       "explain": "Ten pounds more per night because of the holiday weekend.",
+       "explainAr": "أغلى بسبب ويك إند إجازة."
+      },
+      {
+       "q": "At the pharmacy, how often should he take the syrup?",
+       "options": [
+        "Once a day",
+        "Twice a day",
+        "Three times a day",
+        "Four times a day"
+       ],
+       "answer": 2,
+       "explain": "One spoon three times a day, after food.",
+       "explainAr": "معلقة تلات مرات يوميًا بعد الأكل."
+      },
+      {
+       "q": "Which way does the local tell the visitor to turn?",
+       "options": [
+        "Left at the bank",
+        "Right at the crossroads",
+        "Right at the car park",
+        "Left at the station"
+       ],
+       "answer": 1,
+       "explain": "Go straight to the crossroads and turn right.",
+       "explainAr": "عدل لحد التقاطع وبعدين يمين."
+      },
+      {
+       "q": "How many days a week is the bookshop job?",
+       "options": [
+        "Three",
+        "Four",
+        "Five",
+        "Six"
+       ],
+       "answer": 1,
+       "explain": "Four days a week, including Saturday.",
+       "explainAr": "أربع أيام في الأسبوع بما فيهم السبت."
+      },
+      {
+       "q": "What would Ahmed do if the shop did not have a book?",
+       "options": [
+        "Say no and stop",
+        "Order it and call the customer",
+        "Send the customer to another shop",
+        "Give a discount"
+       ],
+       "answer": 1,
+       "explain": "He would order it and call when it arrived.",
+       "explainAr": "هيطلبه ويتصل بالعميل لما يوصل."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "level": "a2",
+ "noteEn": "Pronunciation scoring needs a speech-analysis service, which is not connected yet. Recording and playback work; the score does not exist, so we do not show a number.",
+ "noteAr": "تقييم النطق محتاج خدمة تحليل صوت، وهي مش متوصلة لسه. التسجيل والتشغيل شغالين؛ لكن التقييم مش موجود، فإحنا مش بنعرض رقم وهمي.",
+ "sets": [
+  {
+   "id": "past-weekend",
+   "title": "Talk about last week",
+   "titleAr": "اتكلم عن الأسبوع اللي فات",
+   "type": "repeat",
+   "introEn": "Listen to the model sentence, then say your own version out loud with a real detail from your week.",
+   "introAr": "اسمع الجملة، وبعدين قول نسختك بصوت عالي بتفصيلة حقيقية من أسبوعك.",
+   "items": [
+    {
+     "en": "Last Friday I went to the market with my cousin.",
+     "ar": "الجمعة اللي فاتت رُحت السوق مع ابن عمي.",
+     "note": "Use the past form of the verb, not the base form."
+    },
+    {
+     "en": "I didn't have time to cook, so I ordered food.",
+     "ar": "مكانش عندي وقت أطبخ، فطلبت أكل.",
+     "note": "Link the reason and the result smoothly."
+    },
+    {
+     "en": "While I was waiting for the bus, it started to rain.",
+     "ar": "وبإحنا مستنيين الأتوبيس، المطر بدأ.",
+     "note": "Keep was waiting flowing, then drop to started."
+    },
+    {
+     "en": "I have never worked a night shift before.",
+     "ar": "عمري ما اشتغلت وردية ليلية قبل كده.",
+     "note": "never carries the stress."
+    },
+    {
+     "en": "The flat was smaller than I expected, but it had a balcony.",
+     "ar": "الشقة كانت أصغر من اللي توقعته، بس كان فيها بلكونة.",
+     "note": "Stress smaller and balcony."
+    },
+    {
+     "en": "I had to finish a report, so I stayed forty minutes longer.",
+     "ar": "كان لازم أخلص تقرير، فقعدت ٤٠ دقيقة زيادة.",
+     "note": "had to, not must, because it is the past."
+    }
+   ]
+  },
+  {
+   "id": "a2-situations",
+   "title": "Everyday situations",
+   "titleAr": "مواقف يومية",
+   "type": "roleplay",
+   "introEn": "Read the situation, then say what you would say out loud. Record yourself and listen back.",
+   "introAr": "اقرا الموقف، وبعدين قول هتقول إيه بصوت عالي. سجّل نفسك واسمع.",
+   "items": [
+    {
+     "en": "Your hotel room is noisy and you want to change rooms.",
+     "ar": "أوضتك في الفندق فيها دوشة وعايز تغيّرها.",
+     "note": "Start politely: I'm sorry to bother you, but..."
+    },
+    {
+     "en": "You bought shoes and the size is wrong. Ask for a different size or a refund.",
+     "ar": "اشتريت جزمة والمقاس غلط. اطلب مقاس تاني أو استرداد.",
+     "note": "Use 'Do you have this in a bigger size?'"
+    },
+    {
+     "en": "You are at the pharmacy with a sore throat and a headache.",
+     "ar": "أنت في الصيدلية وعندك التهاب زور وصداع.",
+     "note": "Say how long you have had it."
+    },
+    {
+     "en": "You are late for a meeting. Call your colleague and explain.",
+     "ar": "أنت متأخر على اجتماع. اتصل بزميلك واشرح.",
+     "note": "because + reason, then a new time."
+    },
+    {
+     "en": "Ask a stranger the way to the nearest car park.",
+     "ar": "اسأل حد غريب عن أقرب جراج.",
+     "note": "Excuse me, sorry to stop you..."
+    },
+    {
+     "en": "You are at a restaurant and the food is too spicy. Tell the waiter.",
+     "ar": "أنت في مطعم والأكل حرّاق أوي. قول للويتر.",
+     "note": "Soften it: it's a bit too spicy for me."
+    }
+   ]
+  },
+  {
+   "id": "a2-questions",
+   "title": "Questions to answer about your plans",
+   "titleAr": "أسئلة عن خططك",
+   "type": "questions",
+   "introEn": "Answer each question with two or three sentences, using going to or will.",
+   "introAr": "جاوب كل سؤال بجملتين أو تلاتة، باستخدام going to أو will.",
+   "items": [
+    {
+     "en": "What are you going to do next weekend?",
+     "ar": "هتعمل إيه الويك إند الجاي؟",
+     "note": "A plan you have already decided: going to."
+    },
+    {
+     "en": "Have you ever travelled abroad? Tell me about it.",
+     "ar": "سافرت برة البلد قبل كده؟ احكيلي.",
+     "note": "Present perfect for the experience, past simple for the details."
+    },
+    {
+     "en": "What was the last film you saw? Did you like it?",
+     "ar": "آخر فيلم شفته إيه؟ عجبك؟",
+     "note": "Past simple, and give a reason with because."
+    },
+    {
+     "en": "How do you usually get to work or school?",
+     "ar": "بتروح الشغل أو الدراسة إزاي عادة؟",
+     "note": "Add one comparison: it is faster than..."
+    },
+    {
+     "en": "What do you have to do this week?",
+     "ar": "لازم تعمل إيه الأسبوع ده؟",
+     "note": "have to for real obligations."
+    },
+    {
+     "en": "If your friend visits your city, where will you take them?",
+     "ar": "لو صاحبك زار مدينتك، هتاخده فين؟",
+     "note": "will for a decision made now."
+    }
+   ]
+  }
+ ]
+}

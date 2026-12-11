@@ -1,0 +1,1013 @@
+{
+ "level": "a2",
+ "lessons": [
+  {
+   "id": "past-simple-irregular",
+   "title": "Past simple: questions, negatives and irregular verbs",
+   "titleAr": "الماضي البسيط: السؤال والنفي والأفعال الشاذة",
+   "summary": "You already know the -ed form. Now the irregular verbs, the questions and the negatives.",
+   "explainAr": "الماضي البسيط بيحكي عن حاجة خلصت في وقت معروف. الأفعال المنتظمة بتاخد ed، لكن في أفعال شاذة بتتغير شكلها خالص (go → went). في السؤال بنستخدم did والجذر من غير ed، وفي النفي didn't والجذر برضه. أهم غلطة: بعد did أو didn't الفعل بيرجع لأصله.",
+   "rules": [
+    {
+     "en": "Regular: work → worked, play → played.",
+     "ar": "المنتظم بياخد ed."
+    },
+    {
+     "en": "Irregular: go → went, buy → bought, see → saw, take → took.",
+     "ar": "الشاذ بيتغير شكله، ولازم تتحفظ."
+    },
+    {
+     "en": "Question: Did + subject + base verb? Did you go?",
+     "ar": "السؤال بـ Did والفعل يرجع لأصله."
+    },
+    {
+     "en": "Negative: subject + did not (didn't) + base verb. I did not go.",
+     "ar": "النفي بـ didn't والفعل يرجع لأصله."
+    },
+    {
+     "en": "Short answer: Yes, I did. / No, I didn't.",
+     "ar": "الرد المختصر بـ did."
+    }
+   ],
+   "examples": [
+    {
+     "en": "We went to Alexandria last Friday.",
+     "ar": "رُحنا إسكندرية الجمعة اللي فاتت."
+    },
+    {
+     "en": "She bought a return ticket online.",
+     "ar": "اشترت تذكرة رايح جاي أونلاين."
+    },
+    {
+     "en": "Did you see the storm last night?",
+     "ar": "شفت العاصفة امبارح بالليل؟"
+    },
+    {
+     "en": "I didn't take my charger with me.",
+     "ar": "مانخدتش الشاحن معايا."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Did you went to the market?",
+     "right": "Did you go to the market?",
+     "whyAr": "بعد did الفعل بيرجع لأصله، مش الماضي."
+    },
+    {
+     "wrong": "I didn't bought anything.",
+     "right": "I didn't buy anything.",
+     "whyAr": "نفس القاعدة: بعد didn't الفعل في المصدر."
+    },
+    {
+     "wrong": "He goed to work by train.",
+     "right": "He went to work by train.",
+     "whyAr": "go فعل شاذ، ماضيه went مش goed."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "We ___ the train because we were late.",
+     "options": [
+      "miss",
+      "missed",
+      "missing",
+      "did missed"
+     ],
+     "answer": 1,
+     "explain": "A finished action in the past takes the past form: missed.",
+     "explainAr": "حاجة خلصت في الماضي، فنستخدم missed."
+    },
+    {
+     "q": "___ you buy the tickets yesterday?",
+     "options": [
+      "Do",
+      "Did",
+      "Was",
+      "Were"
+     ],
+     "answer": 1,
+     "explain": "Questions in the past simple start with Did.",
+     "explainAr": "السؤال في الماضي البسيط بيبدأ بـ Did."
+    },
+    {
+     "q": "She ___ not answer the phone.",
+     "options": [
+      "does",
+      "did",
+      "was",
+      "is"
+     ],
+     "answer": 1,
+     "explain": "Negative past: did not + base verb.",
+     "explainAr": "النفي في الماضي: did not + الفعل في المصدر."
+    },
+    {
+     "q": "They ___ a new sofa last month.",
+     "options": [
+      "buy",
+      "bought",
+      "buyed",
+      "buys"
+     ],
+     "answer": 1,
+     "explain": "Buy is irregular: buy → bought.",
+     "explainAr": "buy فعل شاذ، ماضيه bought."
+    },
+    {
+     "q": "I ___ the bill yesterday morning.",
+     "options": [
+      "pay",
+      "paid",
+      "payed",
+      "did pay"
+     ],
+     "answer": 1,
+     "explain": "Pay is irregular: pay → paid.",
+     "explainAr": "pay فعل شاذ، ماضيه paid."
+    }
+   ]
+  },
+  {
+   "id": "past-continuous",
+   "title": "Past continuous: what was happening",
+   "titleAr": "الماضي المستمر: اللي كان بيحصل",
+   "summary": "Use was/were + -ing for an action in progress, and combine it with when or while.",
+   "explainAr": "الماضي المستمر بيوصف حاجة كانت شغالة في وقت معين في الماضي، زي «كنت بجري». بنعمله بـ was/were + الفعل + ing. بنستخدمه كتير مع when (حاجة قطعته) و while (فترة كان فيها حاجة شغالة). الفرق المهم: الحاجة الطويلة بـ was doing، والحاجة القصيرة اللي قطعتها بـ did.",
+   "rules": [
+    {
+     "en": "I / he / she / it was + -ing. We / you / they were + -ing.",
+     "ar": "was مع المفرد، were مع الجمع."
+    },
+    {
+     "en": "While I was walking home, it started to rain.",
+     "ar": "while + الماضي المستمر للحاجة الطويلة."
+    },
+    {
+     "en": "I was cooking when the phone rang.",
+     "ar": "when + الماضي البسيط للحاجة القصيرة."
+    },
+    {
+     "en": "Negative: was not / were not + -ing.",
+     "ar": "النفي بـ wasn't / weren't."
+    },
+    {
+     "en": "Question: Were you working at nine? Yes, I was.",
+     "ar": "السؤال بنقل was/were قبل الفاعل."
+    }
+   ],
+   "examples": [
+    {
+     "en": "At eight o'clock I was driving home.",
+     "ar": "الساعة تمانية كنت سايق في الطريق للبيت."
+    },
+    {
+     "en": "While we were waiting, a nurse gave me water.",
+     "ar": "وبإحنا مستنيين، ممرضة جابتلي مية."
+    },
+    {
+     "en": "They weren't listening to the forecast.",
+     "ar": "مكانوش سامعين توقعات الجو."
+    },
+    {
+     "en": "What were you doing when the storm started?",
+     "ar": "كنت بتعمل إيه لما العاصفة بدأت؟"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I was cook when he called.",
+     "right": "I was cooking when he called.",
+     "whyAr": "الماضي المستمر محتاج ing على الفعل."
+    },
+    {
+     "wrong": "While I walked home, it rained.",
+     "right": "While I was walking home, it started to rain.",
+     "whyAr": "الحاجة الطويلة اللي كانت شغالة بـ was walking."
+    },
+    {
+     "wrong": "They was waiting outside.",
+     "right": "They were waiting outside.",
+     "whyAr": "مع they بنستخدم were مش was."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "At ten last night I ___ for my exam.",
+     "options": [
+      "study",
+      "was studying",
+      "studied",
+      "am studying"
+     ],
+     "answer": 1,
+     "explain": "An action in progress at a past time: was studying.",
+     "explainAr": "حاجة كانت شغالة في وقت ماضي: was studying."
+    },
+    {
+     "q": "While she ___ dinner, the lights went out.",
+     "options": [
+      "cooked",
+      "was cooking",
+      "cooks",
+      "is cooking"
+     ],
+     "answer": 1,
+     "explain": "While + past continuous for the longer action.",
+     "explainAr": "بعد while بنستخدم الماضي المستمر للحاجة الأطول."
+    },
+    {
+     "q": "We ___ TV when you called.",
+     "options": [
+      "watched",
+      "were watching",
+      "watch",
+      "are watching"
+     ],
+     "answer": 1,
+     "explain": "We were watching = in progress when the call came.",
+     "explainAr": "كنّا بنتفرج لما اتصلت، فالماضي المستمر."
+    },
+    {
+     "q": "___ you working at nine this morning?",
+     "options": [
+      "Did",
+      "Was",
+      "Were",
+      "Do"
+     ],
+     "answer": 2,
+     "explain": "With you we use were in the question.",
+     "explainAr": "مع you بنستخدم Were في السؤال."
+    },
+    {
+     "q": "He ___ not feeling well, so he left early.",
+     "options": [
+      "did",
+      "was",
+      "were",
+      "is"
+     ],
+     "answer": 1,
+     "explain": "He was not feeling well.",
+     "explainAr": "مع he بنقول was not."
+    }
+   ]
+  },
+  {
+   "id": "going-to-will",
+   "title": "Plans and predictions: going to and will",
+   "titleAr": "الخطط والتوقعات: going to و will",
+   "summary": "Two futures with different jobs: a plan you made, and a decision or prediction made now.",
+   "explainAr": "عندنا أكتر من طريقة للكلام عن المستقبل. going to للحاجة اللي قررت تعملها قبل ما تتكلم، أو حاجة واضحة من الدليل («شكلك هتقع»). will للقرار اللي بتاخده في نفس اللحظة، وللعرض والوعد والتوقع الشخصي. كمان will بنستخدمها مع I think و probably.",
+   "rules": [
+    {
+     "en": "Plan: I am going to move in March.",
+     "ar": "going to لخطة متقررة."
+    },
+    {
+     "en": "Evidence: Look at those clouds. It is going to rain.",
+     "ar": "going to لو في دليل قدامك."
+    },
+    {
+     "en": "Instant decision: I will answer it. (the phone rings)",
+     "ar": "will لقرار لحظي."
+    },
+    {
+     "en": "Offer and promise: I will help you. I will call you tonight.",
+     "ar": "will للعرض والوعد."
+    },
+    {
+     "en": "Prediction: I think he will pass. Probably she will be late.",
+     "ar": "will مع I think و probably."
+    }
+   ],
+   "examples": [
+    {
+     "en": "We are going to travel in June.",
+     "ar": "هنTravel في يونيو (خطة)."
+    },
+    {
+     "en": "The forecast says it will be hot tomorrow.",
+     "ar": "التوقعات بتقول هيكون حر بكرة."
+    },
+    {
+     "en": "I will take the nine o'clock train, then.",
+     "ar": "هاخد قطر التسعة يبقى (قرار دلوقتي)."
+    },
+    {
+     "en": "She is going to apply for that job.",
+     "ar": "هتقدّم على الوظيفة دي (قررت خلاص)."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I will moving next week.",
+     "right": "I am going to move next week.",
+     "whyAr": "الخطة المتقررة بـ going to + الفعل في المصدر."
+    },
+    {
+     "wrong": "Look at the sky! It will rain.",
+     "right": "Look at the sky! It is going to rain.",
+     "whyAr": "في دليل قدامك، فـ going to أنسب."
+    },
+    {
+     "wrong": "I am going to help you with that bag. (while lifting it now)",
+     "right": "I will help you with that bag.",
+     "whyAr": "عرض في اللحظة نفسها بـ will."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "A: The phone is ringing. B: I ___ answer it.",
+     "options": [
+      "am going to",
+      "will",
+      "am answering",
+      "would"
+     ],
+     "answer": 1,
+     "explain": "An instant decision takes will.",
+     "explainAr": "قرار في اللحظة نفسها بـ will."
+    },
+    {
+     "q": "We ___ move to a new flat in March. We have already paid the deposit.",
+     "options": [
+      "will",
+      "are going to",
+      "would",
+      "are moving to"
+     ],
+     "answer": 1,
+     "explain": "A plan already decided: going to.",
+     "explainAr": "خطة متقررة ودفعوا العربون، فـ going to."
+    },
+    {
+     "q": "Look at that car! It ___ hit the wall.",
+     "options": [
+      "will",
+      "is going to",
+      "would",
+      "is hitting"
+     ],
+     "answer": 1,
+     "explain": "Evidence in front of you: going to.",
+     "explainAr": "في دليل قدامك إنه هيخبط، فـ going to."
+    },
+    {
+     "q": "I think she ___ pass the test easily.",
+     "options": [
+      "is going to",
+      "will",
+      "would",
+      "is passing"
+     ],
+     "answer": 1,
+     "explain": "With 'I think' we usually predict with will.",
+     "explainAr": "مع I think بنتوقع بـ will."
+    },
+    {
+     "q": "Don't worry. I ___ call you when I arrive.",
+     "options": [
+      "am going to",
+      "will",
+      "would",
+      "am calling"
+     ],
+     "answer": 1,
+     "explain": "A promise takes will.",
+     "explainAr": "وعد بـ will."
+    }
+   ]
+  },
+  {
+   "id": "comparatives-superlatives",
+   "title": "Comparatives and superlatives",
+   "titleAr": "المقارنة والتفضيل",
+   "summary": "cheaper, more comfortable, the best: how to compare two things and choose one from many.",
+   "explainAr": "لما تقارن حاجتين بنستخدم الصفة + er (أو more + الصفة الطويلة) + than. ولما تختار الأفضل من مجموعة بنستخدم the + est (أو the most + الصفة الطويلة). في صفات شاذة لازم تتحفظ: good → better → the best، bad → worse → the worst. ومهم جدًا: مش بنجمع بين more و er في نفس الكلمة.",
+   "rules": [
+    {
+     "en": "Short: cheap → cheaper than; big → bigger than (double the consonant).",
+     "ar": "الصفة القصيرة بتاخد er، والحرف الأخير بيتضاعف أحيانًا."
+    },
+    {
+     "en": "Long: expensive → more expensive than.",
+     "ar": "الصفة الطويلة بتاخد more."
+    },
+    {
+     "en": "Superlative: the cheapest, the most comfortable.",
+     "ar": "التفضيل بـ the + est أو the most."
+    },
+    {
+     "en": "Irregular: good → better → the best; bad → worse → the worst; far → further.",
+     "ar": "صفات شاذة لازم تتحفظ."
+    },
+    {
+     "en": "Equality: as big as, not as big as.",
+     "ar": "التساوي بـ as ... as."
+    }
+   ],
+   "examples": [
+    {
+     "en": "This bag is cheaper than that one.",
+     "ar": "الشنطة دي أرخص من دي."
+    },
+    {
+     "en": "The second shop was friendlier than the first.",
+     "ar": "المحل التاني كان أرحب من الأول."
+    },
+    {
+     "en": "It was the most expensive shop in the market.",
+     "ar": "كان أغلى محل في السوق."
+    },
+    {
+     "en": "My old flat was not as big as this one.",
+     "ar": "شقتي القديمة ماكانتش قد دي في الكبر."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "This one is more cheaper.",
+     "right": "This one is cheaper.",
+     "whyAr": "ممنوع more مع er في نفس الكلمة."
+    },
+    {
+     "wrong": "She is the most tall in the class.",
+     "right": "She is the tallest in the class.",
+     "whyAr": "الصفة القصيرة بتاخد est مش most."
+    },
+    {
+     "wrong": "My phone is gooder than yours.",
+     "right": "My phone is better than yours.",
+     "whyAr": "good شاذة: better."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "The train is ___ than the bus.",
+     "options": [
+      "fast",
+      "faster",
+      "fastest",
+      "more fast"
+     ],
+     "answer": 1,
+     "explain": "Short adjective + er for two things: faster.",
+     "explainAr": "صفة قصيرة + er للمقارنة بين اتنين."
+    },
+    {
+     "q": "This is ___ restaurant in the city.",
+     "options": [
+      "the most expensive",
+      "more expensive",
+      "the more expensive",
+      "most expensive than"
+     ],
+     "answer": 0,
+     "explain": "Superlative of a long adjective: the most expensive.",
+     "explainAr": "تفضيل صفة طويلة: the most expensive."
+    },
+    {
+     "q": "My new job is ___ than the old one.",
+     "options": [
+      "good",
+      "better",
+      "best",
+      "more good"
+     ],
+     "answer": 1,
+     "explain": "Good is irregular: better.",
+     "explainAr": "good شاذة، والمقارنة better."
+    },
+    {
+     "q": "The weather today is ___ than yesterday.",
+     "options": [
+      "bad",
+      "worse",
+      "worst",
+      "more bad"
+     ],
+     "answer": 1,
+     "explain": "Bad is irregular: worse.",
+     "explainAr": "bad شاذة، والمقارنة worse."
+    },
+    {
+     "q": "This room is not ___ that one.",
+     "options": [
+      "as quiet as",
+      "so quiet than",
+      "quieter as",
+      "as quieter as"
+     ],
+     "answer": 0,
+     "explain": "Equality and inequality use as ... as.",
+     "explainAr": "التساوي والفرق بـ as ... as."
+    }
+   ]
+  },
+  {
+   "id": "present-perfect-basics",
+   "title": "Present perfect: ever, never, just, already",
+   "titleAr": "المضارع التام: ever و never و just و already",
+   "summary": "have/has + past participle for life experience and news that matters now.",
+   "explainAr": "المضارع التام بيوصف حاجة حصلت في وقت غير محدد، أو خبر لسه له أثر دلوقتي. شكله: have/has + التصريف التالت (worked, gone, seen). بنستخدمه مع ever (في سؤال التجارب)، never، just (حصل دلوقتي)، already، و yet في النفي والسؤال. الفرق عن الماضي البسيط: لو قلت الوقت (yesterday, in 2020) لازم ماضي بسيط.",
+   "rules": [
+    {
+     "en": "Form: have / has + past participle. I have seen it. She has gone.",
+     "ar": "have/has + التصريف التالت."
+    },
+    {
+     "en": "Experience: Have you ever been abroad?",
+     "ar": "التجارب بـ ever في السؤال."
+    },
+    {
+     "en": "never = not in my life: I have never eaten sushi.",
+     "ar": "never للنفي في التجارب."
+    },
+    {
+     "en": "just = a moment ago: He has just arrived.",
+     "ar": "just = لسه حالًا."
+    },
+    {
+     "en": "already / yet: I have already paid. I haven't paid yet.",
+     "ar": "already في الإيجاب، yet في النفي والسؤال."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I have never worked overtime before.",
+     "ar": "عمري ما اشتغلت أوفر تايم قبل كده."
+    },
+    {
+     "en": "She has just sent the report.",
+     "ar": "لسه باعتة التقرير حالًا."
+    },
+    {
+     "en": "Have you ever tried Moroccan food?",
+     "ar": "جربت أكل مغربي قبل كده؟"
+    },
+    {
+     "en": "We have already booked the hotel.",
+     "ar": "إحنا حجزنا الفندق خلاص."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I have seen him yesterday.",
+     "right": "I saw him yesterday.",
+     "whyAr": "مع وقت محدد (yesterday) بنستخدم الماضي البسيط."
+    },
+    {
+     "wrong": "She have finished the report.",
+     "right": "She has finished the report.",
+     "whyAr": "مع she/he/it بنستخدم has."
+    },
+    {
+     "wrong": "I have ever been to Paris.",
+     "right": "I have been to Paris. / Have you ever been to Paris?",
+     "whyAr": "ever بتستخدم في السؤال، مش في الجملة العادية."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "I ___ never eaten sushi.",
+     "options": [
+      "have",
+      "has",
+      "am",
+      "did"
+     ],
+     "answer": 0,
+     "explain": "With I we use have.",
+     "explainAr": "مع I بنستخدم have."
+    },
+    {
+     "q": "___ you ever worked abroad?",
+     "options": [
+      "Did",
+      "Have",
+      "Has",
+      "Are"
+     ],
+     "answer": 1,
+     "explain": "Experience question: Have you ever ...?",
+     "explainAr": "سؤال تجربة: Have you ever ...?"
+    },
+    {
+     "q": "He ___ just finished the interview.",
+     "options": [
+      "have",
+      "has",
+      "is",
+      "did"
+     ],
+     "answer": 1,
+     "explain": "With he we use has.",
+     "explainAr": "مع he بنستخدم has."
+    },
+    {
+     "q": "We have ___ booked the tickets.",
+     "options": [
+      "yet",
+      "already",
+      "ever",
+      "never"
+     ],
+     "answer": 1,
+     "explain": "already goes in positive sentences.",
+     "explainAr": "already في الجملة الموجبة."
+    },
+    {
+     "q": "I ___ my arm last summer.",
+     "options": [
+      "have broken",
+      "broke",
+      "break",
+      "have break"
+     ],
+     "answer": 1,
+     "explain": "A finished time (last summer) takes the past simple.",
+     "explainAr": "وقت محدد في الماضي (last summer) بياخد ماضي بسيط."
+    }
+   ]
+  },
+  {
+   "id": "must-have-to-should",
+   "title": "must, have to and should",
+   "titleAr": "must و have to و should",
+   "summary": "Rules, obligations and advice, and how to say you are not allowed to do something.",
+   "explainAr": "must و have to للالتزام والقواعد. must أكتر إحساسًا بالكلام الشخصي أو القاعدة القوية، و have to للالتزام اللي جاي من برة (الشغل، القانون). should للنصيحة مش للالتزام. والأهم: mustn't معناها «ممنوع»، لكن don't have to معناها «مش لازم» — الفرق ده بيغيّر المعنى خالص.",
+   "rules": [
+    {
+     "en": "Obligation: You must wear a seat belt. I have to work on Saturday.",
+     "ar": "الالتزام: must أو have to."
+    },
+    {
+     "en": "No obligation: You don't have to come. (it is not necessary)",
+     "ar": "don't have to = مش لازم."
+    },
+    {
+     "en": "Prohibition: You mustn't smoke here. (it is forbidden)",
+     "ar": "mustn't = ممنوع."
+    },
+    {
+     "en": "Advice: You should see a doctor.",
+     "ar": "should = نصيحة."
+    },
+    {
+     "en": "Past obligation: I had to leave early.",
+     "ar": "الماضي: had to."
+    }
+   ],
+   "examples": [
+    {
+     "en": "You must show your boarding pass at the gate.",
+     "ar": "لازم تورّي بطاقة الصعود عند البوابة."
+    },
+    {
+     "en": "I have to finish the report by Friday.",
+     "ar": "لازم أخلص التقرير قبل الجمعة."
+    },
+    {
+     "en": "You should keep the receipt.",
+     "ar": "الأفضل تحتفظ بالإيصال."
+    },
+    {
+     "en": "You don't have to pay now.",
+     "ar": "مش لازم تدفع دلوقتي."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "You mustn't pay now, it is free.",
+     "right": "You don't have to pay now, it is free.",
+     "whyAr": "mustn't = ممنوع، لكن المعنى هنا «مش لازم»."
+    },
+    {
+     "wrong": "She should to see a doctor.",
+     "right": "She should see a doctor.",
+     "whyAr": "بعد should الفعل من غير to."
+    },
+    {
+     "wrong": "I must to go now.",
+     "right": "I must go now.",
+     "whyAr": "بعد must الفعل من غير to."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "You ___ smoke in the hospital. It is forbidden.",
+     "options": [
+      "don't have to",
+      "mustn't",
+      "shouldn't to",
+      "not must"
+     ],
+     "answer": 1,
+     "explain": "Forbidden = mustn't.",
+     "explainAr": "ممنوع = mustn't."
+    },
+    {
+     "q": "It is Sunday, so you ___ get up early.",
+     "options": [
+      "mustn't",
+      "don't have to",
+      "shouldn't to",
+      "must"
+     ],
+     "answer": 1,
+     "explain": "Not necessary = don't have to.",
+     "explainAr": "مش لازم = don't have to."
+    },
+    {
+     "q": "You look tired. You ___ take a rest.",
+     "options": [
+      "must",
+      "have to",
+      "should",
+      "should to"
+     ],
+     "answer": 2,
+     "explain": "Advice takes should.",
+     "explainAr": "النصيحة بـ should."
+    },
+    {
+     "q": "I ___ work last Saturday, so I missed the match.",
+     "options": [
+      "must",
+      "had to",
+      "should",
+      "have to"
+     ],
+     "answer": 1,
+     "explain": "Past obligation: had to.",
+     "explainAr": "التزام في الماضي: had to."
+    },
+    {
+     "q": "Passengers ___ show their passports before boarding.",
+     "options": [
+      "should",
+      "must",
+      "don't have to",
+      "might"
+     ],
+     "answer": 1,
+     "explain": "A firm rule: must.",
+     "explainAr": "قاعدة قوية: must."
+    }
+   ]
+  },
+  {
+   "id": "countable-uncountable",
+   "title": "some, any, much, many, a lot of",
+   "titleAr": "some و any و much و many و a lot of",
+   "summary": "Counting things you can count and things you cannot, without the usual mistakes.",
+   "explainAr": "الأسماء المعدودة ليها مفرد وجمع (book/books)، وغير المعدودة مالهاش جمع (water, money, luggage, furniture, information). مع المعدود بنستخدم many و a few، ومع غير المعدود much و a little. some في الإيجاب، any في النفي والسؤال. ومهم: luggage و furniture و information مالهاش جمع بـ s.",
+   "rules": [
+    {
+     "en": "some in positive sentences: There is some water. some in offers: Would you like some tea?",
+     "ar": "some في الإيجاب والعرض."
+    },
+    {
+     "en": "any in negatives and questions: We don't have any milk. Do you have any questions?",
+     "ar": "any في النفي والسؤال."
+    },
+    {
+     "en": "many + countable: many shops. much + uncountable: much traffic.",
+     "ar": "many للمعدود، much لغير المعدود."
+    },
+    {
+     "en": "a lot of works with both: a lot of shops, a lot of traffic.",
+     "ar": "a lot of للاتنين."
+    },
+    {
+     "en": "a few + countable, a little + uncountable: a few friends, a little time.",
+     "ar": "a few للمعدود، a little لغير المعدود."
+    }
+   ],
+   "examples": [
+    {
+     "en": "There are a lot of shops in this street.",
+     "ar": "في محلات كتير في الشارع ده."
+    },
+    {
+     "en": "We don't have much time before the train.",
+     "ar": "معانا وقت مش كتير قبل القطر."
+    },
+    {
+     "en": "Can I have a little sugar, please?",
+     "ar": "ممكن شوية سكر، لو سمحت؟"
+    },
+    {
+     "en": "How many pieces of luggage do you have?",
+     "ar": "عندك كام شنطة؟"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I have many luggages.",
+     "right": "I have a lot of luggage.",
+     "whyAr": "luggage غير معدود، مالهاش جمع."
+    },
+    {
+     "wrong": "There is much traffic today.",
+     "right": "There is a lot of traffic today.",
+     "whyAr": "في الإيجاب بنستخدم a lot of أكتر من much."
+    },
+    {
+     "wrong": "Do you have some questions?",
+     "right": "Do you have any questions?",
+     "whyAr": "في السؤال بنستخدم any."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "We need ___ information about the train times.",
+     "options": [
+      "some",
+      "many",
+      "a few",
+      "an"
+     ],
+     "answer": 0,
+     "explain": "Information is uncountable; some works in a positive sentence.",
+     "explainAr": "information غير معدود، و some في الإيجاب."
+    },
+    {
+     "q": "How ___ money do you have with you?",
+     "options": [
+      "many",
+      "much",
+      "few",
+      "some"
+     ],
+     "answer": 1,
+     "explain": "Money is uncountable, so much.",
+     "explainAr": "money غير معدود، فـ much."
+    },
+    {
+     "q": "There aren't ___ chairs in the room.",
+     "options": [
+      "some",
+      "much",
+      "any",
+      "a little"
+     ],
+     "answer": 2,
+     "explain": "Negative sentence with a countable noun takes any.",
+     "explainAr": "في النفي بنستخدم any."
+    },
+    {
+     "q": "I bought ___ new furniture for the flat.",
+     "options": [
+      "some",
+      "many",
+      "a few",
+      "an"
+     ],
+     "answer": 0,
+     "explain": "Furniture is uncountable: some furniture.",
+     "explainAr": "furniture غير معدود، فـ some."
+    },
+    {
+     "q": "Only ___ people came to the meeting.",
+     "options": [
+      "a little",
+      "a few",
+      "much",
+      "any"
+     ],
+     "answer": 1,
+     "explain": "People is countable: a few people.",
+     "explainAr": "people معدود، فـ a few."
+    }
+   ]
+  },
+  {
+   "id": "joining-ideas",
+   "title": "Joining ideas: so, because, but, although",
+   "titleAr": "ربط الأفكار: so و because و but و although",
+   "summary": "Two short sentences can become one clear sentence with the right linking word.",
+   "explainAr": "الروابط بتخلي كلامك مترابط بدل جمل قصيرة مقطوعة. because بسبب، so نتيجة، but تعارض، although تعارض لكن بتبدأ الجملة أو النص (وبعدها جملة كاملة). الفرق المهم: because + سبب، so + نتيجة. وممنوع because مع so في نفس الجملة.",
+   "rules": [
+    {
+     "en": "because + reason: I was late because the bus was slow.",
+     "ar": "because + السبب."
+    },
+    {
+     "en": "so + result: The bus was slow, so I was late.",
+     "ar": "so + النتيجة."
+    },
+    {
+     "en": "but + contrast: It was cheap, but it was dark.",
+     "ar": "but للتعارض."
+    },
+    {
+     "en": "although + clause: Although it was cheap, it was dark.",
+     "ar": "although تبدأ الجملة، وبعدها جملة كاملة."
+    },
+    {
+     "en": "Never because ... so in one sentence.",
+     "ar": "ممنوع because و so في نفس الجملة."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I took a taxi because I was late.",
+     "ar": "أخدت تاكسي لأني كنت متأخر."
+    },
+    {
+     "en": "The hotel was full, so we stayed with friends.",
+     "ar": "الفندق كان فل، فقعدنا عند أصحابنا."
+    },
+    {
+     "en": "The flat is small, but it has a lot of light.",
+     "ar": "الشقة صغيرة، بس فيها نور كتير."
+    },
+    {
+     "en": "Although the road was closed, we arrived on time.",
+     "ar": "مع إن الطريق كان مقفول، وصلنا في الميعاد."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Because I was late, so I took a taxi.",
+     "right": "Because I was late, I took a taxi.",
+     "whyAr": "ممنوع because و so في نفس الجملة."
+    },
+    {
+     "wrong": "Although it was raining, but we went out.",
+     "right": "Although it was raining, we went out.",
+     "whyAr": "although مش محتاجة but بعدها."
+    },
+    {
+     "wrong": "I was tired, because I went to bed early.",
+     "right": "I was tired, so I went to bed early.",
+     "whyAr": "هنا التعب سبب والنوم نتيجة، فـ so."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "It was raining, ___ we stayed at home.",
+     "options": [
+      "because",
+      "so",
+      "although",
+      "but"
+     ],
+     "answer": 1,
+     "explain": "The second part is a result: so.",
+     "explainAr": "الجزء التاني نتيجة، فـ so."
+    },
+    {
+     "q": "We stayed at home ___ it was raining.",
+     "options": [
+      "so",
+      "but",
+      "because",
+      "although"
+     ],
+     "answer": 2,
+     "explain": "The reason comes after because.",
+     "explainAr": "السبب بعد because."
+    },
+    {
+     "q": "___ the bag was expensive, she bought it.",
+     "options": [
+      "Although",
+      "Because",
+      "So",
+      "But"
+     ],
+     "answer": 0,
+     "explain": "Although starts the contrast clause.",
+     "explainAr": "although تبدأ جملة التعارض."
+    },
+    {
+     "q": "The room was small, ___ it was very clean.",
+     "options": [
+      "because",
+      "so",
+      "but",
+      "although"
+     ],
+     "answer": 2,
+     "explain": "A contrast in the middle of the sentence takes but.",
+     "explainAr": "التعارض في وسط الجملة بـ but."
+    },
+    {
+     "q": "I didn't buy it ___ the price was too high.",
+     "options": [
+      "so",
+      "because",
+      "although",
+      "but"
+     ],
+     "answer": 1,
+     "explain": "The price is the reason: because.",
+     "explainAr": "السعر هو السبب، فـ because."
+    }
+   ]
+  }
+ ]
+}
