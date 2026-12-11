@@ -1,0 +1,127 @@
+{
+ "level": "b1",
+ "noteEn": "Pronunciation scoring needs a speech-analysis service, which is not connected yet. Recording and playback work; the score does not exist, so we do not show a number.",
+ "noteAr": "تقييم النطق محتاج خدمة تحليل صوت، وهي مش متوصلة لسه. التسجيل والتشغيل شغالين؛ لكن التقييم مش موجود، فإحنا مش بنعرض رقم وهمي.",
+ "sets": [
+  {
+   "id": "b1-opinions",
+   "title": "Say what you think",
+   "titleAr": "قول رأيك",
+   "type": "repeat",
+   "introEn": "Say each sentence, then replace the underlined idea with your own opinion. Notice the linking words.",
+   "introAr": "قول كل جملة، وبعدين غيّر الفكرة بجملة من رأيك. خد بالك من أدوات الربط.",
+   "items": [
+    {
+     "en": "In my opinion, working from home saves time, but it can be lonely.",
+     "ar": "من رأيي، الشغل من البيت بيوفر وقت، بس ممكن يكون وحيد.",
+     "note": "Pause slightly before but."
+    },
+    {
+     "en": "I agree that the price is high; on the other hand, the quality is excellent.",
+     "ar": "أنا موافق إن السعر عالي؛ من ناحية تانية، الجودة ممتازة.",
+     "note": "Stress high and excellent."
+    },
+    {
+     "en": "Some people argue that exams are unfair, while others say they are necessary.",
+     "ar": "في ناس بتقول إن الامتحانات مش عادلة، وفي ناس بتقول إنها ضرورية.",
+     "note": "while carries the contrast."
+    },
+    {
+     "en": "There is no evidence that the new system works.",
+     "ar": "مفيش دليل إن النظام الجديد شغال.",
+     "note": "Keep evidence clear and slow."
+    },
+    {
+     "en": "From my point of view, the second plan is simpler and cheaper.",
+     "ar": "من وجهة نظري، الخطة التانية أبسط وأرخص.",
+     "note": "Two comparatives in one sentence."
+    },
+    {
+     "en": "I used to think that, but I have changed my mind.",
+     "ar": "كنت فاكر كده زمان، بس غيرت رأيي.",
+     "note": "used to + base verb, then the perfect."
+    }
+   ]
+  },
+  {
+   "id": "b1-situations",
+   "title": "Problems to solve",
+   "titleAr": "مشاكل تحتاج حل",
+   "type": "roleplay",
+   "introEn": "For each situation, say what you would say. Aim for two sentences: the problem, then what you want.",
+   "introAr": "لكل موقف، قول هتقول إيه. جملتين: المشكلة، وبعدين اللي عايزه.",
+   "items": [
+    {
+     "en": "Your flight was cancelled and the next one is in nine hours.",
+     "ar": "طيارتك اتلغت والرحلة الجاية بعد تسع ساعات.",
+     "note": "Use 'Am I entitled to...'"
+    },
+    {
+     "en": "Your landlord wants to raise the rent by thirty per cent.",
+     "ar": "صاحب العقار عايز يزوّد الإيجار ٣٠٪.",
+     "note": "Stay polite: I understand, however..."
+    },
+    {
+     "en": "A colleague keeps missing deadlines and you share the work.",
+     "ar": "زميلك بيفوّت المواعيد وإنتوا شايلين الشغل سوا.",
+     "note": "Describe the effect, not the person."
+    },
+    {
+     "en": "You want to ask your manager for flexible hours.",
+     "ar": "عايز تطلب من مديرك ساعات مرنة.",
+     "note": "Give a reason and a plan."
+    },
+    {
+     "en": "A friend borrowed a book and never returned it.",
+     "ar": "صاحبك استلف كتاب وعمره ما رجّعه.",
+     "note": "Soften it: I was wondering if..."
+    },
+    {
+     "en": "You disagree with a decision in a meeting.",
+     "ar": "مختلف مع قرار في اجتماع.",
+     "note": "Disagree with the idea, not the person."
+    }
+   ]
+  },
+  {
+   "id": "b1-questions",
+   "title": "Longer answers",
+   "titleAr": "إجابات أطول",
+   "type": "questions",
+   "introEn": "Answer with three or four sentences. Use at least one linking word (because, although, so) each time.",
+   "introAr": "جاوب بتلات أو أربع جمل. استخدم رابط واحد على الأقل (because، although، so) كل مرة.",
+   "items": [
+    {
+     "en": "What would you change about your job or your studies?",
+     "ar": "هتغير إيه في شغلك أو دراستك؟",
+     "note": "Second conditional for the imaginary part."
+    },
+    {
+     "en": "Have you ever had to complain about something? What happened?",
+     "ar": "اضطريت تشتكي من حاجة قبل كده؟ إيه اللي حصل؟",
+     "note": "Present perfect to open, past simple for the story."
+    },
+    {
+     "en": "Do you think people spend too much time on their phones? Why?",
+     "ar": "شايف إن الناس بتقضي وقت كتير على الموبايل؟ ليه؟",
+     "note": "Give evidence, then your point of view."
+    },
+    {
+     "en": "What did you use to do as a child that you do not do now?",
+     "ar": "كنت بتعمل إيه وإنت صغير ومبتعملهوش دلوقتي؟",
+     "note": "used to for the habit."
+    },
+    {
+     "en": "How do you decide when to spend money and when to save?",
+     "ar": "بتقرر إمتى تصرف وإمتى تجمع إزاي؟",
+     "note": "Try if + present, will."
+    },
+    {
+     "en": "If you could live in another country for a year, where would you go?",
+     "ar": "لو تقدر تعيش في بلد تانية سنة، هتروح فين؟",
+     "note": "Second conditional throughout."
+    }
+   ]
+  }
+ ]
+}

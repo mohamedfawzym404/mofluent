@@ -1,0 +1,280 @@
+{
+ "level": "b1",
+ "tests": [
+  {
+   "id": "b1-test",
+   "title": "B1 level test",
+   "titleAr": "اختبار المستوى B1",
+   "minutes": 20,
+   "aboutEn": "20 questions: vocabulary, grammar, reading and listening. A score of 14 or more means you are ready for B2.",
+   "aboutAr": "٢٠ سؤال: مفردات، قواعد، قراءة واستماع. نتيجة ١٤ أو أكتر معناها إنك جاهز لـ B2.",
+   "passMark": 14,
+   "sections": [
+    {
+     "name": "Vocabulary",
+     "nameAr": "المفردات",
+     "questions": [
+      {
+       "q": "The rent is high, so we need to make a monthly ___.",
+       "options": [
+        "budget",
+        "debt",
+        "loan",
+        "income"
+       ],
+       "answer": 0,
+       "explain": "A budget is a plan for spending.",
+       "explainAr": "budget هي خطة الصرف."
+      },
+      {
+       "q": "He worked sixty hours a week and eventually ___.",
+       "options": [
+        "burned out",
+        "signed up",
+        "checked in",
+        "cut down"
+       ],
+       "answer": 0,
+       "explain": "Burn out = become exhausted from overwork.",
+       "explainAr": "burn out = يتنهك من كتر الشغل."
+      },
+      {
+       "q": "A good journalist always checks the ___.",
+       "options": [
+        "headline",
+        "source",
+        "bias",
+        "coverage"
+       ],
+       "answer": 1,
+       "explain": "You check the source of the information.",
+       "explainAr": "بتتأكد من مصدر المعلومة."
+      },
+      {
+       "q": "The flight was cancelled and we were ___ at the airport for a day.",
+       "options": [
+        "stranded",
+        "delayed",
+        "complained",
+        "flexible"
+       ],
+       "answer": 0,
+       "explain": "Stranded = unable to continue your journey.",
+       "explainAr": "stranded = عالق مش قادر يكمل."
+      },
+      {
+       "q": "Free apps often collect your ___, which is why they are free.",
+       "options": [
+        "data",
+        "bias",
+        "routine",
+        "waste"
+       ],
+       "answer": 0,
+       "explain": "They collect data, and that is the price.",
+       "explainAr": "بيجمعوا بياناتك، وده التمن."
+      }
+     ]
+    },
+    {
+     "name": "Grammar",
+     "nameAr": "القواعد",
+     "questions": [
+      {
+       "q": "I ___ here since 2021.",
+       "options": [
+        "work",
+        "worked",
+        "have worked",
+        "am working"
+       ],
+       "answer": 2,
+       "explain": "since + present perfect.",
+       "explainAr": "since + مضارع تام."
+      },
+      {
+       "q": "If you ___ the receipt, you can change it.",
+       "options": [
+        "will keep",
+        "keep",
+        "kept",
+        "are keeping"
+       ],
+       "answer": 1,
+       "explain": "After if, present simple.",
+       "explainAr": "بعد if مضارع بسيط."
+      },
+      {
+       "q": "If I ___ you, I would take the job.",
+       "options": [
+        "was",
+        "were",
+        "am",
+        "would be"
+       ],
+       "answer": 1,
+       "explain": "If I were you for advice.",
+       "explainAr": "If I were you للنصيحة."
+      },
+      {
+       "q": "The results ___ next Friday.",
+       "options": [
+        "will announce",
+        "will be announced",
+        "are announcing",
+        "announced"
+       ],
+       "answer": 1,
+       "explain": "Future passive: will be + past participle.",
+       "explainAr": "مستقبل مبني للمجهول."
+      },
+      {
+       "q": "The lights are off; they ___ gone out.",
+       "options": [
+        "must have",
+        "can't have",
+        "should have",
+        "might"
+       ],
+       "answer": 0,
+       "explain": "A confident guess about the past: must have.",
+       "explainAr": "تخمين واثق عن الماضي: must have."
+      }
+     ]
+    },
+    {
+     "name": "Reading",
+     "nameAr": "القراءة",
+     "questions": [
+      {
+       "q": "Read: \"I did not leave a job I loved. I left a job that had slowly stopped being the one I loved.\" What does the writer mean?",
+       "options": [
+        "She never liked the job",
+        "The job changed until it was no longer the same",
+        "She was dismissed",
+        "She regrets leaving"
+       ],
+       "answer": 1,
+       "explain": "The job itself changed over time.",
+       "explainAr": "الشغل نفسه اتغير مع الوقت."
+      },
+      {
+       "q": "Read: \"One dirty jar can spoil a whole bag of glass.\" What is the point?",
+       "options": [
+        "Glass is expensive",
+        "A single small mistake can ruin everything",
+        "Jars must be new",
+        "Bags are too big"
+       ],
+       "answer": 1,
+       "explain": "One small error spoils the whole bag.",
+       "explainAr": "غلطة صغيرة بتفسد الكيس كله."
+      },
+      {
+       "q": "Read: \"The game was free because I was not the customer. I was the product.\" What is meant?",
+       "options": [
+        "He paid with his data",
+        "He sold the game",
+        "He worked for free",
+        "The game was a gift"
+       ],
+       "answer": 0,
+       "explain": "His data was the price.",
+       "explainAr": "بياناته هي اللي كانت التمن."
+      },
+      {
+       "q": "Read: \"It is the place where the street meets.\" What does this say about the shop?",
+       "options": [
+        "It is a business only",
+        "It is a social centre for the neighbourhood",
+        "It is closing",
+        "It is a museum"
+       ],
+       "answer": 1,
+       "explain": "People meet there; it is more than a business.",
+       "explainAr": "الناس بتتقابل فيه، فهو أكتر من مشروع."
+      },
+      {
+       "q": "Read: \"Recognising is not speaking. Nobody had told me that.\" What did the writer learn?",
+       "options": [
+        "Apps are useless",
+        "Understanding words is different from producing them",
+        "Italian is easy",
+        "She was too old to learn"
+       ],
+       "answer": 1,
+       "explain": "She could recognise but not speak.",
+       "explainAr": "كانت بتعرف الكلمات لكن مش بتقدر تتكلم."
+      }
+     ]
+    },
+    {
+     "name": "Listening",
+     "nameAr": "الاستماع",
+     "questions": [
+      {
+       "q": "In the airport conversation, why is the passenger entitled to compensation?",
+       "options": [
+        "The delay is over five hours",
+        "He lost his luggage",
+        "He missed the flight",
+        "He is a frequent flyer"
+       ],
+       "answer": 0,
+       "explain": "Because the delay is over five hours.",
+       "explainAr": "لأن التأخير أكتر من خمس ساعات."
+      },
+      {
+       "q": "What is the doctor's first advice?",
+       "options": [
+        "Change jobs",
+        "Cut down on coffee after noon",
+        "Take sleeping pills",
+        "Exercise more"
+       ],
+       "answer": 1,
+       "explain": "Cut down after noon for two weeks.",
+       "explainAr": "يقلل القهوة بعد الضهر لمدة أسبوعين."
+      },
+      {
+       "q": "According to the recycling manager, what is the biggest problem?",
+       "options": [
+        "People do not care",
+        "The truck sometimes misses a week",
+        "There is no glass",
+        "The bins are too small"
+       ],
+       "answer": 1,
+       "explain": "When the truck misses a week, people stop separating.",
+       "explainAr": "لما العربية ماتجيش أسبوع، الناس بتبطل تفصل."
+      },
+      {
+       "q": "In the film argument, what do both friends agree about?",
+       "options": [
+        "The story",
+        "The acting",
+        "The ending",
+        "The director"
+       ],
+       "answer": 1,
+       "explain": "Both agree the acting was excellent.",
+       "explainAr": "اتفقوا إن التمثيل ممتاز."
+      },
+      {
+       "q": "What does the recycling manager ask listeners to do?",
+       "options": [
+        "Buy less plastic",
+        "Rinse the containers",
+        "Call the council",
+        "Use paper bags"
+       ],
+       "answer": 1,
+       "explain": "Rinse the containers, because one dirty jar spoils a bag.",
+       "explainAr": "يغسلوا العلب، لأن برطمان وسخ بيفسد الكيس."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

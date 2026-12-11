@@ -1,0 +1,91 @@
+{
+ "level": "b1",
+ "noteEn": "Correction here is done on your device: it checks spelling against the course dictionary, capital letters, punctuation, sentence length and repeated words. An AI writing corrector is not connected, so we do not pretend to give one.",
+ "noteAr": "التصحيح هنا بيحصل على جهازك: بيتأكد من الإملاء من قاموس الكورس، والحروف الكبيرة، والعلامات، وطول الجمل، وتكرار الكلمات. مصحح كتابة بالذكاء الاصطناعي مش متوصل، فإحنا مش بندّعي إننا بنقدمه.",
+ "tasks": [
+  {
+   "id": "b1-opinion-paragraph",
+   "title": "An opinion paragraph",
+   "titleAr": "فقرة رأي",
+   "promptEn": "Write about 120 words: should companies let staff work from home? Give your opinion, one reason for it, and one argument against it that you answer.",
+   "promptAr": "اكتب حوالي ١٢٠ كلمة: هل الشركات تسيب الموظفين يشتغلوا من البيت؟ قول رأيك، وسبب واحد معاه، وحجة ضد رأيك وردّ عليها.",
+   "minWords": 110,
+   "checklistEn": [
+    "A clear opinion in the first two lines",
+    "One reason with because",
+    "One counter-argument with on the other hand",
+    "A conclusion that repeats your position"
+   ],
+   "checklistAr": [
+    "رأي واضح في أول سطرين",
+    "سبب واحد بـ because",
+    "حجة مضادة بـ on the other hand",
+    "خاتمة تعيد موقفك"
+   ],
+   "model": "In my opinion, companies should let staff work from home two or three days a week. The main reason is time: my colleague saves two hours of commuting every day, and she uses that time to sleep and to study. On the other hand, some managers argue that teams work better together in one place, and I agree that new employees need to be in the office at the beginning. However, this is a problem of planning, not a reason to refuse flexible work. If a company organises one fixed day when everybody is present, the team keeps its contact and the staff keep their time. For that reason, I believe flexible work is better for both sides."
+  },
+  {
+   "id": "b1-formal-email",
+   "title": "A formal email of complaint",
+   "titleAr": "إيميل شكوى رسمي",
+   "promptEn": "Write an email to a hotel (about 130 words). Your room was noisy, the air conditioning did not work, and you were moved at midnight. Ask for a partial refund.",
+   "promptAr": "اكتب إيميل لفندق (حوالي ١٣٠ كلمة). الأوضة كانت فيها دوشة، والتكييف مش شغال، واتنقلت نص الليل. اطلب استرداد جزء من الفلوس.",
+   "minWords": 110,
+   "checklistEn": [
+    "Dear Sir or Madam and a clear subject line",
+    "The facts in order, in the past simple",
+    "One polite request with could/would",
+    "Yours faithfully + your name"
+   ],
+   "checklistAr": [
+    "Dear Sir or Madam وعنوان واضح",
+    "الوقائع بالترتيب بالماضي البسيط",
+    "طلب مؤدب بـ could/would",
+    "Yours faithfully واسمك"
+   ],
+   "model": "Dear Sir or Madam, I am writing about my stay in room 412 from 3 to 5 May. On the first night, the room was very noisy because of work in the street, and the air conditioning did not work. I reported the problem at reception at ten o'clock. At midnight, a member of staff moved me to a smaller room on the second floor, which I accepted because I had an early meeting. I would be grateful if you could offer a partial refund for the first night, as the room I paid for was not usable. I have attached the booking confirmation and the receipt. I look forward to your reply. Yours faithfully, Hana Saleh"
+  },
+  {
+   "id": "b1-short-story",
+   "title": "A story with a turning point",
+   "titleAr": "حكاية فيها نقطة تحول",
+   "promptEn": "Write a story of about 140 words about a decision that changed something. Use the past simple, one past continuous sentence, and one sentence with 'because' and one with 'although'.",
+   "promptAr": "اكتب حكاية حوالي ١٤٠ كلمة عن قرار غيّر حاجة. استخدم الماضي البسيط، وجملة ماضي مستمر، وجملة بـ because وجملة بـ although.",
+   "minWords": 120,
+   "checklistEn": [
+    "A clear turning point",
+    "One past continuous sentence",
+    "because and although used correctly",
+    "A last line that shows the result"
+   ],
+   "checklistAr": [
+    "نقطة تحول واضحة",
+    "جملة ماضي مستمر",
+    "because و although مستخدمين صح",
+    "جملة أخيرة توضح النتيجة"
+   ],
+   "model": "Two years ago I was working in a job I did not enjoy. I was sitting on the bus one morning, looking at the same street, when I understood that nothing would change by itself. That evening I applied for a course in accounting, although I had never studied anything similar and I was afraid of the maths. The first month was hard because I finished work at seven and the classes started at six. I watched the recordings at night and did the exercises on Friday mornings. Six months later I passed the first exam. I did not leave my job immediately, but I stopped feeling stuck, and that was the real change."
+  },
+  {
+   "id": "b1-review",
+   "title": "A short review",
+   "titleAr": "مراجعة قصيرة",
+   "promptEn": "Write a review of about 120 words of a film, series or book. Describe it briefly, say what worked and what did not, and give it a score out of five.",
+   "promptAr": "اكتب مراجعة حوالي ١٢٠ كلمة لفيلم أو مسلسل أو كتاب. اوصفه باختصار، قول إيه اللي عجبك وإيه اللي لأ، واديه تقييم من خمسة.",
+   "minWords": 100,
+   "checklistEn": [
+    "What it is and who it is for",
+    "One thing that works, one that does not",
+    "At least two adjectives",
+    "A score and a recommendation"
+   ],
+   "checklistAr": [
+    "إيه هو ولمين",
+    "حاجة ناجحة وحاجة لأ",
+    "صفة أو اتنين على الأقل",
+    "تقييم وتوصية"
+   ],
+   "model": "I watched the six-part series 'The Quiet Office' last month. It follows four people who work in the same company but never meet, and it is much funnier than the description suggests. What works best is the dialogue: the characters talk like real people, and the silences are used well. What does not work is the last episode, which explains too much and answers questions that the audience could answer alone. The acting is excellent, especially from the youngest member of the cast. I would give it four out of five. If you like slow stories with sharp humour, watch it on a rainy weekend."
+  }
+ ]
+}

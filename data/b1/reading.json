@@ -1,0 +1,497 @@
+{
+ "level": "b1",
+ "pieces": [
+  {
+   "id": "village-without-plastic",
+   "title": "The Village That Said No to Plastic",
+   "summary": "A fishing village banned plastic bags and discovered that the hardest part was not the rule.",
+   "minutes": 3,
+   "accent": "en-GB",
+   "words": [
+    "plastic",
+    "recycle",
+    "waste",
+    "pollution",
+    "renewable"
+   ],
+   "paragraphs": [
+    "Three years ago, the beach in El Qantara was covered in plastic. Fishermen pulled bottles out of their nets every morning, and the small school had to close its windows when the wind brought rubbish from the sea. The village council met in the spring and made a decision that surprised everybody: no plastic bags would be sold inside the village from the first of June.",
+    "The first month was difficult. The two small shops lost customers, and the fishermen complained that paper bags broke in the water. A local woman, Amal, started making cloth bags from old curtains and sold them for five pounds each. Within six weeks she had sold four hundred, and two other women joined her. The shops began to order cloth bags instead of plastic ones because, they said, customers now asked for them.",
+    "The rule alone did not clean the beach. What changed behaviour was a school project: every class adopted a hundred metres of beach and counted what they found. The numbers were written on a board in the square, and everybody could see them. In the first month the children found 2,400 pieces of plastic; by the end of the year the number was under 200.",
+    "The village is not perfect. Some families still burn their rubbish, and the nearest recycling centre is forty kilometres away, so glass and metal are collected once a month by a truck that often arrives late. But the beach is clean enough for children to swim again, and three neighbouring villages have asked how the system works. Amal's answer is always the same: \"Start with the bags, then find one person who will not give up.\""
+   ],
+   "questions": [
+    {
+     "q": "What did the village council decide?",
+     "options": [
+      "To close the school",
+      "To ban plastic bags in the village",
+      "To build a recycling centre",
+      "To stop fishing for a year"
+     ],
+     "answer": 1,
+     "explain": "No plastic bags would be sold inside the village from the first of June.",
+     "explainAr": "قرروا منع بيع شنط البلاستيك في القرية من أول يونيو."
+    },
+    {
+     "q": "Why was the first month difficult?",
+     "options": [
+      "The shops lost customers and paper bags broke",
+      "The beach got dirtier",
+      "The council changed its mind",
+      "Nobody wanted cloth bags"
+     ],
+     "answer": 0,
+     "explain": "Shops lost customers and fishermen complained that paper bags broke.",
+     "explainAr": "المحلات خسرت زباين والصيادين اشتكوا من ورق الشنط."
+    },
+    {
+     "q": "What did the school project do?",
+     "options": [
+      "It sold cloth bags",
+      "It counted the plastic on the beach and showed the numbers",
+      "It cleaned the whole beach in one day",
+      "It wrote to the council"
+     ],
+     "answer": 1,
+     "explain": "Classes adopted parts of the beach and the numbers were written on a board.",
+     "explainAr": "الفصول تبنّت أجزاء من الشاطئ والأرقام اتكتبت على لوحة."
+    },
+    {
+     "q": "What problem does the village still have?",
+     "options": [
+      "Nobody recycles",
+      "Rubbish is still burned and recycling collection is unreliable",
+      "The beach is still full of bottles",
+      "The shops sell plastic again"
+     ],
+     "answer": 1,
+     "explain": "Some families burn rubbish and the recycling truck often arrives late.",
+     "explainAr": "بعض الأسر بتحرق الزبالة وعربية إعادة التدوير بتتأخر."
+    },
+    {
+     "q": "What is Amal's advice to other villages?",
+     "options": [
+      "Wait for the government",
+      "Start with the bags and find one determined person",
+      "Ban fishing",
+      "Buy a recycling truck"
+     ],
+     "answer": 1,
+     "explain": "Her answer: start with the bags, then find one person who will not give up.",
+     "explainAr": "نصيحتها: ابدأ بالشنط، وبعدين لاقي شخص مبيستسلمش."
+    }
+   ]
+  },
+  {
+   "id": "why-i-left-a-job-i-loved",
+   "title": "Why I Left a Job I Loved",
+   "summary": "A teacher explains a decision that looked strange to everyone around her.",
+   "minutes": 3,
+   "accent": "en-US",
+   "words": [
+    "burn out",
+    "resign",
+    "commute",
+    "flexible",
+    "promotion"
+   ],
+   "paragraphs": [
+    "I taught at the same school for nine years, and for the first seven I loved it. My students were curious, my colleagues were kind, and I could walk to work in twelve minutes. People who knew me assumed I would stay until I retired.",
+    "Then the school grew. We went from four hundred students to eleven hundred in two years, and the number of teachers did not grow with them. My classes had thirty-eight children. I marked essays until midnight, and I started to forget things: a parent's name, a meeting, my sister's birthday. I told myself that this was normal, that everybody works hard, that I should be grateful.",
+    "In January I became ill for three weeks. The doctor did not say anything dramatic. She asked me how I slept, and I realised I could not remember the last night I had slept without waking up at four in the morning. That conversation was the first honest one I had had with myself in two years. I was not lazy or ungrateful; I was burning out.",
+    "I resigned in March. My mother cried, two colleagues stopped speaking to me, and one friend said I had thrown away a good position. Six months later I teach part-time at a smaller school, I earn less, and my commute is fifty minutes. On the other hand, I sleep seven hours, I read again, and I am a better teacher in four hours than I was in eight. I did not leave a job I loved. I left a job that had slowly stopped being the one I loved."
+   ],
+   "questions": [
+    {
+     "q": "How long did the writer teach at the same school?",
+     "options": [
+      "Four years",
+      "Seven years",
+      "Nine years",
+      "Eleven years"
+     ],
+     "answer": 2,
+     "explain": "\"I taught at the same school for nine years.\"",
+     "explainAr": "درّست في نفس المدرسة تسع سنين."
+    },
+    {
+     "q": "What changed at the school?",
+     "options": [
+      "The building was sold",
+      "Student numbers grew but teacher numbers did not",
+      "The salary was cut",
+      "The students became rude"
+     ],
+     "answer": 1,
+     "explain": "Four hundred students became eleven hundred, but not more teachers.",
+     "explainAr": "الطلبة زادوا من ٤٠٠ لـ ١١٠٠ والمعلمين ما زادوش."
+    },
+    {
+     "q": "What made her face the problem?",
+     "options": [
+      "A conversation with the doctor about sleep",
+      "A letter from her mother",
+      "A promotion she did not get",
+      "A new head teacher"
+     ],
+     "answer": 0,
+     "explain": "The doctor asked how she slept, and she could not remember sleeping well.",
+     "explainAr": "الدكتورة سألتها عن نومها، وساعتها أدركت إنها مش بتنم كويس."
+    },
+    {
+     "q": "How do people react to her decision?",
+     "options": [
+      "Everyone supports it",
+      "Some cry, some stop speaking to her, one says she wasted a position",
+      "Nobody notices",
+      "Her students complain"
+     ],
+     "answer": 1,
+     "explain": "Her mother cried, two colleagues stopped speaking to her, a friend said she threw away a good position.",
+     "explainAr": "أمها عيّطت، اتنين من الزمايل بطّلوا يكلموها، وصاحب قال إنها رمت منصب كويس."
+    },
+    {
+     "q": "How does she describe her decision at the end?",
+     "options": [
+      "She left a job she loved",
+      "She left a job that had stopped being the one she loved",
+      "She regrets leaving",
+      "She wants to go back"
+     ],
+     "answer": 1,
+     "explain": "The last sentence makes exactly this distinction.",
+     "explainAr": "آخر جملة بتفرّق بين الاتنين بوضوح."
+    }
+   ]
+  },
+  {
+   "id": "the-man-who-fixed-bicycles",
+   "title": "The Man Who Fixed Bicycles",
+   "summary": "A small repair shop becomes the centre of a neighbourhood, and then the rent goes up.",
+   "minutes": 3,
+   "accent": "en-GB",
+   "words": [
+    "staff",
+    "income",
+    "afford",
+    "debt",
+    "flexible"
+   ],
+   "paragraphs": [
+    "Hassan's shop is two metres wide and full of bicycles. He has repaired them in the same street for twenty-six years, and he can tell you which child learned to ride on which bike. People bring him coffee. Children bring him broken toys, which he fixes for nothing.",
+    "The shop does not make much money. Hassan repairs about eight bicycles a day in summer and three in winter, and the average repair costs forty pounds. His income is enough for his family, but not enough for the new rent. Last year the landlord raised it by sixty per cent, and Hassan spent four months deciding what to do.",
+    "He thought about closing. He thought about moving to a cheaper street, but his customers walk to him, and half of them are children. In the end he did something that surprised his neighbours: he asked his regular customers for help. Two hundred people signed a letter to the landlord, and a young woman who works in a bank helped him write a business plan for a small repair service that comes to people's homes.",
+    "The landlord did not lower the rent, but he agreed to a five-year contract with smaller increases. Hassan now has one employee, a sixteen-year-old who is learning the work, and a small van he uses on Saturdays. He still fixes toys for free. \"The shop is not a business,\" he says. \"It is the place where the street meets.\""
+   ],
+   "questions": [
+    {
+     "q": "How long has Hassan worked in that street?",
+     "options": [
+      "Sixteen years",
+      "Twenty years",
+      "Twenty-six years",
+      "Thirty years"
+     ],
+     "answer": 2,
+     "explain": "\"He has repaired them in the same street for twenty-six years.\"",
+     "explainAr": "بيصلّح العجل في نفس الشارع ٢٦ سنة."
+    },
+    {
+     "q": "Why was the shop in danger?",
+     "options": [
+      "Nobody rides bicycles",
+      "The landlord raised the rent by sixty per cent",
+      "Hassan became ill",
+      "A new shop opened"
+     ],
+     "answer": 1,
+     "explain": "The rent went up by sixty per cent last year.",
+     "explainAr": "الإيجار زاد ٦٠٪ السنة اللي فاتت."
+    },
+    {
+     "q": "What did his customers do?",
+     "options": [
+      "They stopped coming",
+      "Two hundred signed a letter to the landlord",
+      "They bought the shop",
+      "They complained to the council"
+     ],
+     "answer": 1,
+     "explain": "Two hundred people signed a letter to the landlord.",
+     "explainAr": "٢٠٠ واحد وقّعوا خطاب لصاحب العقار."
+    },
+    {
+     "q": "What was the result of the negotiation?",
+     "options": [
+      "The rent was lowered",
+      "A five-year contract with smaller increases",
+      "Hassan closed the shop",
+      "He moved to a new street"
+     ],
+     "answer": 1,
+     "explain": "The landlord agreed to a five-year contract with smaller increases.",
+     "explainAr": "صاحب العقار وافق على عقد خمس سنين بزيادات أصغر."
+    },
+    {
+     "q": "What does Hassan say the shop really is?",
+     "options": [
+      "A business",
+      "A place where the street meets",
+      "A museum of bicycles",
+      "A school for children"
+     ],
+     "answer": 1,
+     "explain": "His last words: it is the place where the street meets.",
+     "explainAr": "كلامه الأخير: هو المكان اللي الشارع بيتقابل فيه."
+    }
+   ]
+  },
+  {
+   "id": "a-letter-to-the-editor",
+   "title": "A Letter to the Editor",
+   "summary": "A reader disagrees with a newspaper's coverage of a local decision, and writes about it.",
+   "minutes": 3,
+   "accent": "en-US",
+   "words": [
+    "headline",
+    "source",
+    "coverage",
+    "bias",
+    "rumour"
+   ],
+   "paragraphs": [
+    "Dear Editor, I have read your newspaper for eighteen years, and I have never written to you before. Last Tuesday's headline about the new bus route was \"Commuters Angry at Council\". The article under it quoted two people, both of whom live on the same street, and neither of whom uses the bus.",
+    "I am not writing to defend the council. The new route is not perfect: it removes the stop outside the hospital, and that is a real problem for older passengers. I am writing because the coverage did not mention this at all. Instead, the article repeated a rumour that the council had not consulted anyone, which is untrue: three public meetings took place in June and July, and the minutes are on the council's website.",
+    "A newspaper does not have to agree with the council. It does have to tell readers where its information comes from. When a headline is written before the facts are checked, readers cannot judge the decision for themselves, and they start to trust the loudest voice instead of the best evidence. That is how a small mistake becomes a public belief.",
+    "I would like to suggest something practical. Print the source for every claim in the first paragraph, as some papers already do. It takes one line and it would change the way your readers argue with each other. I will keep reading either way, because a newspaper that makes mistakes is still better than no newspaper at all."
+   ],
+   "questions": [
+    {
+     "q": "Why is the reader writing?",
+     "options": [
+      "To defend the council",
+      "To complain about the article's coverage",
+      "To ask for a job",
+      "To cancel the newspaper"
+     ],
+     "answer": 1,
+     "explain": "The reader objects to how the story was covered.",
+     "explainAr": "الكاتب معترض على طريقة تغطية الخبر."
+    },
+    {
+     "q": "What real problem does the new route have?",
+     "options": [
+      "It costs too much",
+      "It removes the stop outside the hospital",
+      "It is too slow",
+      "It starts too early"
+     ],
+     "answer": 1,
+     "explain": "The route removes the hospital stop, which matters for older passengers.",
+     "explainAr": "الخط الجديد شال المحطة اللي قدام المستشفى."
+    },
+    {
+     "q": "What did the article get wrong?",
+     "options": [
+      "The number of buses",
+      "It repeated a rumour that nobody was consulted",
+      "The name of the council",
+      "The date of the meetings"
+     ],
+     "answer": 1,
+     "explain": "Three public meetings did take place, so the rumour was untrue.",
+     "explainAr": "في تلات اجتماعات عامة فعلاً، فالإشاعة غلط."
+    },
+    {
+     "q": "What does the reader suggest?",
+     "options": [
+      "Print the source for every claim in the first paragraph",
+      "Stop writing about the council",
+      "Hold more meetings",
+      "Interview more commuters"
+     ],
+     "answer": 0,
+     "explain": "Print the source for every claim in the first paragraph.",
+     "explainAr": "يطبعوا المصدر لكل معلومة في أول فقرة."
+    },
+    {
+     "q": "How does the reader feel about the newspaper overall?",
+     "options": [
+      "He will stop reading",
+      "He will keep reading because a newspaper with mistakes is better than none",
+      "He wants it closed",
+      "He has no opinion"
+     ],
+     "answer": 1,
+     "explain": "The final sentence says he will keep reading either way.",
+     "explainAr": "آخر جملة بتقول إنه هيفضل يقرأ برضه."
+    }
+   ]
+  },
+  {
+   "id": "learning-italian-at-fifty",
+   "title": "Learning Italian at Fifty",
+   "summary": "A woman starts a new language at fifty and finds that the method matters more than the age.",
+   "minutes": 3,
+   "accent": "en-GB",
+   "words": [
+    "revise",
+    "tutor",
+    "qualification",
+    "routine",
+    "hand in"
+   ],
+   "paragraphs": [
+    "When my children left home, I decided to learn Italian. I had wanted to do it since I was nineteen, when I spent a summer in Naples and could only say thank you and sorry. My daughter laughed when I told her. \"Mum, languages are for young brains,\" she said. She was wrong, but she was not completely wrong: it was harder than it would have been at nineteen, and I had to learn how to learn again.",
+    "The first method failed. I downloaded an app and used it for twenty minutes a day for three months. I could recognise words on a screen, but when a real Italian asked me a question in a café, I froze. Recognising is not speaking. Nobody had told me that.",
+    "The second method worked. I found a tutor who lives in Bologna and we meet online twice a week for thirty minutes. She does not let me prepare sentences before the lesson, which was uncomfortable at first. She asks a question, I answer badly, she corrects one thing, and we continue. I also write a short text every Friday and hand it in to her; she sends it back with three corrections, never thirty.",
+    "After eighteen months I passed a B1 exam. I am not fluent, and I still speak slowly, but in September I ordered dinner in Rome, argued about football with a taxi driver, and understood the answer. The qualification is on my wall; the real result is that I am no longer afraid of being wrong in another language."
+   ],
+   "questions": [
+    {
+     "q": "Why did she decide to learn Italian?",
+     "options": [
+      "For her job",
+      "She had wanted to since she was nineteen",
+      "Her daughter asked her to",
+      "She was moving to Rome"
+     ],
+     "answer": 1,
+     "explain": "She had wanted to do it since she was nineteen.",
+     "explainAr": "كانت عايزة تتعلمه من وهي عندها ١٩ سنة."
+    },
+    {
+     "q": "Why did the app method fail?",
+     "options": [
+      "It was too expensive",
+      "She could recognise words but could not speak",
+      "She did not use it every day",
+      "The app was in English"
+     ],
+     "answer": 1,
+     "explain": "\"I could recognise words on a screen, but when a real Italian asked me a question, I froze.\"",
+     "explainAr": "كانت بتعرف الكلمات على الشاشة لكن مش بتقدر تتكلم."
+    },
+    {
+     "q": "What does her tutor do that helped most?",
+     "options": [
+      "She prepares sentences for her",
+      "She asks questions and corrects only one thing at a time",
+      "She gives thirty corrections per text",
+      "She speaks only English"
+     ],
+     "answer": 1,
+     "explain": "One question, one correction, then continue; and only three corrections per text.",
+     "explainAr": "سؤال، تصحيح واحد، وبعدين تكمل؛ وتلات تصحيحات بس في النص."
+    },
+    {
+     "q": "How often do they meet?",
+     "options": [
+      "Every day",
+      "Twice a week for thirty minutes",
+      "Once a month",
+      "Three times a week for an hour"
+     ],
+     "answer": 1,
+     "explain": "\"We meet online twice a week for thirty minutes.\"",
+     "explainAr": "بيتقابلوا أونلاين مرتين في الأسبوع نص ساعة."
+    },
+    {
+     "q": "What does she consider the real result?",
+     "options": [
+      "The qualification on the wall",
+      "Not being afraid of being wrong in another language",
+      "Speaking fluently",
+      "Passing a C1 exam"
+     ],
+     "answer": 1,
+     "explain": "The real result is that she is no longer afraid of being wrong.",
+     "explainAr": "النتيجة الحقيقية إنها بقت مش خايفة تغلط في لغة تانية."
+    }
+   ]
+  },
+  {
+   "id": "the-cost-of-free-apps",
+   "title": "The Cost of Free Apps",
+   "summary": "A teenager reads the terms of a free game and explains what he found to his father.",
+   "minutes": 3,
+   "accent": "en-US",
+   "words": [
+    "privacy",
+    "data",
+    "algorithm",
+    "sign up",
+    "device"
+   ],
+   "paragraphs": [
+    "My father asked me why I had deleted a game he had paid nothing for. \"It was free,\" he said. \"What did you lose?\" I showed him the terms of service, which are nineteen pages long and which I had never read either, until my cousin told me to look at section seven.",
+    "Section seven explains that the game collects the device's location, the names of other apps on the phone, and a list of every website visited in the last thirty days. It also says that this data may be shared with \"partners\". The game was free because I was not the customer. I was the product.",
+    "This is not a secret, and it is not only games. Two of the apps I use every day ask for access to my contacts, my photos and my microphone. One of them asked for the microphone while I was asleep, which I know because my phone shows a small green dot when it is recording.",
+    "I am not suggesting that everybody should delete everything. I still use three social apps, and I still sign up for free services when they are useful. But I now read section seven, I turn off what I do not need, and I ask one question before I download anything: if this is free, what am I paying with? My father laughed at first. Then he asked me to check his phone."
+   ],
+   "questions": [
+    {
+     "q": "Why did the writer delete the game?",
+     "options": [
+      "It was boring",
+      "He read what data it collected",
+      "It cost too much",
+      "It did not work"
+     ],
+     "answer": 1,
+     "explain": "He read section seven of the terms of service.",
+     "explainAr": "قرا القسم السابع من شروط الاستخدام."
+    },
+    {
+     "q": "What does the game collect?",
+     "options": [
+      "Only the player's name",
+      "Location, other apps and websites visited",
+      "Nothing important",
+      "Only photos"
+     ],
+     "answer": 1,
+     "explain": "Location, names of other apps, and websites visited in the last thirty days.",
+     "explainAr": "الموقع وأسماء التطبيقات والمواقع اللي اتزارت."
+    },
+    {
+     "q": "What does \"I was the product\" mean?",
+     "options": [
+      "He sold the game",
+      "His data was what the company sold",
+      "He paid for the game",
+      "He worked for the company"
+     ],
+     "answer": 1,
+     "explain": "The game was free because his data had value to the company.",
+     "explainAr": "اللعبة كانت مجانية لأن بياناته هي اللي ليها قيمة للشركة."
+    },
+    {
+     "q": "What does the green dot on his phone show?",
+     "options": [
+      "A new message",
+      "That the microphone is recording",
+      "The battery level",
+      "A software update"
+     ],
+     "answer": 1,
+     "explain": "The phone shows a green dot when it is recording.",
+     "explainAr": "النقطة الخضرا بتظهر لما الجهاز بيسجّل."
+    },
+    {
+     "q": "What is his advice?",
+     "options": [
+      "Delete every app",
+      "Read the terms, turn off what you do not need, and ask what you are paying with",
+      "Pay for everything",
+      "Never use the internet"
+     ],
+     "answer": 1,
+     "explain": "Read section seven, turn off what is unnecessary, ask what you pay with.",
+     "explainAr": "اقرا الشروط، اقفل اللي مش محتاجه، واسأل نفسك بتدفع بإيه."
+    }
+   ]
+  }
+ ]
+}

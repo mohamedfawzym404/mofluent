@@ -1,0 +1,537 @@
+{
+ "level": "b1",
+ "topics": [
+  {
+   "id": "opinions",
+   "en": "Opinions & Arguments",
+   "ar": "الآراء والنقاش"
+  },
+  {
+   "id": "worklife",
+   "en": "Work & Balance",
+   "ar": "الشغل والتوازن"
+  },
+  {
+   "id": "money",
+   "en": "Money & Budgets",
+   "ar": "الفلوس والميزانية"
+  },
+  {
+   "id": "health",
+   "en": "Health & Habits",
+   "ar": "الصحة والعادات"
+  },
+  {
+   "id": "environment",
+   "en": "Environment",
+   "ar": "البيئة"
+  },
+  {
+   "id": "media",
+   "en": "News & Media",
+   "ar": "الأخبار والإعلام"
+  },
+  {
+   "id": "travel-problems",
+   "en": "Travel Problems",
+   "ar": "مشاكل السفر"
+  },
+  {
+   "id": "relationships",
+   "en": "People & Relationships",
+   "ar": "الناس والعلاقات"
+  },
+  {
+   "id": "education",
+   "en": "Study & Qualifications",
+   "ar": "الدراسة والشهادات"
+  },
+  {
+   "id": "digital",
+   "en": "Digital Life",
+   "ar": "الحياة الرقمية"
+  }
+ ],
+ "words": [
+  {
+   "word": "argue",
+   "type": "verb",
+   "ar": "يُجادل / يقول رأيه بحجة",
+   "topic": "opinions",
+   "example": "She argued that the new road would bring more traffic.",
+   "exampleAr": "جادلت إن الطريق الجديد هيجيب زحمة أكتر."
+  },
+  {
+   "word": "agree",
+   "type": "verb",
+   "ar": "يوافق",
+   "topic": "opinions",
+   "example": "I agree with you about the price, but not the quality.",
+   "exampleAr": "أنا موافق معاك في السعر، لكن مش في الجودة."
+  },
+  {
+   "word": "disagree",
+   "type": "verb",
+   "ar": "يختلف في الرأي",
+   "topic": "opinions",
+   "example": "We disagree about the best way to learn vocabulary.",
+   "exampleAr": "إحنا مختلفين في أحسن طريقة لتعلم المفردات."
+  },
+  {
+   "word": "evidence",
+   "type": "noun",
+   "ar": "دليل",
+   "topic": "opinions",
+   "example": "There is no evidence that the machine is safe.",
+   "exampleAr": "مفيش دليل إن الماكينة آمنة."
+  },
+  {
+   "word": "point of view",
+   "type": "noun",
+   "ar": "وجهة نظر",
+   "topic": "opinions",
+   "example": "From my point of view, the second plan is simpler.",
+   "exampleAr": "من وجهة نظري، الخطة التانية أبسط."
+  },
+  {
+   "word": "on the other hand",
+   "type": "phrase",
+   "ar": "من ناحية تانية",
+   "topic": "opinions",
+   "example": "The flat is small; on the other hand, it is very cheap.",
+   "exampleAr": "الشقة صغيرة؛ من ناحية تانية، هي رخيصة جدًا."
+  },
+  {
+   "word": "promotion",
+   "type": "noun",
+   "ar": "ترقية",
+   "topic": "worklife",
+   "example": "She got a promotion after two years in the company.",
+   "exampleAr": "خدت ترقية بعد سنتين في الشركة."
+  },
+  {
+   "word": "resign",
+   "type": "verb",
+   "ar": "يستقيل",
+   "topic": "worklife",
+   "example": "He resigned because the hours were impossible.",
+   "exampleAr": "استقال لأن ساعات الشغل كانت مستحيلة."
+  },
+  {
+   "word": "burn out",
+   "type": "phrasal verb",
+   "ar": "يتنهك من الشغل",
+   "topic": "worklife",
+   "example": "If you never take a break, you will burn out.",
+   "exampleAr": "لو ماتخدتش بريك، هتتنهك."
+  },
+  {
+   "word": "flexible",
+   "type": "adjective",
+   "ar": "مرن",
+   "topic": "worklife",
+   "example": "The company offers flexible working hours.",
+   "exampleAr": "الشركة بتوفر ساعات عمل مرنة."
+  },
+  {
+   "word": "commute",
+   "type": "noun",
+   "ar": "مشوار الشغل اليومي",
+   "topic": "worklife",
+   "example": "My commute takes ninety minutes each way.",
+   "exampleAr": "مشوار الشغل بياخد ٩٠ دقيقة كل اتجاه."
+  },
+  {
+   "word": "staff",
+   "type": "noun",
+   "ar": "الموظفين / فريق العمل",
+   "topic": "worklife",
+   "example": "The staff were friendly, but the service was slow.",
+   "exampleAr": "الموظفين كانوا ودودين، بس الخدمة كانت بطيئة."
+  },
+  {
+   "word": "budget",
+   "type": "noun",
+   "ar": "ميزانية",
+   "topic": "money",
+   "example": "We made a monthly budget and stopped eating out.",
+   "exampleAr": "عملنا ميزانية شهرية وبطلنا ناكل برة."
+  },
+  {
+   "word": "afford",
+   "type": "verb",
+   "ar": "يقدر يدفع تمن",
+   "topic": "money",
+   "example": "I cannot afford a new car this year.",
+   "exampleAr": "مش قادر أدفع تمن عربية جديدة السنة دي."
+  },
+  {
+   "word": "debt",
+   "type": "noun",
+   "ar": "دين",
+   "topic": "money",
+   "example": "He paid off his debt in eighteen months.",
+   "exampleAr": "سدّد دينه في ١٨ شهر."
+  },
+  {
+   "word": "save up",
+   "type": "phrasal verb",
+   "ar": "يجمّع فلوس",
+   "topic": "money",
+   "example": "We are saving up for a trip to Turkey.",
+   "exampleAr": "بنجمع فلوس لرحلة تركيا."
+  },
+  {
+   "word": "loan",
+   "type": "noun",
+   "ar": "قرض",
+   "topic": "money",
+   "example": "The bank refused the loan because she had no income.",
+   "exampleAr": "البنك رفض القرض لأن مفيش دخل ليها."
+  },
+  {
+   "word": "income",
+   "type": "noun",
+   "ar": "دخل",
+   "topic": "money",
+   "example": "Half of their income goes on rent.",
+   "exampleAr": "نص دخلهم بيروح في الإيجار."
+  },
+  {
+   "word": "cut down",
+   "type": "phrasal verb",
+   "ar": "يقلل",
+   "topic": "health",
+   "example": "I cut down on coffee and started sleeping better.",
+   "exampleAr": "قللت القهوة وبدأت أنام أحسن."
+  },
+  {
+   "word": "addicted",
+   "type": "adjective",
+   "ar": "مدمن / متعود عليه بشدة",
+   "topic": "health",
+   "example": "Many people are addicted to their phones without noticing.",
+   "exampleAr": "ناس كتير مدمنين موبايلاتهم من غير ما يلاحظوا."
+  },
+  {
+   "word": "balanced diet",
+   "type": "noun",
+   "ar": "أكل متوازن",
+   "topic": "health",
+   "example": "A balanced diet is cheaper than most people think.",
+   "exampleAr": "الأكل المتوازن أرخص مما الناس فاكرة."
+  },
+  {
+   "word": "stress",
+   "type": "noun",
+   "ar": "ضغط نفسي / توتر",
+   "topic": "health",
+   "example": "The stress of the exams gave him headaches.",
+   "exampleAr": "ضغط الامتحانات جابله صداع."
+  },
+  {
+   "word": "routine",
+   "type": "noun",
+   "ar": "روتين",
+   "topic": "health",
+   "example": "A simple morning routine changed how I work.",
+   "exampleAr": "روتين صباحي بسيط غيّر طريقة شغلي."
+  },
+  {
+   "word": "work out",
+   "type": "phrasal verb",
+   "ar": "يتمرن",
+   "topic": "health",
+   "example": "I work out three times a week at home.",
+   "exampleAr": "بتمرن تلات مرات في الأسبوع في البيت."
+  },
+  {
+   "word": "pollution",
+   "type": "noun",
+   "ar": "تلوث",
+   "topic": "environment",
+   "example": "Air pollution in the city gets worse in winter.",
+   "exampleAr": "تلوث الهوا في المدينة بيزيد في الشتا."
+  },
+  {
+   "word": "recycle",
+   "type": "verb",
+   "ar": "يعيد التدوير",
+   "topic": "environment",
+   "example": "Our building recycles paper and glass.",
+   "exampleAr": "عمارتنا بتعيد تدوير الورق والزجاج."
+  },
+  {
+   "word": "waste",
+   "type": "noun",
+   "ar": "مخلفات / هدر",
+   "topic": "environment",
+   "example": "The shop throws away a lot of food waste every day.",
+   "exampleAr": "المحل بيرمي مخلفات أكل كتير كل يوم."
+  },
+  {
+   "word": "climate",
+   "type": "noun",
+   "ar": "مناخ",
+   "topic": "environment",
+   "example": "The climate here is dry for eight months of the year.",
+   "exampleAr": "المناخ هنا جاف تمن شهور في السنة."
+  },
+  {
+   "word": "renewable",
+   "type": "adjective",
+   "ar": "متجدد (طاقة)",
+   "topic": "environment",
+   "example": "Renewable energy is now cheaper than coal in many countries.",
+   "exampleAr": "الطاقة المتجددة بقت أرخص من الفحم في بلاد كتير."
+  },
+  {
+   "word": "plastic",
+   "type": "noun",
+   "ar": "بلاستيك",
+   "topic": "environment",
+   "example": "The village banned plastic bags last year.",
+   "exampleAr": "القرية منعت شنط البلاستيك السنة اللي فاتت."
+  },
+  {
+   "word": "headline",
+   "type": "noun",
+   "ar": "عنوان الخبر",
+   "topic": "media",
+   "example": "The headline was exciting, but the story was boring.",
+   "exampleAr": "عنوان الخبر كان مثير، بس الموضوع نفسه ممل."
+  },
+  {
+   "word": "source",
+   "type": "noun",
+   "ar": "مصدر",
+   "topic": "media",
+   "example": "A good journalist always checks the source.",
+   "exampleAr": "الصحفي الشاطر بيتأكد من المصدر دايمًا."
+  },
+  {
+   "word": "rumour",
+   "type": "noun",
+   "ar": "إشاعة",
+   "topic": "media",
+   "example": "The rumour spread faster than the official news.",
+   "exampleAr": "الإشاعة انتشرت أسرع من الخبر الرسمي."
+  },
+  {
+   "word": "coverage",
+   "type": "noun",
+   "ar": "تغطية إعلامية",
+   "topic": "media",
+   "example": "The election got more coverage than the water crisis.",
+   "exampleAr": "الانتخابات خدت تغطية أكتر من أزمة المية."
+  },
+  {
+   "word": "journalist",
+   "type": "noun",
+   "ar": "صحفي",
+   "topic": "media",
+   "example": "The journalist interviewed twenty families in one week.",
+   "exampleAr": "الصحفي قابل ٢٠ أسرة في أسبوع واحد."
+  },
+  {
+   "word": "bias",
+   "type": "noun",
+   "ar": "تحيّز",
+   "topic": "media",
+   "example": "Readers noticed the bias in the report immediately.",
+   "exampleAr": "القرّاء لاحظوا التحيّز في التقرير على طول."
+  },
+  {
+   "word": "delay",
+   "type": "noun",
+   "ar": "تأخير",
+   "topic": "travel-problems",
+   "example": "The delay was four hours because of the storm.",
+   "exampleAr": "التأخير كان أربع ساعات بسبب العاصفة."
+  },
+  {
+   "word": "cancel",
+   "type": "verb",
+   "ar": "يلغي",
+   "topic": "travel-problems",
+   "example": "They cancelled the flight and sent us a message.",
+   "exampleAr": "ألغوا الطيارة وبعتوا لنا رسالة."
+  },
+  {
+   "word": "complain",
+   "type": "verb",
+   "ar": "يشتكي",
+   "topic": "travel-problems",
+   "example": "We complained at the desk and got a new room.",
+   "exampleAr": "اشتكينا في الاستقبال وخدنا أوضة تانية."
+  },
+  {
+   "word": "compensation",
+   "type": "noun",
+   "ar": "تعويض",
+   "topic": "travel-problems",
+   "example": "The airline paid compensation for the lost luggage.",
+   "exampleAr": "شركة الطيران دفعت تعويض عن الشنط المفقودة."
+  },
+  {
+   "word": "stranded",
+   "type": "adjective",
+   "ar": "عالق (مش قادر يكمل)",
+   "topic": "travel-problems",
+   "example": "Hundreds of passengers were stranded at the airport.",
+   "exampleAr": "مئات المسافرين كانوا عالقين في المطار."
+  },
+  {
+   "word": "check in",
+   "type": "phrasal verb",
+   "ar": "يسجّل الوصول/الصعود",
+   "topic": "travel-problems",
+   "example": "You can check in online the day before.",
+   "exampleAr": "تقدر تسجّل أونلاين اليوم اللي قبله."
+  },
+  {
+   "word": "trust",
+   "type": "verb",
+   "ar": "يثق",
+   "topic": "relationships",
+   "example": "I trust her advice more than anyone else's.",
+   "exampleAr": "بثق في نصيحتها أكتر من أي حد تاني."
+  },
+  {
+   "word": "get on with",
+   "type": "phrasal verb",
+   "ar": "يتفاهم/يتوافق مع",
+   "topic": "relationships",
+   "example": "I get on with my new colleagues very well.",
+   "exampleAr": "بتفاهم مع زمايلي الجداد جدًا."
+  },
+  {
+   "word": "fall out",
+   "type": "phrasal verb",
+   "ar": "يتخانق/يقطع علاقة",
+   "topic": "relationships",
+   "example": "They fell out over money and did not speak for a year.",
+   "exampleAr": "اتخانقوا على الفلوس وماتكلموش سنة."
+  },
+  {
+   "word": "supportive",
+   "type": "adjective",
+   "ar": "داعم",
+   "topic": "relationships",
+   "example": "My brother was supportive when I lost my job.",
+   "exampleAr": "أخويا كان داعم ليا لما خسرت شغلي."
+  },
+  {
+   "word": "honest",
+   "type": "adjective",
+   "ar": "صادق",
+   "topic": "relationships",
+   "example": "An honest friend tells you when you are wrong.",
+   "exampleAr": "الصاحب الصادق بيقولك لما تكون غلطان."
+  },
+  {
+   "word": "respect",
+   "type": "verb",
+   "ar": "يحترم",
+   "topic": "relationships",
+   "example": "I respect people who admit their mistakes.",
+   "exampleAr": "بحترم الناس اللي بتعترف بأخطائها."
+  },
+  {
+   "word": "revise",
+   "type": "verb",
+   "ar": "يراجع (للدراسة)",
+   "topic": "education",
+   "example": "I revise for twenty minutes every evening.",
+   "exampleAr": "براجع ٢٠ دقيقة كل مسا."
+  },
+  {
+   "word": "tutor",
+   "type": "noun",
+   "ar": "مدرّس خصوصي",
+   "topic": "education",
+   "example": "A tutor helped him pass the maths exam.",
+   "exampleAr": "مدرّس خصوصي ساعده يعدي امتحان الرياضة."
+  },
+  {
+   "word": "essay",
+   "type": "noun",
+   "ar": "مقال / موضوع تعبير",
+   "topic": "education",
+   "example": "The essay must be 500 words and typed.",
+   "exampleAr": "المقال لازم يكون ٥٠٠ كلمة ومكتوب على الكمبيوتر."
+  },
+  {
+   "word": "graduate",
+   "type": "verb",
+   "ar": "يتخرج",
+   "topic": "education",
+   "example": "She graduated from university in 2019.",
+   "exampleAr": "اتخرجت من الجامعة سنة ٢٠١٩."
+  },
+  {
+   "word": "qualification",
+   "type": "noun",
+   "ar": "مؤهل دراسي",
+   "topic": "education",
+   "example": "The job needs a qualification in accounting.",
+   "exampleAr": "الوظيفة محتاجة مؤهل في المحاسبة."
+  },
+  {
+   "word": "hand in",
+   "type": "phrasal verb",
+   "ar": "يسلّم (واجب/بحث)",
+   "topic": "education",
+   "example": "You must hand in the essay by Friday noon.",
+   "exampleAr": "لازم تسلّم المقال قبل ظهر الجمعة."
+  },
+  {
+   "word": "device",
+   "type": "noun",
+   "ar": "جهاز",
+   "topic": "digital",
+   "example": "The app works on any device with a browser.",
+   "exampleAr": "التطبيق بيشتغل على أي جهاز فيه متصفح."
+  },
+  {
+   "word": "privacy",
+   "type": "noun",
+   "ar": "خصوصية",
+   "topic": "digital",
+   "example": "Free apps often cost you your privacy.",
+   "exampleAr": "التطبيقات المجانية بتحسبلك خصوصيتك كتمن."
+  },
+  {
+   "word": "algorithm",
+   "type": "noun",
+   "ar": "خوارزمية",
+   "topic": "digital",
+   "example": "The algorithm decides which videos you see next.",
+   "exampleAr": "الخوارزمية بتقرر إيه الفيديوهات اللي هتشوفها بعد كده."
+  },
+  {
+   "word": "online",
+   "type": "adverb",
+   "ar": "أونلاين / على الإنترنت",
+   "topic": "digital",
+   "example": "I bought the ticket online and printed it at home.",
+   "exampleAr": "اشتريت التذكرة أونلاين وطبعتها في البيت."
+  },
+  {
+   "word": "sign up",
+   "type": "phrasal verb",
+   "ar": "يسجّل (في خدمة)",
+   "topic": "digital",
+   "example": "You have to sign up before you can comment.",
+   "exampleAr": "لازم تسجّل قبل ما تقدر تعلّق."
+  },
+  {
+   "word": "data",
+   "type": "noun",
+   "ar": "بيانات",
+   "topic": "digital",
+   "example": "The company keeps your data for five years.",
+   "exampleAr": "الشركة بتحتفظ ببياناتك خمس سنين."
+  }
+ ]
+}

@@ -1,0 +1,481 @@
+{
+ "level": "b1",
+ "tracks": [
+  {
+   "id": "complaint-at-the-airport",
+   "title": "A Complaint at the Airport",
+   "setting": "A passenger asks about compensation for a cancelled flight",
+   "accent": "en-GB",
+   "minutes": 2,
+   "lines": [
+    {
+     "s": "Passenger",
+     "t": "Excuse me. My flight to Athens was cancelled this morning and nobody has told us anything."
+    },
+    {
+     "s": "Agent",
+     "t": "I am sorry about that. Can I see your booking reference, please?"
+    },
+    {
+     "s": "Passenger",
+     "t": "It is KL four, seven, two, nine. The cancellation message arrived at six, after we had already checked in."
+    },
+    {
+     "s": "Agent",
+     "t": "Thank you. There was a technical problem with the aircraft. The next flight is at seven this evening."
+    },
+    {
+     "s": "Passenger",
+     "t": "That is nine hours from now. Am I entitled to anything?"
+    },
+    {
+     "s": "Agent",
+     "t": "Yes. You can have a meal voucher and, because the delay is over five hours, compensation of two hundred and twenty euros."
+    },
+    {
+     "s": "Passenger",
+     "t": "How do I claim it? The website is not clear."
+    },
+    {
+     "s": "Agent",
+     "t": "I can start the claim for you now. It goes to your account in about ten working days."
+    },
+    {
+     "s": "Passenger",
+     "t": "And my luggage? It was checked in for the first flight."
+    },
+    {
+     "s": "Agent",
+     "t": "It will travel on the evening flight with you. I have put a note on your file."
+    },
+    {
+     "s": "Passenger",
+     "t": "Thank you. One more thing: my sister is picking me up, can I call her from here?"
+    },
+    {
+     "s": "Agent",
+     "t": "There is a free phone near gate four, just behind the café."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why was the flight cancelled?",
+     "options": [
+      "Bad weather",
+      "A technical problem with the aircraft",
+      "A strike",
+      "The airport was closed"
+     ],
+     "answer": 1,
+     "explain": "\"There was a technical problem with the aircraft.\"",
+     "explainAr": "كانت مشكلة فنية في الطيارة."
+    },
+    {
+     "q": "When is the next flight?",
+     "options": [
+      "At noon",
+      "At four",
+      "At seven in the evening",
+      "Tomorrow morning"
+     ],
+     "answer": 2,
+     "explain": "\"The next flight is at seven this evening.\"",
+     "explainAr": "الرحلة الجاية الساعة سبعة بالليل."
+    },
+    {
+     "q": "How much compensation will he get?",
+     "options": [
+      "100 euros",
+      "200 euros",
+      "220 euros",
+      "Nothing"
+     ],
+     "answer": 2,
+     "explain": "\"Compensation of two hundred and twenty euros.\"",
+     "explainAr": "تعويض ٢٢٠ يورو."
+    },
+    {
+     "q": "How long does the claim take?",
+     "options": [
+      "Two days",
+      "About ten working days",
+      "A month",
+      "Same day"
+     ],
+     "answer": 1,
+     "explain": "\"It goes to your account in about ten working days.\"",
+     "explainAr": "بيوصل الحساب في حوالي عشرة أيام عمل."
+    },
+    {
+     "q": "What happens to his luggage?",
+     "options": [
+      "It goes back to his home",
+      "It travels on the evening flight",
+      "It is lost",
+      "He must collect it himself"
+     ],
+     "answer": 1,
+     "explain": "\"It will travel on the evening flight with you.\"",
+     "explainAr": "هتسافر معاه على رحلة المسا."
+    }
+   ]
+  },
+  {
+   "id": "two-friends-argue-about-a-film",
+   "title": "Two Friends Argue About a Film",
+   "setting": "Two friends disagree about a film they have both seen",
+   "accent": "en-US",
+   "minutes": 2,
+   "lines": [
+    {
+     "s": "Sara",
+     "t": "So, what did you think?"
+    },
+    {
+     "s": "Omar",
+     "t": "Honestly? I thought it was boring. Two hours of people looking at the sea."
+    },
+    {
+     "s": "Sara",
+     "t": "I disagree completely. The silence was the point. Nobody said anything because there was nothing they could say."
+    },
+    {
+     "s": "Omar",
+     "t": "But that is not a film, that is a photograph. Where was the story?"
+    },
+    {
+     "s": "Sara",
+     "t": "The story was in the small things: the mother fixing the same chair three times, the son not answering his phone."
+    },
+    {
+     "s": "Omar",
+     "t": "I agree that the acting was excellent. I just wanted something to happen."
+    },
+    {
+     "s": "Sara",
+     "t": "Something did happen. The father sold the boat. That was the whole story."
+    },
+    {
+     "s": "Omar",
+     "t": "For you, maybe. For me, the evidence was not there. I was checking my watch."
+    },
+    {
+     "s": "Sara",
+     "t": "On the other hand, you liked the ending."
+    },
+    {
+     "s": "Omar",
+     "t": "I did. That is the problem: the ending was better than the film."
+    },
+    {
+     "s": "Sara",
+     "t": "Fair enough. Let's watch the director's other film and argue again."
+    },
+    {
+     "s": "Omar",
+     "t": "Only if there is a car chase."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What did Omar think of the film?",
+     "options": [
+      "It was excellent",
+      "It was boring",
+      "It was too short",
+      "He did not see it"
+     ],
+     "answer": 1,
+     "explain": "\"Honestly? I thought it was boring.\"",
+     "explainAr": "قال إنه كان ممل."
+    },
+    {
+     "q": "Why does Sara say the silence mattered?",
+     "options": [
+      "It saved money",
+      "There was nothing the characters could say",
+      "The actors forgot their lines",
+      "It was a silent film"
+     ],
+     "answer": 1,
+     "explain": "\"Nobody said anything because there was nothing they could say.\"",
+     "explainAr": "محدش قال حاجة لأن مكانش فيه حاجة يقولها."
+    },
+    {
+     "q": "What do both friends agree on?",
+     "options": [
+      "The story was strong",
+      "The acting was excellent",
+      "The film was too long",
+      "The ending was weak"
+     ],
+     "answer": 1,
+     "explain": "\"I agree that the acting was excellent.\"",
+     "explainAr": "اتفقوا إن التمثيل كان ممتاز."
+    },
+    {
+     "q": "According to Sara, what was the main event?",
+     "options": [
+      "The father sold the boat",
+      "The mother left",
+      "The son moved away",
+      "A storm destroyed the house"
+     ],
+     "answer": 0,
+     "explain": "\"The father sold the boat. That was the whole story.\"",
+     "explainAr": "الأب باع المركب، وده كان القصة كلها."
+    },
+    {
+     "q": "How does the conversation end?",
+     "options": [
+      "They stop being friends",
+      "They agree to watch another film and argue again",
+      "Omar admits he was wrong",
+      "They leave the cinema"
+     ],
+     "answer": 1,
+     "explain": "Sara suggests the director's other film, and Omar jokes about a car chase.",
+     "explainAr": "سارة اقترحت فيلم تاني للمخرج، وعمر هزار عن مطاردة عربيات."
+    }
+   ]
+  },
+  {
+   "id": "talking-about-stress",
+   "title": "Talking to the Doctor About Stress",
+   "setting": "A patient describes sleep problems and pressure at work",
+   "accent": "en-GB",
+   "minutes": 2,
+   "lines": [
+    {
+     "s": "Doctor",
+     "t": "Come in. What can I do for you today?"
+    },
+    {
+     "s": "Patient",
+     "t": "I have not been sleeping well for about two months. I wake up at four and I cannot get back to sleep."
+    },
+    {
+     "s": "Doctor",
+     "t": "And how do you feel during the day?"
+    },
+    {
+     "s": "Patient",
+     "t": "Tired, and a bit irritable. Last week I forgot a meeting, which is not like me."
+    },
+    {
+     "s": "Doctor",
+     "t": "Has anything changed at work or at home?"
+    },
+    {
+     "s": "Patient",
+     "t": "Work. Two people left and we did not replace them, so I do the work of three people."
+    },
+    {
+     "s": "Doctor",
+     "t": "Do you drink coffee in the afternoon?"
+    },
+    {
+     "s": "Patient",
+     "t": "Two or three cups, and sometimes one at seven in the evening to keep going."
+    },
+    {
+     "s": "Doctor",
+     "t": "That is part of the problem. Caffeine stays in your body for hours. Cut down after noon for two weeks and see what happens."
+    },
+    {
+     "s": "Patient",
+     "t": "And if that does not work?"
+    },
+    {
+     "s": "Doctor",
+     "t": "Then we look at the workload, not only the coffee. I can write a letter to your employer if you want."
+    },
+    {
+     "s": "Patient",
+     "t": "Maybe. Let me try the coffee first."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the patient's main complaint?",
+     "options": [
+      "A headache",
+      "Not sleeping well",
+      "A cough",
+      "Back pain"
+     ],
+     "answer": 1,
+     "explain": "\"I have not been sleeping well for about two months.\"",
+     "explainAr": "بيقول إنه مش بينام كويس من شهرين."
+    },
+    {
+     "q": "How long has it lasted?",
+     "options": [
+      "Two weeks",
+      "About two months",
+      "A year",
+      "A few days"
+     ],
+     "answer": 1,
+     "explain": "\"For about two months.\"",
+     "explainAr": "حوالي شهرين."
+    },
+    {
+     "q": "Why is work harder now?",
+     "options": [
+      "He got a promotion",
+      "Two people left and were not replaced",
+      "He changed jobs",
+      "He works nights"
+     ],
+     "answer": 1,
+     "explain": "\"Two people left and we did not replace them.\"",
+     "explainAr": "اتنين سابوا الشغل ومحدش جه مكانهم."
+    },
+    {
+     "q": "What does the doctor ask him to change?",
+     "options": [
+      "His job",
+      "Coffee after noon",
+      "His diet completely",
+      "His exercise routine"
+     ],
+     "answer": 1,
+     "explain": "\"Cut down after noon for two weeks.\"",
+     "explainAr": "يقلل القهوة بعد الضهر لمدة أسبوعين."
+    },
+    {
+     "q": "What does the doctor offer if that does not help?",
+     "options": [
+      "Sleeping pills",
+      "A letter to his employer about the workload",
+      "A hospital appointment",
+      "A different job"
+     ],
+     "answer": 1,
+     "explain": "\"I can write a letter to your employer if you want.\"",
+     "explainAr": "ممكن يكتب خطاب لصاحب العمل عن حجم الشغل."
+    }
+   ]
+  },
+  {
+   "id": "radio-interview-recycling",
+   "title": "A Radio Interview About Recycling",
+   "setting": "A presenter interviews the manager of a city recycling project",
+   "accent": "en-US",
+   "minutes": 2,
+   "lines": [
+    {
+     "s": "Presenter",
+     "t": "My guest today runs the city's recycling project. Tell us how it started."
+    },
+    {
+     "s": "Guest",
+     "t": "Three years ago we collected almost nothing. Now we collect forty tonnes of paper and glass a month."
+    },
+    {
+     "s": "Presenter",
+     "t": "What changed?"
+    },
+    {
+     "s": "Guest",
+     "t": "Two things. We gave every building one bin for paper and one for glass, and we started collecting on the same day every week."
+    },
+    {
+     "s": "Presenter",
+     "t": "People say the truck sometimes does not come."
+    },
+    {
+     "s": "Guest",
+     "t": "That is true, and it is our biggest problem. When the truck misses a week, people stop separating their rubbish."
+    },
+    {
+     "s": "Presenter",
+     "t": "What about plastic?"
+    },
+    {
+     "s": "Guest",
+     "t": "Plastic is harder because there are seven types and most people cannot tell them apart. We only take bottles and containers with a number one or two."
+    },
+    {
+     "s": "Presenter",
+     "t": "And what can a listener do today?"
+    },
+    {
+     "s": "Guest",
+     "t": "Rinse the containers. One dirty jar can spoil a whole bag of glass."
+    },
+    {
+     "s": "Presenter",
+     "t": "One dirty jar?"
+    },
+    {
+     "s": "Guest",
+     "t": "One. It is the most common reason a bag is rejected."
+    }
+   ],
+   "questions": [
+    {
+     "q": "How much does the project collect now?",
+     "options": [
+      "Nothing",
+      "Four tonnes a month",
+      "Forty tonnes a month",
+      "Four hundred tonnes a year"
+     ],
+     "answer": 2,
+     "explain": "\"Now we collect forty tonnes of paper and glass a month.\"",
+     "explainAr": "بيجمعوا ٤٠ طن ورق وزجاج في الشهر."
+    },
+    {
+     "q": "What were the two changes?",
+     "options": [
+      "New trucks and more staff",
+      "Bins in every building and a fixed weekly collection day",
+      "Higher taxes and adverts",
+      "Closing the dumps"
+     ],
+     "answer": 1,
+     "explain": "One bin for paper and one for glass per building, and a fixed weekly day.",
+     "explainAr": "برميل للورق وبرميل للزجاج لكل عمارة، ويوم جمع ثابت أسبوعيًا."
+    },
+    {
+     "q": "What is the biggest problem?",
+     "options": [
+      "People do not care",
+      "The truck sometimes misses a week",
+      "There is no glass in the city",
+      "The bins are too small"
+     ],
+     "answer": 1,
+     "explain": "\"When the truck misses a week, people stop separating their rubbish.\"",
+     "explainAr": "لما العربية ماتجيش، الناس بتبطل تفصل الزبالة."
+    },
+    {
+     "q": "Why is plastic harder?",
+     "options": [
+      "It is heavier",
+      "There are seven types and people cannot tell them apart",
+      "It smells",
+      "It cannot be recycled"
+     ],
+     "answer": 1,
+     "explain": "Seven types, and most people cannot distinguish them.",
+     "explainAr": "فيه سبع أنواع وصعب على الناس تفرق بينها."
+    },
+    {
+     "q": "What single action does the guest ask for?",
+     "options": [
+      "Buy less",
+      "Rinse the containers",
+      "Use paper bags",
+      "Call the council"
+     ],
+     "answer": 1,
+     "explain": "\"Rinse the containers. One dirty jar can spoil a whole bag.\"",
+     "explainAr": "يغسلوا العلب، لأن برطمان وسخ بيفسد الكيس كله."
+    }
+   ]
+  }
+ ]
+}

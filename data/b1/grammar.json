@@ -1,0 +1,1013 @@
+{
+ "level": "b1",
+ "lessons": [
+  {
+   "id": "perfect-vs-past",
+   "title": "Present perfect or past simple?",
+   "titleAr": "المضارع التام ولا الماضي البسيط؟",
+   "summary": "The same event, two tenses: what changes is whether the time is finished or still open.",
+   "explainAr": "القاعدة بسيطة لكن بتفرق كتير: لو الوقت اللي حصلت فيه الحاجة خلص ومحدد (yesterday, last year, in 2019) بنستخدم الماضي البسيط. لو الوقت غير محدد أو لسه مستمر أو النتيجة مهمة دلوقتي، بنستخدم المضارع التام. كمان في كلمات بتفضّل التام (ever, never, just, already, yet, since, for) وكلمات بتفضّل الماضي (ago, last, yesterday).",
+   "rules": [
+    {
+     "en": "Finished time: I saw him yesterday. (not: I have seen him yesterday)",
+     "ar": "وقت محدد خلص → ماضي بسيط."
+    },
+    {
+     "en": "Open time: I have seen this film. (at some point in my life)",
+     "ar": "وقت غير محدد → مضارع تام."
+    },
+    {
+     "en": "News with a present result: She has lost her keys, so she cannot get in.",
+     "ar": "خبر نتيجته دلوقتي → مضارع تام."
+    },
+    {
+     "en": "for / since: I have worked here for three years / since 2022.",
+     "ar": "for مدة، since نقطة بداية."
+    },
+    {
+     "en": "ago: He left two hours ago.",
+     "ar": "ago مع الماضي البسيط فقط."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I have lived in this flat since 2020.",
+     "ar": "ساكن في الشقة دي من ٢٠٢٠."
+    },
+    {
+     "en": "We moved here three years ago.",
+     "ar": "انتقلنا هنا من تلات سنين."
+    },
+    {
+     "en": "Have you ever broken a bone?",
+     "ar": "كسرت عظمة قبل كده؟"
+    },
+    {
+     "en": "She has just handed in her essay.",
+     "ar": "لسه مسلّمة مقالها حالًا."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I have finished the report yesterday.",
+     "right": "I finished the report yesterday.",
+     "whyAr": "yesterday وقت محدد خلص، فماضي بسيط."
+    },
+    {
+     "wrong": "I am living here since 2020.",
+     "right": "I have lived here since 2020.",
+     "whyAr": "since مع المضارع التام، مش المضارع المستمر."
+    },
+    {
+     "wrong": "He has left two hours ago.",
+     "right": "He left two hours ago.",
+     "whyAr": "ago بتيجي مع الماضي البسيط بس."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "I ___ my keys, so I cannot open the door.",
+     "options": [
+      "lost",
+      "have lost",
+      "lose",
+      "was losing"
+     ],
+     "answer": 1,
+     "explain": "The result matters now, so the present perfect.",
+     "explainAr": "النتيجة مهمة دلوقتي، فالمضارع التام."
+    },
+    {
+     "q": "We ___ to Alexandria three years ago.",
+     "options": [
+      "have moved",
+      "moved",
+      "move",
+      "were moving"
+     ],
+     "answer": 1,
+     "explain": "Finished time (three years ago) takes the past simple.",
+     "explainAr": "وقت محدد خلص، فماضي بسيط."
+    },
+    {
+     "q": "She ___ here since 2021.",
+     "options": [
+      "works",
+      "has worked",
+      "worked",
+      "is working"
+     ],
+     "answer": 1,
+     "explain": "since + present perfect for something continuing.",
+     "explainAr": "since + مضارع تام لحاجة مستمرة."
+    },
+    {
+     "q": "___ you ever been to Turkey?",
+     "options": [
+      "Did",
+      "Have",
+      "Has",
+      "Were"
+     ],
+     "answer": 1,
+     "explain": "Have you ever been ...?",
+     "explainAr": "سؤال التجارب: Have you ever been ...؟"
+    },
+    {
+     "q": "He ___ the report two hours ago.",
+     "options": [
+      "has handed in",
+      "handed in",
+      "hands in",
+      "was handing in"
+     ],
+     "answer": 1,
+     "explain": "ago takes the past simple.",
+     "explainAr": "ago مع الماضي البسيط."
+    }
+   ]
+  },
+  {
+   "id": "first-conditional",
+   "title": "First conditional: real possibilities",
+   "titleAr": "الشرط الأول: الاحتمال الحقيقي",
+   "summary": "If + present simple, will + verb: a real future possibility and its result.",
+   "explainAr": "الشرط الأول بيتكلم عن حاجة ممكنة في المستقبل ونتيجتها. القاعدة الذهبية: بعد if بنستخدم المضارع البسيط، مش will. الجزء التاني بياخد will (أو can/might). الفاصلة بتتحذف لو بدأنا بالنتيجة. وبنستخدم unless بمعنى «إلا لو».",
+   "rules": [
+    {
+     "en": "If + present simple, will + base verb: If it rains, we will stay home.",
+     "ar": "بعد if مضارع بسيط، والنتيجة will."
+    },
+    {
+     "en": "Order can change: We will stay home if it rains.",
+     "ar": "ممكن نبدأ بالنتيجة، والفاصلة تتحذف."
+    },
+    {
+     "en": "unless = if not: We will go unless it rains.",
+     "ar": "unless = إلا لو."
+    },
+    {
+     "en": "might / can in the result: If you hurry, you might catch it.",
+     "ar": "ممكن might أو can في النتيجة."
+    },
+    {
+     "en": "Never will after if: not 'if it will rain'.",
+     "ar": "ممنوع will بعد if."
+    }
+   ],
+   "examples": [
+    {
+     "en": "If you cut down on coffee, you will sleep better.",
+     "ar": "لو قللت القهوة، هتنام أحسن."
+    },
+    {
+     "en": "I will call you if the train is late.",
+     "ar": "هكلمك لو القطر اتأخر."
+    },
+    {
+     "en": "If we leave now, we might catch the nine o'clock bus.",
+     "ar": "لو مشينا دلوقتي، ممكن نلحق أتوبيس التسعة."
+    },
+    {
+     "en": "You will miss the deadline unless you start tonight.",
+     "ar": "هتفوتك آخر ميعاد إلا لو بدأت الليلة."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "If it will rain, we will stay home.",
+     "right": "If it rains, we will stay home.",
+     "whyAr": "بعد if بنستخدم المضارع البسيط، مش will."
+    },
+    {
+     "wrong": "If you study hard, you pass the exam.",
+     "right": "If you study hard, you will pass the exam.",
+     "whyAr": "النتيجة المستقبلية محتاجة will."
+    },
+    {
+     "wrong": "Unless you do not hurry, we will be late.",
+     "right": "Unless you hurry, we will be late.",
+     "whyAr": "unless فيها معنى النفي، فمش بنحط not."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "If you ___ the receipt, you can change the shirt.",
+     "options": [
+      "will keep",
+      "keep",
+      "kept",
+      "are keeping"
+     ],
+     "answer": 1,
+     "explain": "After if we use the present simple.",
+     "explainAr": "بعد if بنستخدم المضارع البسيط."
+    },
+    {
+     "q": "We will miss the flight unless we ___ now.",
+     "options": [
+      "will leave",
+      "leave",
+      "left",
+      "are leaving"
+     ],
+     "answer": 1,
+     "explain": "Unless + present simple.",
+     "explainAr": "unless + مضارع بسيط."
+    },
+    {
+     "q": "If she works overtime again, she ___ exhausted.",
+     "options": [
+      "is",
+      "will be",
+      "was",
+      "would be"
+     ],
+     "answer": 1,
+     "explain": "The result of a real possibility takes will.",
+     "explainAr": "نتيجة الاحتمال الحقيقي بـ will."
+    },
+    {
+     "q": "I ___ you as soon as I arrive.",
+     "options": [
+      "call",
+      "will call",
+      "called",
+      "would call"
+     ],
+     "answer": 1,
+     "explain": "The main clause takes will.",
+     "explainAr": "الجملة الأساسية بـ will."
+    },
+    {
+     "q": "If you do not revise, you ___ the test.",
+     "options": [
+      "fail",
+      "will fail",
+      "failed",
+      "would fail"
+     ],
+     "answer": 1,
+     "explain": "If + present, will + verb.",
+     "explainAr": "if + مضارع، والنتيجة will."
+    }
+   ]
+  },
+  {
+   "id": "second-conditional",
+   "title": "Second conditional: imaginary situations",
+   "titleAr": "الشرط الثاني: المواقف الخيالية",
+   "summary": "If + past simple, would + verb: unreal or unlikely situations, and advice with 'were'.",
+   "explainAr": "الشرط الثاني بيتكلم عن حاجة مش حقيقية دلوقتي أو احتمالها ضعيف. الشكل: if + الماضي البسيط، والنتيجة would + الفعل. مع فعل to be بنستخدم were مع كل الضمائر في الأسلوب الرسمي (If I were you). بنستخدمه كتير في النصيحة: If I were you, I would...",
+   "rules": [
+    {
+     "en": "If + past simple, would + base verb: If I had more time, I would learn Italian.",
+     "ar": "if + ماضي بسيط، والنتيجة would."
+    },
+    {
+     "en": "were for all persons: If I were you, I would apologise.",
+     "ar": "were مع كل الضمائر في النصيحة."
+    },
+    {
+     "en": "could instead of would: If we lived closer, we could walk.",
+     "ar": "could بدل would للقدرة."
+    },
+    {
+     "en": "Not real now: If I knew the answer, I would tell you. (but I do not)",
+     "ar": "الحاجة مش حقيقية دلوقتي."
+    },
+    {
+     "en": "would never goes in the if-clause.",
+     "ar": "ممنوع would بعد if."
+    }
+   ],
+   "examples": [
+    {
+     "en": "If I had a car, I would drive to work.",
+     "ar": "لو كان عندي عربية، كنت هسوق للشغل."
+    },
+    {
+     "en": "If I were you, I would take the job.",
+     "ar": "لو كنت مكانك، كنت هاخد الوظيفة."
+    },
+    {
+     "en": "She would travel more if she earned more.",
+     "ar": "كانت هتسافر أكتر لو كانت بتكسب أكتر."
+    },
+    {
+     "en": "If we did not work on Saturdays, we could spend more time together.",
+     "ar": "لو مكانش عندنا شغل السبت، كنا نقدر نقضي وقت أكتر مع بعض."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "If I would have more time, I would learn Italian.",
+     "right": "If I had more time, I would learn Italian.",
+     "whyAr": "بعد if بنستخدم الماضي البسيط، مش would have."
+    },
+    {
+     "wrong": "If I was you, I would ask.",
+     "right": "If I were you, I would ask.",
+     "whyAr": "في النصيحة بنقول If I were you."
+    },
+    {
+     "wrong": "If he studied, he will pass.",
+     "right": "If he studied, he would pass.",
+     "whyAr": "الشرط الثاني نتيجته would مش will."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "If I ___ you, I would complain.",
+     "options": [
+      "was",
+      "were",
+      "am",
+      "would be"
+     ],
+     "answer": 1,
+     "explain": "If I were you is the fixed form for advice.",
+     "explainAr": "If I were you هي الصيغة الثابتة للنصيحة."
+    },
+    {
+     "q": "If we had a bigger flat, we ___ a dog.",
+     "options": [
+      "will get",
+      "would get",
+      "get",
+      "got"
+     ],
+     "answer": 1,
+     "explain": "Imaginary situation: would + verb.",
+     "explainAr": "موقف خيالي: would + الفعل."
+    },
+    {
+     "q": "She ___ the job if she spoke better English.",
+     "options": [
+      "gets",
+      "would get",
+      "will get",
+      "got"
+     ],
+     "answer": 1,
+     "explain": "If + past simple, would + verb.",
+     "explainAr": "if + ماضي بسيط، والنتيجة would."
+    },
+    {
+     "q": "If I ___ the answer, I would tell you.",
+     "options": [
+      "know",
+      "knew",
+      "have known",
+      "would know"
+     ],
+     "answer": 1,
+     "explain": "Past simple after if for an unreal present.",
+     "explainAr": "ماضي بسيط بعد if للحاضر غير الحقيقي."
+    },
+    {
+     "q": "We could walk to the station if we ___ closer.",
+     "options": [
+      "lived",
+      "live",
+      "will live",
+      "would live"
+     ],
+     "answer": 0,
+     "explain": "If + past simple, could in the result.",
+     "explainAr": "if + ماضي بسيط، و could في النتيجة."
+    }
+   ]
+  },
+  {
+   "id": "relative-clauses",
+   "title": "Relative clauses: who, which, that, where",
+   "titleAr": "جمل الوصل: who و which و that و where",
+   "summary": "Give more information about a person, a thing or a place without starting a new sentence.",
+   "explainAr": "جمل الوصل بتضيف معلومة عن اسم من غير جملة جديدة. who للناس، which للأشياء، where للأماكن، that للناس والأشياء في الكلام العادي. لو المعلومة ضرورية (defining) مابنحطش فاصلة. لو المعلومة إضافية بين فاصلتين (non-defining) مبنستخدمش that.",
+   "rules": [
+    {
+     "en": "who for people: the woman who helped me",
+     "ar": "who للناس."
+    },
+    {
+     "en": "which for things: the app which I use",
+     "ar": "which للأشياء."
+    },
+    {
+     "en": "where for places: the shop where he works",
+     "ar": "where للأماكن."
+    },
+    {
+     "en": "that for both in defining clauses: the book that I read",
+     "ar": "that للناس والأشياء في الجمل الضرورية."
+    },
+    {
+     "en": "No that after a comma: My brother, who lives in Cairo, is a doctor.",
+     "ar": "ممنوع that بعد فاصلة."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The tutor who helped me lives in Bologna.",
+     "ar": "المدرّس اللي ساعدني ساكن في بولونيا."
+    },
+    {
+     "en": "This is the app that I told you about.",
+     "ar": "ده التطبيق اللي قلتلك عليه."
+    },
+    {
+     "en": "The village where she grew up has no plastic bags.",
+     "ar": "القرية اللي اتربت فيها مفيش فيها شنط بلاستيك."
+    },
+    {
+     "en": "My manager, who started last year, is very fair.",
+     "ar": "مديري، اللي بدأ السنة اللي فاتت، عادل جدًا."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "The man which fixed my bike was kind.",
+     "right": "The man who fixed my bike was kind.",
+     "whyAr": "للناس بنستخدم who مش which."
+    },
+    {
+     "wrong": "My brother, that lives in Cairo, is a doctor.",
+     "right": "My brother, who lives in Cairo, is a doctor.",
+     "whyAr": "بعد فاصلة ممنوع that."
+    },
+    {
+     "wrong": "The shop where I bought it there was cheap.",
+     "right": "The shop where I bought it was cheap.",
+     "whyAr": "where بتحل محل there، فمبنكررهاش."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "The journalist ___ wrote the article won an award.",
+     "options": [
+      "which",
+      "who",
+      "where",
+      "what"
+     ],
+     "answer": 1,
+     "explain": "People take who.",
+     "explainAr": "للناس بنستخدم who."
+    },
+    {
+     "q": "This is the café ___ we met last year.",
+     "options": [
+      "which",
+      "who",
+      "where",
+      "that"
+     ],
+     "answer": 2,
+     "explain": "Places take where.",
+     "explainAr": "الأماكن بتاخد where."
+    },
+    {
+     "q": "I lost the bag ___ I bought in Rome.",
+     "options": [
+      "who",
+      "which",
+      "where",
+      "whose"
+     ],
+     "answer": 1,
+     "explain": "Things take which or that.",
+     "explainAr": "الأشياء بتاخد which أو that."
+    },
+    {
+     "q": "The colleague ___ office is next to mine is on holiday.",
+     "options": [
+      "who",
+      "which",
+      "whose",
+      "where"
+     ],
+     "answer": 2,
+     "explain": "Possession takes whose.",
+     "explainAr": "الملكية بـ whose."
+    },
+    {
+     "q": "My sister, ___ lives in Dubai, is visiting us.",
+     "options": [
+      "that",
+      "who",
+      "which",
+      "where"
+     ],
+     "answer": 1,
+     "explain": "After a comma, use who, not that.",
+     "explainAr": "بعد الفاصلة بنستخدم who مش that."
+    }
+   ]
+  },
+  {
+   "id": "passive-voice",
+   "title": "The passive: it was built, it is sold",
+   "titleAr": "المبني للمجهول: اتبنى، بيتباع",
+   "summary": "When the action matters more than the person who did it.",
+   "explainAr": "المبني للمجهول بنستخدمه لما الفاعل مش مهم أو مش معروف أو واضح. الشكل: be + التصريف التالت. الزمن بيتحدد من شكل be: is sold (مضارع)، was built (ماضي)، has been sold (تام)، will be sold (مستقبل). لو عايز تقول مين عمل الحاجة بنستخدم by.",
+   "rules": [
+    {
+     "en": "Present: The shop is cleaned every morning.",
+     "ar": "المضارع: is + التصريف التالت."
+    },
+    {
+     "en": "Past: The bridge was built in 1998.",
+     "ar": "الماضي: was/were + التصريف التالت."
+    },
+    {
+     "en": "Perfect: The tickets have been sold.",
+     "ar": "التام: has/have been + التصريف التالت."
+    },
+    {
+     "en": "Future: The results will be announced on Friday.",
+     "ar": "المستقبل: will be + التصريف التالت."
+    },
+    {
+     "en": "Agent with by: The letter was written by the manager.",
+     "ar": "by + اللي عمل الحاجة لو مهم."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Forty tonnes of glass are collected every month.",
+     "ar": "٤٠ طن زجاج بيتجمعوا كل شهر."
+    },
+    {
+     "en": "The road was closed for two hours.",
+     "ar": "الطريق اتقفل ساعتين."
+    },
+    {
+     "en": "My phone has been repaired twice this year.",
+     "ar": "موبايلي اتصلّح مرتين السنة دي."
+    },
+    {
+     "en": "The new rules will be introduced in June.",
+     "ar": "القواعد الجديدة هتتطبق في يونيو."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "The bridge was build in 1998.",
+     "right": "The bridge was built in 1998.",
+     "whyAr": "المبني للمجهول محتاج التصريف التالت: built."
+    },
+    {
+     "wrong": "The shop is clean every morning.",
+     "right": "The shop is cleaned every morning.",
+     "whyAr": "لازم التصريف التالت مع be."
+    },
+    {
+     "wrong": "It was wrote by my manager.",
+     "right": "It was written by my manager.",
+     "whyAr": "write تصريفها التالت written."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "The results ___ on Friday.",
+     "options": [
+      "will announce",
+      "will be announced",
+      "are announcing",
+      "announced"
+     ],
+     "answer": 1,
+     "explain": "Future passive: will be + past participle.",
+     "explainAr": "مستقبل مبني للمجهول: will be + التصريف التالت."
+    },
+    {
+     "q": "This app ___ by millions of people.",
+     "options": [
+      "uses",
+      "is used",
+      "is using",
+      "used"
+     ],
+     "answer": 1,
+     "explain": "Present passive: is used.",
+     "explainAr": "مضارع مبني للمجهول: is used."
+    },
+    {
+     "q": "The letter ___ yesterday morning.",
+     "options": [
+      "sent",
+      "was sent",
+      "is sent",
+      "has send"
+     ],
+     "answer": 1,
+     "explain": "Past passive: was sent.",
+     "explainAr": "ماضي مبني للمجهول: was sent."
+    },
+    {
+     "q": "The tickets ___ already.",
+     "options": [
+      "have sold",
+      "have been sold",
+      "are selling",
+      "sold"
+     ],
+     "answer": 1,
+     "explain": "Perfect passive: have been + past participle.",
+     "explainAr": "تام مبني للمجهول: have been + التصريف التالت."
+    },
+    {
+     "q": "The article ___ by a local journalist.",
+     "options": [
+      "wrote",
+      "was written",
+      "has wrote",
+      "is writing"
+     ],
+     "answer": 1,
+     "explain": "Write → written in the passive.",
+     "explainAr": "write تصريفها التالت written."
+    }
+   ]
+  },
+  {
+   "id": "modals-deduction",
+   "title": "must be, might be, can't be: guessing",
+   "titleAr": "must be و might be و can't be: التخمين",
+   "summary": "How sure are you? Three modals tell the listener exactly how confident you are.",
+   "explainAr": "لما نتكلم عن احتمال بنستخدم: must be لما إحنا متأكدين تقريبًا، might/may/could be لما الاحتمال موجود، can't be لما مستحيل. القاعدة: can't be هي عكس must be. ومهم: بنستخدم be مع الصفات، و be + ing لو الحاجة شغالة دلوقتي.",
+   "rules": [
+    {
+     "en": "Sure: He must be tired, he worked all night.",
+     "ar": "must be = متأكد تقريبًا."
+    },
+    {
+     "en": "Possible: She might be at home.",
+     "ar": "might be = ممكن."
+    },
+    {
+     "en": "Impossible: That can't be true.",
+     "ar": "can't be = مستحيل."
+    },
+    {
+     "en": "In progress: They must be waiting outside.",
+     "ar": "be + ing لو الحاجة شغالة دلوقتي."
+    },
+    {
+     "en": "Past: He must have left early. / She can't have seen us.",
+     "ar": "الماضي: must have / can't have + التصريف التالت."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The lights are off. They must be out.",
+     "ar": "النور مقفول، يبقى أكيد هما برة."
+    },
+    {
+     "en": "She might be in a meeting.",
+     "ar": "ممكن تكون في اجتماع."
+    },
+    {
+     "en": "He can't be serious.",
+     "ar": "مستحيل يكون جاد."
+    },
+    {
+     "en": "They must have taken the earlier train.",
+     "ar": "أكيد خدوا القطر الأبدر."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "He must be not at home.",
+     "right": "He can't be at home.",
+     "whyAr": "النفي في التخمين بـ can't مش must not."
+    },
+    {
+     "wrong": "She might is at work.",
+     "right": "She might be at work.",
+     "whyAr": "بعد might بنستخدم be مش is."
+    },
+    {
+     "wrong": "They must be left already.",
+     "right": "They must have left already.",
+     "whyAr": "للماضي must have + التصريف التالت."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "The office is dark. Everyone ___ gone home.",
+     "options": [
+      "must have",
+      "can't have",
+      "might have",
+      "should have"
+     ],
+     "answer": 0,
+     "explain": "A confident guess about the past: must have.",
+     "explainAr": "تخمين واثق عن الماضي: must have."
+    },
+    {
+     "q": "That ___ be Sara's car. She sold it last month.",
+     "options": [
+      "must",
+      "can't",
+      "might",
+      "should"
+     ],
+     "answer": 1,
+     "explain": "Impossible, because she sold it: can't be.",
+     "explainAr": "مستحيل، لأنها باعتها: can't be."
+    },
+    {
+     "q": "The phone is ringing. It ___ be the office.",
+     "options": [
+      "can't",
+      "must",
+      "might",
+      "should"
+     ],
+     "answer": 2,
+     "explain": "A possibility: might be.",
+     "explainAr": "احتمال: might be."
+    },
+    {
+     "q": "You ___ be hungry. You ate an hour ago.",
+     "options": [
+      "must",
+      "can't",
+      "might",
+      "may"
+     ],
+     "answer": 1,
+     "explain": "It is impossible: can't be hungry.",
+     "explainAr": "مستحيل: can't be hungry."
+    },
+    {
+     "q": "She ___ waiting for us outside.",
+     "options": [
+      "must be",
+      "must",
+      "must being",
+      "must have"
+     ],
+     "answer": 0,
+     "explain": "In progress now: must be + -ing.",
+     "explainAr": "شغالة دلوقتي: must be + ing."
+    }
+   ]
+  },
+  {
+   "id": "verb-patterns",
+   "title": "enjoy doing or want to do?",
+   "titleAr": "enjoy doing ولا want to do؟",
+   "summary": "Some verbs take -ing, some take to + verb, and a few take both with different meanings.",
+   "explainAr": "في أفعال بعدها الفعل بيبقى ing زي enjoy, finish, avoid, mind, suggest. وفي أفعال بعدها to + الفعل زي want, decide, hope, plan, need, try. شوية أفعال بتاخد الاتنين بمعنى مختلف: stop doing (يبطل) و stop to do (يقف عشان يعمل)، remember doing (يفتكر إنه عمل) و remember to do (يفتكر إنه يعمل).",
+   "rules": [
+    {
+     "en": "-ing: enjoy, finish, avoid, mind, keep, suggest.",
+     "ar": "أفعال + ing."
+    },
+    {
+     "en": "to + verb: want, decide, hope, plan, need, promise, agree.",
+     "ar": "أفعال + to."
+    },
+    {
+     "en": "stop doing = give up; stop to do = pause in order to do.",
+     "ar": "stop doing = يبطل، stop to do = يقف عشان يعمل حاجة."
+    },
+    {
+     "en": "After prepositions use -ing: interested in learning, good at cooking.",
+     "ar": "بعد حروف الجر بنستخدم ing."
+    },
+    {
+     "en": "like / love / hate can take both with little change.",
+     "ar": "like و love و hate بياخدوا الاتنين."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I enjoy working from home.",
+     "ar": "بحب الشغل من البيت."
+    },
+    {
+     "en": "She decided to resign.",
+     "ar": "قررت تستقيل."
+    },
+    {
+     "en": "He stopped smoking last year.",
+     "ar": "بطّل التدخين السنة اللي فاتت."
+    },
+    {
+     "en": "Remember to hand in your essay.",
+     "ar": "افتكر تسلّم مقالك."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I enjoy to read.",
+     "right": "I enjoy reading.",
+     "whyAr": "enjoy بياخد ing مش to."
+    },
+    {
+     "wrong": "She wants going home.",
+     "right": "She wants to go home.",
+     "whyAr": "want بياخد to + الفعل."
+    },
+    {
+     "wrong": "I am interested in learn Italian.",
+     "right": "I am interested in learning Italian.",
+     "whyAr": "بعد حرف الجر in بنستخدم ing."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "I enjoy ___ to podcasts on my commute.",
+     "options": [
+      "to listen",
+      "listening",
+      "listen",
+      "listened"
+     ],
+     "answer": 1,
+     "explain": "Enjoy takes -ing.",
+     "explainAr": "enjoy بياخد ing."
+    },
+    {
+     "q": "They decided ___ the flat.",
+     "options": [
+      "renting",
+      "to rent",
+      "rent",
+      "rented"
+     ],
+     "answer": 1,
+     "explain": "Decide takes to + verb.",
+     "explainAr": "decide بياخد to + الفعل."
+    },
+    {
+     "q": "He stopped ___ two years ago.",
+     "options": [
+      "to smoke",
+      "smoking",
+      "smoke",
+      "smoked"
+     ],
+     "answer": 1,
+     "explain": "Stop doing = give it up.",
+     "explainAr": "stop doing = بطّل."
+    },
+    {
+     "q": "Please remember ___ the receipt.",
+     "options": [
+      "keeping",
+      "to keep",
+      "keep",
+      "kept"
+     ],
+     "answer": 1,
+     "explain": "Remember to do = do not forget to do it.",
+     "explainAr": "remember to do = مفتكرش تنسى."
+    },
+    {
+     "q": "She is good at ___ problems quickly.",
+     "options": [
+      "solve",
+      "solving",
+      "to solve",
+      "solved"
+     ],
+     "answer": 1,
+     "explain": "After a preposition, use -ing.",
+     "explainAr": "بعد حرف الجر بنستخدم ing."
+    }
+   ]
+  },
+  {
+   "id": "used-to",
+   "title": "used to: how things were before",
+   "titleAr": "used to: إزاي كانت الحاجات زمان",
+   "summary": "Past habits and past states that are not true now, plus the difference from 'be used to'.",
+   "explainAr": "used to + الفعل في المصدر بتوصف عادة أو حالة في الماضي مابقتش موجودة دلوقتي. النفي والسؤال بـ didn't use to و Did you use to. خد بالك من الفرق: be used to + ing معناها «متعود على»، و get used to معناها «بيتعود تدريجيًا».",
+   "rules": [
+    {
+     "en": "Past habit: I used to walk to school.",
+     "ar": "عادة في الماضي مابقتش موجودة."
+    },
+    {
+     "en": "Past state: She used to live in Alexandria.",
+     "ar": "حالة قديمة."
+    },
+    {
+     "en": "Negative: I didn't use to drink coffee.",
+     "ar": "النفي: didn't use to (من غير d)."
+    },
+    {
+     "en": "Question: Did you use to play football?",
+     "ar": "السؤال: Did you use to ...?"
+    },
+    {
+     "en": "be used to + -ing = be familiar with: I am used to working nights.",
+     "ar": "be used to + ing = متعود على."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I used to sleep eight hours; now I sleep six.",
+     "ar": "كنت بنام تمن ساعات؛ دلوقتي بنام ستة."
+    },
+    {
+     "en": "There used to be a bookshop on this street.",
+     "ar": "كان في مكتبة في الشارع ده."
+    },
+    {
+     "en": "He didn't use to like coffee.",
+     "ar": "ماكانش بيحب القهوة."
+    },
+    {
+     "en": "I am used to getting up at five.",
+     "ar": "أنا متعود أصحى خمسة."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I used to walking to school.",
+     "right": "I used to walk to school.",
+     "whyAr": "used to + الفعل في المصدر، مش ing."
+    },
+    {
+     "wrong": "I didn't used to like it.",
+     "right": "I didn't use to like it.",
+     "whyAr": "بعد didn't بنكتب use من غير d."
+    },
+    {
+     "wrong": "I am used to work nights.",
+     "right": "I am used to working nights.",
+     "whyAr": "be used to معناها «متعود على»، وبعدها الفعل بـ ing."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "My father ___ work in a factory.",
+     "options": [
+      "used to",
+      "use to",
+      "is used to",
+      "was used to"
+     ],
+     "answer": 0,
+     "explain": "Past habit: used to + base verb.",
+     "explainAr": "عادة في الماضي: used to + الفعل."
+    },
+    {
+     "q": "There ___ be a market here.",
+     "options": [
+      "used to",
+      "use to",
+      "is used to",
+      "uses to"
+     ],
+     "answer": 0,
+     "explain": "There used to be = it existed before.",
+     "explainAr": "There used to be = كان موجود زمان."
+    },
+    {
+     "q": "She didn't ___ like fish.",
+     "options": [
+      "used to",
+      "use to",
+      "uses to",
+      "using to"
+     ],
+     "answer": 1,
+     "explain": "After didn't, write use to.",
+     "explainAr": "بعد didn't بنكتب use to."
+    },
+    {
+     "q": "After six months, I am used to ___ at five.",
+     "options": [
+      "get up",
+      "getting up",
+      "got up",
+      "to get up"
+     ],
+     "answer": 1,
+     "explain": "be used to + -ing.",
+     "explainAr": "بعد be used to بنستخدم الفعل + ing."
+    },
+    {
+     "q": "___ you use to live near the sea?",
+     "options": [
+      "Did",
+      "Do",
+      "Were",
+      "Are"
+     ],
+     "answer": 0,
+     "explain": "Questions use Did you use to ...?",
+     "explainAr": "السؤال بـ Did you use to ...?"
+    }
+   ]
+  }
+ ]
+}
