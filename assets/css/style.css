@@ -515,3 +515,15 @@ textarea{min-height:130px;resize:vertical;line-height:1.7}
   .brand>span{display:none}
   .nav .container{gap:8px}
 }
+
+/* ---------- 23. Arabic mode: let English content keep its own direction ---------- */
+html[dir="rtl"] .reader,
+html[dir="rtl"] .reader p,
+html[dir="rtl"] .ex,
+html[dir="rtl"] .line,
+html[dir="rtl"] .q,
+html[dir="rtl"] .opt,
+html[dir="rtl"] .example{
+  unicode-bidi:plaintext;
+  text-align:start;
+}
