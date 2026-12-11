@@ -63,7 +63,12 @@ body{
   -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
 }
 body[dir="rtl"]{font-family:var(--font-ar);line-height:1.85}
-img,svg{max-width:100%;display:block}
+img,svg,video,audio,iframe{max-width:100%}
+img,svg{display:block}
+html{max-width:100%;overflow-x:clip}
+body{max-width:100%;overflow-x:clip;overflow-wrap:break-word}
+.reader p,.reader li,.quiz p,.qa p{overflow-wrap:anywhere}
+.player,.quiz,.card,.level-card,.word-card,.tabs,.split>*{max-width:100%;min-width:0}
 a{color:var(--sky-600);text-decoration:none}
 a:hover{color:var(--navy-700)}
 button{font:inherit;color:inherit}
@@ -481,11 +486,15 @@ textarea{min-height:130px;resize:vertical;line-height:1.7}
 
 /* ---------- 21. Small-screen tuning ---------- */
 @media(max-width:560px){
-  .nav .container{min-height:62px;gap:8px}
-  .nav-actions{gap:6px}
-  .nav-actions .btn{padding:8px 12px;font-size:.78rem}
-  .brand{font-size:1.05rem}
-  .lang-toggle button{padding:6px 9px;font-size:.76rem}
+  .nav .container{min-height:62px;gap:6px;min-width:0}
+  .nav-actions{gap:4px;flex:0 0 auto}
+  .nav-actions .btn{padding:7px 10px;font-size:.75rem;white-space:nowrap}
+  .brand{font-size:1rem;min-width:0}
+  .brand>span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .brand-mark{width:34px;height:34px;border-radius:10px;font-size:.95rem;flex:0 0 auto}
+  .icon-btn.nav-toggle{flex:0 0 auto}
+  .lang-toggle{padding:2px}
+  .lang-toggle button{padding:5px 8px;font-size:.72rem}
   .author-strip{font-size:.72rem}
   .hero-trust{display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;text-align:start}
   .hero .container{padding-block:34px}
@@ -498,4 +507,11 @@ textarea{min-height:130px;resize:vertical;line-height:1.7}
   .play-btn{width:46px;height:46px}
   .tabs{width:100%}
   h1{font-size:1.85rem}
+}
+
+/* ---------- 22. Very narrow phones (<=365px): header fits without clipping ---------- */
+@media(max-width:365px){
+  .container{padding-inline:16px}
+  .brand>span{display:none}
+  .nav .container{gap:8px}
 }
