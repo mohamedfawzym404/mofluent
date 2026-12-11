@@ -523,6 +523,7 @@
     { href: "writing.html", en: "Writing", ar: "الكتابة" },
     { href: "challenges.html", en: "Challenges", ar: "التحديات" },
     { href: "tests.html", en: "Tests", ar: "الاختبارات" },
+    { href: "https://wa.me/201101318719", en: "Contact", ar: "للتواصل", external: true },
   ];
 
   MF.mountChrome = function (active) {
@@ -548,7 +549,9 @@
         '<div class="nav-links">' +
         NAV_ITEMS.map(
           (n) =>
-            '<a href="' + n.href + "?level=" + MF.currentLevel() + '"' + (n.href === active ? ' aria-current="page"' : "") +
+            '<a href="' + (n.external ? n.href : n.href + "?level=" + MF.currentLevel()) + '"' +
+            (n.external ? ' target="_blank" rel="noopener"' : "") +
+            (n.href === active ? ' aria-current="page"' : "") +
             ' data-en="' + n.en + '" data-ar="' + n.ar + '">' + n.en + "</a>"
         ).join("") +
         "</div>" +
