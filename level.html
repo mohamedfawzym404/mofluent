@@ -86,7 +86,9 @@ MF.ready(function () {
   document.getElementById("lvl-desc").textContent = MF.lang() === "ar" ? d[1] : d[0];
   document.getElementById("lvl-start").href = "vocabulary.html?level=" + id;
 
-  var live = id === "a1";
+  var live = false;
+  var L = null;
+
   var SECTIONS = [
     { href: "vocabulary.html", icon: "M4 5h7v14H4zM13 5h7v14h-7z", en: "Vocabulary", ar: "المفردات", dEn: "Words by topic, with audio, examples and search.", dAr: "كلمات حسب الموضوع، بصوت وأمثلة وبحث." },
     { href: "reading.html", icon: "M4 5h7v14H4zM13 5h7v14h-7z", en: "Reading", ar: "القراءة", dEn: "Long texts with audio that follows each sentence.", dAr: "نصوص طويلة بصوت بيتابع كل جملة." },
@@ -98,39 +100,216 @@ MF.ready(function () {
     { href: "tests.html", icon: "M9 12l2 2 4-4M12 3l9 5v8l-9 5-9-5V8z", en: "Tests & Exams", ar: "الاختبارات", dEn: "The level test and what it measures.", dAr: "اختبار المستوى وبيقس إيه." }
   ];
 
-  document.getElementById("availability").innerHTML = live
-    ? '<div class="notice notice--info"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg><div>' +
-      '<b>' + MF.t("A1 is live and complete.", "المستوى A1 جاهز وكامل.") + '</b> ' +
-      MF.t("100 words across 10 topics, 10 reading pieces with audio and 50 questions, 5 listening conversations, 10 grammar lessons, speaking and writing practice, 7 games and a 20-question level test.", "١٠٠ كلمة في ١٠ مواضيع، ١٠ قطع قراءة بصوت و٥٠ سؤال، ٥ محادثات استماع، ١٠ دروس قواعد، تدريب تحدث وكتابة، ٧ ألعاب، واختبار مستوى ٢٠ سؤال.") +
-      '</div></div>'
-    : '<div class="notice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg><div>' +
-      '<b>' + MF.t("This level is still being written.", "المستوى ده لسه بيتكتب.") + '</b> ' +
-      MF.t("The structure is ready, but the lessons for this level are not published yet. Nothing here is filled with placeholder content. A1 is complete and open now.", "الهيكل جاهز، لكن دروس المستوى ده لسه ماتنشرتش. مفيش حاجة هنا معمولة بمحتوى وهمي. المستوى A1 كامل ومتاح دلوقتي.") +
-      ' <a href="level.html?level=a1">' + MF.t("Open A1", "افتح A1") + '</a></div></div>';
+  var SKILLS = {
+      "a1": [
+          [
+              "Introduce yourself and ask simple questions",
+              "تعرّف نفسك وتسأل أسئلة بسيطة"
+          ],
+          [
+              "Order food and drink, and ask the price",
+              "تطلب أكل وشرب وتسأل عن السعر"
+          ],
+          [
+              "Talk about your day, family and work",
+              "تتكلم عن يومك وعيلتك وشغلك"
+          ],
+          [
+              "Understand short clear conversations",
+              "تفهم محادثات قصيرة وواضحة"
+          ],
+          [
+              "Write short sentences about yourself",
+              "تكتب جمل قصيرة عن نفسك"
+          ],
+          [
+              "Read a 150-word story and answer questions about it",
+              "تقرأ قصة ١٥٠ كلمة وتجاوب عليها"
+          ]
+      ],
+      "a2": [
+          [
+              "Handle shops, trains, hotels and appointments without switching to Arabic",
+              "تتعامل في المحلات والقطارات والفنادق والمواعيد من غير ما ترجع للعربي"
+          ],
+          [
+              "Tell a short story about last week with the past simple",
+              "تحكي عن الأسبوع اللي فات بالماضي البسيط"
+          ],
+          [
+              "Talk about plans with going to and will",
+              "تتكلم عن خططك بـ going to و will"
+          ],
+          [
+              "Compare things: cheaper, more comfortable, the best",
+              "تقارن بين الحاجات: أرخص، أريح، الأحسن"
+          ],
+          [
+              "Write a short message or email that gets a reply",
+              "تكتب رسالة أو إيميل قصير يجيب رد"
+          ],
+          [
+              "Follow a two-minute conversation at normal speed",
+              "تفهم محادثة دقيقتين بالسرعة العادية"
+          ]
+      ],
+      "b1": [
+          [
+              "Give an opinion and support it in a discussion",
+              "تدي رأيك وتدعمه في نقاش"
+          ],
+          [
+              "Tell a story with a clear beginning, middle and end",
+              "تحكي حكاية ببداية ووسط ونهاية واضحة"
+          ],
+          [
+              "Use present perfect and past simple where each belongs",
+              "تستخدم المضارع التام والماضي البسيط كل واحد في مكانه"
+          ],
+          [
+              "Deal with problems: complain, apologise, ask for a refund",
+              "تتعامل مع المشاكل: تشتكي، تعتذر، تطلب استرداد"
+          ],
+          [
+              "Follow the main point of a news article or a podcast",
+              "تفهم الفكرة الأساسية لمقال أو بودكاست"
+          ],
+          [
+              "Write a connected paragraph of about 120 words",
+              "تكتب فقرة مترابطة من حوالي ١٢٠ كلمة"
+          ]
+      ],
+      "b2": [
+          [
+              "Argue a position and answer the other side",
+              "تدافع عن موقف وترد على الطرف التاني"
+          ],
+          [
+              "Follow fast speech, including interviews and films",
+              "تتابع كلام سريع، مقابلات وأفلام"
+          ],
+          [
+              "Use conditionals and passives without stopping to think",
+              "تستخدم الشرط والمبني للمجهول من غير ما تقف تفكر"
+          ],
+          [
+              "Hedge, soften and stay polite at work",
+              "تلطّف كلامك وتفضل مؤدب في الشغل"
+          ],
+          [
+              "Read a 400-word article and summarise it",
+              "تقرأ مقال ٤٠٠ كلمة وتلخصه"
+          ],
+          [
+              "Write a clear email that argues for something",
+              "تكتب إيميل واضح يدافع عن حاجة"
+          ]
+      ],
+      "c1": [
+          [
+              "Use English flexibly for work, study and negotiation",
+              "تستخدم الإنجليزي بمرونة في الشغل والدراسة والتفاوض"
+          ],
+          [
+              "Understand implicit meaning, tone and implication",
+              "تفهم المعنى الضمني والنبرة والتلميح"
+          ],
+          [
+              "Write precise, well-organised text with a clear structure",
+              "تكتب نص دقيق ومنظم ببناء واضح"
+          ],
+          [
+              "Take notes from a lecture or meeting and use them",
+              "تاخد نوتس من محاضرة أو اجتماع وتستخدمها"
+          ],
+          [
+              "Control register: formal, neutral and casual",
+              "تتحكم في المستوى: رسمي، محايد، عامي"
+          ],
+          [
+              "Speak at length without losing your thread",
+              "تتكلم لفترة من غير ما تفقد الخط"
+          ]
+      ],
+      "c2": [
+          [
+              "Understand almost everything you read or hear, nuance included",
+              "تفهم تقريبًا كل حاجة بتقراها أو بتسمعها، بالفروق الدقيقة"
+          ],
+          [
+              "Express yourself with precision and control of style",
+              "تعبّر بدقة وتحكم في الأسلوب"
+          ],
+          [
+              "Recognise irony, understatement and rhetorical moves",
+              "تدرك السخرية والتخفيف والحركات البلاغية"
+          ],
+          [
+              "Summarise a complex argument in a few lines",
+              "تلخص حجة معقدة في كام سطر"
+          ],
+          [
+              "Write for a demanding reader: reports, essays, reviews",
+              "تكتب لقارئ صعب: تقارير، مقالات، مراجعات"
+          ],
+          [
+              "Move between registers and idioms without sounding foreign",
+              "تتنقل بين المستويات والتعبيرات من غير ما تبان أجنبي"
+          ]
+      ]
+  };
 
-  document.getElementById("sections").innerHTML = SECTIONS.map(function (s) {
-    return '<a class="card card--hover" href="' + s.href + '?level=' + id + '" style="text-decoration:none">' +
-      '<span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="' + s.icon + '"/></svg></span>' +
-      '<h3 style="margin:12px 0 4px" data-en="' + s.en + '" data-ar="' + s.ar + '">' + s.en + '</h3>' +
-      '<p style="color:var(--muted);font-size:.88rem;margin:0" data-en="' + s.dEn + '" data-ar="' + s.dAr + '">' + s.dEn + '</p>' +
-      (live ? '' : '<span class="badge badge--soon" style="margin-top:10px" data-en="Being written" data-ar="بتتكتب">Being written</span>') +
-      '</a>';
-  }).join("");
+  function paintSections() {
+    document.getElementById("sections").innerHTML = SECTIONS.map(function (s) {
+      return '<a class="card card--hover" href="' + s.href + '?level=' + id + '" style="text-decoration:none">' +
+        '<span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="' + s.icon + '"/></svg></span>' +
+        '<h3 style="margin:12px 0 4px" data-en="' + s.en + '" data-ar="' + s.ar + '">' + s.en + '</h3>' +
+        '<p style="color:var(--muted);font-size:.88rem;margin:0" data-en="' + s.dEn + '" data-ar="' + s.dAr + '">' + s.dEn + '</p>' +
+        (live ? '' : '<span class="badge badge--soon" style="margin-top:10px" data-en="Being written" data-ar="بتتكتب">Being written</span>') +
+        '</a>';
+    }).join("");
+    MF.applyLang();
+  }
 
-  var SKILLS = [
-    ["Introduce yourself and ask simple questions", "تعرّف نفسك وتسأل أسئلة بسيطة"],
-    ["Order food and drink, and ask the price", "تطلب أكل وشرب وتسأل عن السعر"],
-    ["Talk about your day, family and work", "تتكلم عن يومك وعيلتك وشغلك"],
-    ["Understand short clear conversations", "تفهم محادثات قصيرة وواضحة"],
-    ["Write short sentences about yourself", "تكتب جمل قصيرة عن نفسك"],
-    ["Read a 150-word story and answer questions about it", "تقرأ قصة ١٥٠ كلمة وتجاوب عليها"]
-  ];
-  document.getElementById("skills").innerHTML = SKILLS.map(function (s) {
-    return '<div class="feature"><span class="card-icon card-icon--mint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 13l4 4L19 7"/></svg></span>' +
-      '<p style="margin:0;color:var(--ink-soft)" data-en="' + s[0] + '" data-ar="' + s[1] + '">' + s[0] + '</p></div>';
-  }).join("");
+  function paintAvailability() {
+    var el = document.getElementById("availability");
+    if (live && L) {
+      var en = L.words + " words in " + L.topics + " topics, " + L.reading + " reading pieces with audio and " + L.readingQuestions +
+        " questions, " + L.listening + " listening conversations, " + L.grammar + " grammar lessons, " + L.speaking +
+        " speaking prompts, " + L.writing + " writing tasks, " + L.games + " games and a " + L.testQuestions + "-question level test.";
+      var ar = L.words + " كلمة في " + L.topics + " موضوع، " + L.reading + " قطعة قراءة بصوت و" + L.readingQuestions +
+        " سؤال، " + L.listening + " محادثة استماع، " + L.grammar + " درس قواعد، " + L.speaking + " تدريب تحدث، " +
+        L.writing + " مهمة كتابة، " + L.games + " ألعاب، واختبار " + L.testQuestions + " سؤال.";
+      el.innerHTML = '<div class="notice notice--info"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg><div>' +
+        '<b>' + MF.t(meta.code + " is live and complete.", "المستوى " + meta.code + " جاهز وكامل.") + '</b> ' + MF.t(en, ar) + '</div></div>';
+    } else {
+      el.innerHTML = '<div class="notice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg><div>' +
+        '<b>' + MF.t("This level is still being written.", "المستوى ده لسه بيتكتب.") + '</b> ' +
+        MF.t("The structure is ready, but the lessons for this level are not published yet. Nothing here is filled with placeholder content.",
+             "الهيكل جاهز، لكن دروس المستوى ده لسه ماتنشرتش. مفيش حاجة هنا معمولة بمحتوى وهمي.") +
+        ' <a href="level.html">' + MF.t("See which levels are ready", "شوف المستويات الجاهزة") + '</a></div></div>';
+    }
+  }
 
-  MF.applyLang();
+  function paintSkills() {
+    var list = SKILLS[id] || SKILLS.a1;
+    document.getElementById("skills").innerHTML = list.map(function (s) {
+      return '<div class="feature"><span class="card-icon card-icon--mint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 13l4 4L19 7"/></svg></span>' +
+        '<p style="margin:0;color:var(--ink-soft)" data-en="' + s[0] + '" data-ar="' + s[1] + '">' + s[0] + '</p></div>';
+    }).join("");
+    MF.applyLang();
+  }
+
+  paintAvailability();
+  paintSections();
+  paintSkills();
+
+  MF.loadJSON("data/levels.json").then(function (m) {
+    L = m[id] || null;
+    live = !!(L && L.available);
+    paintAvailability();
+    paintSections();
+  }).catch(function () { });
 });
 </script>
 </body>

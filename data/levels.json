@@ -1,0 +1,80 @@
+{
+ "a1": {
+  "available": true,
+  "words": 100,
+  "topics": 10,
+  "reading": 10,
+  "readingQuestions": 50,
+  "listening": 5,
+  "grammar": 10,
+  "speaking": 22,
+  "writing": 6,
+  "games": 7,
+  "testQuestions": 20
+ },
+ "a2": {
+  "available": false,
+  "words": 0,
+  "topics": 0,
+  "reading": 0,
+  "readingQuestions": 0,
+  "listening": 0,
+  "grammar": 0,
+  "speaking": 0,
+  "writing": 0,
+  "games": 7,
+  "testQuestions": 20
+ },
+ "b1": {
+  "available": false,
+  "words": 0,
+  "topics": 0,
+  "reading": 0,
+  "readingQuestions": 0,
+  "listening": 0,
+  "grammar": 0,
+  "speaking": 0,
+  "writing": 0,
+  "games": 7,
+  "testQuestions": 20
+ },
+ "b2": {
+  "available": false,
+  "words": 0,
+  "topics": 0,
+  "reading": 0,
+  "readingQuestions": 0,
+  "listening": 0,
+  "grammar": 0,
+  "speaking": 0,
+  "writing": 0,
+  "games": 7,
+  "testQuestions": 20
+ },
+ "c1": {
+  "available": false,
+  "words": 0,
+  "topics": 0,
+  "reading": 0,
+  "readingQuestions": 0,
+  "listening": 0,
+  "grammar": 0,
+  "speaking": 0,
+  "writing": 0,
+  "games": 7,
+  "testQuestions": 20
+ },
+ "c2": {
+  "available": false,
+  "words": 0,
+  "topics": 0,
+  "reading": 0,
+  "readingQuestions": 0,
+  "listening": 0,
+  "grammar": 0,
+  "speaking": 0,
+  "writing": 0,
+  "games": 7,
+  "testQuestions": 20
+ }
+}

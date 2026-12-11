@@ -41,9 +41,9 @@
         </div>
         <div class="hero-trust">
           <div><b>6</b><span data-en="CEFR levels" data-ar="مستويات CEFR">CEFR levels</span></div>
-          <div><b>100</b><span data-en="A1 words live now" data-ar="كلمة A1 متاحة الآن">A1 words live now</span></div>
+          <div><b id="stat-words">100</b><span data-en="words live now" data-ar="كلمة متاحة الآن">words live now</span></div>
           <div><b>8</b><span data-en="skills per level" data-ar="مهارات لكل مستوى">skills per level</span></div>
-          <div><b>10</b><span data-en="A1 reading pieces" data-ar="قطعة قراءة A1">A1 reading pieces</span></div>
+          <div><b id="stat-reading">10</b><span data-en="reading pieces with audio" data-ar="قطعة قراءة بصوت">reading pieces with audio</span></div>
         </div>
       </div>
 
@@ -158,7 +158,7 @@
       <div class="section-head reveal">
         <span class="eyebrow" data-en="Start here" data-ar="ابدأ من هنا">Start here</span>
         <h2 style="margin-top:14px" data-en="Stories and conversations, ready now." data-ar="قصص ومحادثات جاهزة دلوقتي.">Stories and conversations, ready now.</h2>
-        <p data-en="Real A1 reading pieces with full audio and comprehension questions. More levels are being written and added." data-ar="قطع قراءة A1 حقيقية بصوت كامل وأسئلة فهم. باقي المستويات بتتكتب وبتتضاف.">Real A1 reading pieces with full audio and comprehension questions. More levels are being written and added.</p>
+        <p data-en="Real reading pieces from the course, with full audio and comprehension questions." data-ar="قطع قراءة A1 حقيقية بصوت كامل وأسئلة فهم. باقي المستويات بتتكتب وبتتضاف.">Real A1 reading pieces with full audio and comprehension questions. More levels are being written and added.</p>
       </div>
       <div class="grid grid-3" id="featured-grid"></div>
       <div class="center" style="margin-top:28px">
@@ -216,7 +216,7 @@ MF.ready(function () {
 
   /* levels */
   const LEVELS = [
-    { id: "a1", code: "A1", en: "Beginner", ar: "مبتدئ", live: true,
+    { id: "a1", code: "A1", en: "Beginner", ar: "مبتدئ", live: false,
       dEn: "First words, everyday situations, short clear sentences.",
       dAr: "أول كلمات، مواقف يومية، جمل قصيرة وواضحة." },
     { id: "a2", code: "A2", en: "Elementary", ar: "أساسي", live: false,
@@ -235,6 +235,7 @@ MF.ready(function () {
       dEn: "Near-native control of style, register and subtle meaning.",
       dAr: "تحكم شبه أصلي في الأسلوب والمستوى والمعنى الدقيق." }
   ];
+  function paintLevels() {
   document.getElementById("level-grid").innerHTML = LEVELS.map(function (l) {
     return '<a class="level-card reveal ' + (l.live ? "is-live" : "") + '" href="level.html?level=' + l.id + '" style="text-decoration:none">' +
       '<div style="display:flex;align-items:center;justify-content:space-between;gap:8px">' +
@@ -250,6 +251,18 @@ MF.ready(function () {
         (l.live ? "Open level →" : "See what is ready →") + '</span></span>' +
     '</a>';
   }).join("");
+  }
+  paintLevels();
+  MF.loadJSON("data/levels.json").then(function (m) {
+    var words = 0, reading = 0;
+    LEVELS.forEach(function (l) {
+      l.live = !!(m[l.id] && m[l.id].available);
+      if (l.live) { words += m[l.id].words || 0; reading += m[l.id].reading || 0; }
+    });
+    var sw = document.getElementById("stat-words"); if (sw) sw.textContent = words;
+    var sr = document.getElementById("stat-reading"); if (sr) sr.textContent = reading;
+    paintLevels();
+  }).catch(function () { });
 
   /* live KPIs */
   function paintKpis() {
@@ -264,7 +277,7 @@ MF.ready(function () {
   document.addEventListener("mf:store", paintKpis);
 
   /* featured readings from the real A1 data */
-  MF.loadJSON("data/a1/reading.json").then(function (data) {
+  MF.loadJSON(MF.data("reading", "a1")).then(function (data) {
     const items = data.pieces.slice(0, 3);
     document.getElementById("featured-grid").innerHTML = items.map(function (p) {
       return '<a class="card card--hover reveal" href="read.html?id=' + p.id + '" style="text-decoration:none">' +

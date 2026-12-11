@@ -15,9 +15,9 @@
 <div id="site-header"></div>
 <main>
   <div class="container page-head">
-    <div class="breadcrumb"><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a> <span>/</span> <a href="level.html?level=a1">A1</a> <span>/</span> <span data-en="Vocabulary" data-ar="المفردات">Vocabulary</span></div>
+    <div class="breadcrumb"><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a> <span>/</span> <a href="level.html?level=a1" data-bc-level>A1</a> <span>/</span> <span data-en="Vocabulary" data-ar="المفردات">Vocabulary</span></div>
     <h1 data-en="Vocabulary" data-ar="المفردات">Vocabulary</h1>
-    <p class="lede" data-en="100 A1 words in ten topics. Every word has its Arabic meaning, its type, an example, its translation and real pronunciation." data-ar="١٠٠ كلمة A1 في عشرة مواضيع. كل كلمة معاها معناها بالعربي ونوعها ومثال وترجمته ونطق حقيقي.">100 A1 words in ten topics. Every word has its Arabic meaning, its type, an example, its translation and real pronunciation.</p>
+    <p class="lede" data-en="Every word in this level, grouped by topic, with its Arabic meaning, its type, an example, its translation and real pronunciation." data-ar="١٠٠ كلمة A1 في عشرة مواضيع. كل كلمة معاها معناها بالعربي ونوعها ومثال وترجمته ونطق حقيقي.">100 A1 words in ten topics. Every word has its Arabic meaning, its type, an example, its translation and real pronunciation.</p>
   </div>
 
   <section class="section section--tight">
@@ -85,7 +85,7 @@ MF.ready(function () {
 
   function esc(s) { return MF.escape(s); }
 
-  MF.loadJSON("data/a1/vocabulary.json").then(function (data) {
+  MF.loadJSON(MF.data("vocabulary")).then(function (data) {
     DATA = data;
     MF.setDict(data.words);
     renderTopics();

@@ -28,7 +28,7 @@
 <div id="site-header"></div>
 <main>
   <div class="container page-head">
-    <div class="breadcrumb"><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a> <span>/</span> <a href="level.html?level=a1">A1</a> <span>/</span> <span data-en="Challenges" data-ar="التحديات">Challenges</span></div>
+    <div class="breadcrumb"><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a> <span>/</span> <a href="level.html?level=a1" data-bc-level>A1</a> <span>/</span> <span data-en="Challenges" data-ar="التحديات">Challenges</span></div>
     <h1 data-en="Challenge zone" data-ar="منطقة التحديات">Challenge zone</h1>
     <p class="lede" data-en="Seven short games, all built from the words and sentences you have already met in this level. Fast, mobile-friendly, and every answer counts towards your progress." data-ar="سبع ألعاب قصيرة، كلها من الكلمات والجمل اللي شفتها في المستوى ده. سريعة، مناسبة للموبايل، وكل إجابة بتتحسب في تقدمك.">Seven short games, all built from the words and sentences you have already met in this level. Fast, mobile-friendly, and every answer counts towards your progress.</p>
   </div>
@@ -52,7 +52,7 @@
 <script>
 MF.ready(function () {
   MF.mountChrome("challenges.html");
-  var WORDS = [], GRAMMAR = [], LEVEL = "a1";
+  var WORDS = [], GRAMMAR = [], LEVEL = MF.currentLevel();
 
   var GAMES = [
     { id: "choose", en: "Choose the word", ar: "اختار الكلمة", dEn: "Match the English word with its Arabic meaning.", dAr: "وصّل الكلمة الإنجليزية بمعناها العربي." },
@@ -74,7 +74,7 @@ MF.ready(function () {
       '<p style="margin:0;color:var(--muted);font-size:.86rem" data-en="' + g.dEn + '" data-ar="' + g.dAr + '">' + g.dEn + "</p></button>";
   }).join("");
 
-  Promise.all([MF.loadJSON("data/a1/vocabulary.json"), MF.loadJSON("data/a1/grammar.json")]).then(function (r) {
+  Promise.all([MF.loadJSON(MF.data("vocabulary")), MF.loadJSON(MF.data("grammar"))]).then(function (r) {
     WORDS = r[0].words; GRAMMAR = r[1].lessons;
     MF.setDict(WORDS);
   });

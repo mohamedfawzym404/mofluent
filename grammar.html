@@ -15,9 +15,9 @@
 <div id="site-header"></div>
 <main>
   <div class="container page-head">
-    <div class="breadcrumb"><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a> <span>/</span> <a href="level.html?level=a1">A1</a> <span>/</span> <span data-en="Grammar" data-ar="القواعد">Grammar</span></div>
+    <div class="breadcrumb"><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a> <span>/</span> <a href="level.html?level=a1" data-bc-level>A1</a> <span>/</span> <span data-en="Grammar" data-ar="القواعد">Grammar</span></div>
     <h1 data-en="Grammar academy" data-ar="أكاديمية القواعد">Grammar academy</h1>
-    <p class="lede" data-en="Ten A1 rules in the order you actually need them. Each one: a plain Arabic explanation, examples with translation, the mistakes people really make, and practice." data-ar="عشر قواعد A1 بالترتيب اللي إنت محتاجه فعلًا. كل قاعدة: شرح عربي بسيط، أمثلة مترجمة، الأخطاء اللي الناس بتعملها فعلًا، وتدريب.">Ten A1 rules in the order you actually need them. Each one: a plain Arabic explanation, examples with translation, the mistakes people really make, and practice.</p>
+    <p class="lede" data-en="The rules of this level in the order you actually need them. Each one: a plain Arabic explanation, examples with translation, the mistakes people really make, and practice." data-ar="عشر قواعد A1 بالترتيب اللي إنت محتاجه فعلًا. كل قاعدة: شرح عربي بسيط، أمثلة مترجمة، الأخطاء اللي الناس بتعملها فعلًا، وتدريب.">Ten A1 rules in the order you actually need them. Each one: a plain Arabic explanation, examples with translation, the mistakes people really make, and practice.</p>
   </div>
   <section class="section section--tight">
     <div class="container">
@@ -42,8 +42,8 @@
 MF.ready(function () {
   MF.mountChrome("grammar.html");
   var LESSONS = [];
-  MF.loadJSON("data/a1/vocabulary.json").then(function (v) { MF.setDict(v.words); });
-  MF.loadJSON("data/a1/grammar.json").then(function (d) {
+  MF.loadJSON(MF.data("vocabulary")).then(function (v) { MF.setDict(v.words); });
+  MF.loadJSON(MF.data("grammar")).then(function (d) {
     LESSONS = d.lessons;
     var s = MF.store.read();
     document.getElementById("lessons").innerHTML = LESSONS.map(function (l, i) {

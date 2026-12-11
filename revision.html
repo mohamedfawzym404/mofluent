@@ -53,7 +53,7 @@ MF.ready(function () {
   MF.mountChrome("revision.html");
   var WORDS = [], deck = [], idx = 0, revealed = false;
 
-  MF.loadJSON("data/a1/vocabulary.json").then(function (d) {
+  MF.loadJSON(MF.data("vocabulary")).then(function (d) {
     WORDS = d.words;
     MF.setDict(WORDS);
     build();

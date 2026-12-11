@@ -526,6 +526,13 @@
   ];
 
   MF.mountChrome = function (active) {
+    const code = MF.levelCode();
+    const lvl = MF.currentLevel();
+    document.querySelectorAll("[data-bc-level]").forEach(function (a) {
+      a.textContent = code;
+      a.setAttribute("href", "level.html?level=" + lvl);
+    });
+    if (document.title.indexOf("A1") > -1) document.title = document.title.replace("A1", code);
     const header = document.getElementById("site-header");
     if (header) {
       header.innerHTML =
@@ -541,7 +548,7 @@
         '<div class="nav-links">' +
         NAV_ITEMS.map(
           (n) =>
-            '<a href="' + n.href + '"' + (n.href === active ? ' aria-current="page"' : "") +
+            '<a href="' + n.href + "?level=" + MF.currentLevel() + '"' + (n.href === active ? ' aria-current="page"' : "") +
             ' data-en="' + n.en + '" data-ar="' + n.ar + '">' + n.en + "</a>"
         ).join("") +
         "</div>" +
@@ -640,5 +647,26 @@
     c2: { code: "C2", en: "Proficiency", ar: "إتقان" },
   };
   MF.currentLevel = () => new URLSearchParams(location.search).get("level") || MF.store.read().level || "a1";
-  MF.loadJSON = (path) => fetch(path).then((r) => (r.ok ? r.json() : Promise.reject(new Error(path + " " + r.status))));
+  MF.levelCode = () => (MF.levelMeta[MF.currentLevel()] || MF.levelMeta.a1).code;
+  MF.data = (name, level) => "data/" + (level || MF.currentLevel()) + "/" + name + ".json";
+
+  /* A level whose lessons are not published yet: say so plainly instead of showing an empty page. */
+  MF.levelSoon = function () {
+    if (document.getElementById("level-soon")) return;
+    var code = MF.levelCode();
+    var box = document.createElement("div");
+    box.id = "level-soon";
+    box.style.cssText = "max-width:1100px;margin:18px auto 0;padding:14px 18px;border:1px solid #cfe3f7;background:#eef7ff;border-radius:12px;font-size:15px;line-height:1.55;color:#0f2a44";
+    box.innerHTML = "<b>" + MF.t(code + " is still being written.", "المستوى " + code + " لسه بيتكتب.") + "</b> " +
+      MF.t("There is no placeholder content on this page: this level simply has no lessons published yet.", "مفيش محتوى وهمي هنا: المستوى ده لسه مفيش له دروس منشورة.") +
+      ' <a href="level.html" style="font-weight:700">' + MF.t("See which levels are ready", "شوف المستويات الجاهزة") + "</a>";
+    var main = document.querySelector("main") || document.body;
+    main.insertBefore(box, main.firstChild);
+  };
+
+  MF.loadJSON = (path) => fetch(path).then((r) => {
+    if (r.ok) return r.json();
+    if (/^data\/(a2|b1|b2|c1|c2)\//.test(path)) MF.levelSoon();
+    return Promise.reject(new Error(path + " " + r.status));
+  });
 })();

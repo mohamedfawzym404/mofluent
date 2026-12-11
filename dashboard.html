@@ -28,7 +28,8 @@
         <div>
           <div class="card" style="margin-bottom:18px">
             <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px">
-              <h2 style="margin:0;font-size:1.2rem" data-en="A1 completion" data-ar="إنجاز A1">A1 completion</h2>
+              <h2 style="margin:0;font-size:1.2rem" data-en="Level completion" data-ar="إنجاز المستوى">Level completion</h2>
+              <span class="badge badge--sky" id="dash-lvl-code">A1</span>
               <span class="badge badge--sky" id="pct-badge">0%</span>
             </div>
             <div class="progress-track" style="background:var(--sky-100);height:10px"><div class="progress-fill" id="bar" style="background:linear-gradient(90deg,var(--sky-400),var(--sky-600))"></div></div>
@@ -55,7 +56,7 @@
             <h3 style="margin-bottom:10px" data-en="Quick actions" data-ar="إجراءات سريعة">Quick actions</h3>
             <a class="btn btn--primary btn--block" href="revision.html" style="margin-bottom:8px" data-en="Review today's words" data-ar="راجع كلمات النهاردة">Review today's words</a>
             <a class="btn btn--ghost btn--block" href="reading.html" style="margin-bottom:8px" data-en="Read a piece" data-ar="اقرأ قطعة">Read a piece</a>
-            <a class="btn btn--ghost btn--block" href="tests.html" style="margin-bottom:8px" data-en="Take the A1 test" data-ar="اعمل اختبار A1">Take the A1 test</a>
+            <a class="btn btn--ghost btn--block" href="tests.html" style="margin-bottom:8px" data-en="Take the level test" data-ar="اعمل اختبار المستوى">Take the level test</a>
             <button class="btn btn--soft btn--block" id="reset" data-en="Reset my progress" data-ar="امسح تقدمي">Reset my progress</button>
           </div>
         </aside>
@@ -69,6 +70,15 @@
 MF.ready(function () {
   MF.mountChrome("dashboard.html");
   var TOTAL = { words: 100, reading: 10, listening: 5, grammar: 10, tests: 1 };
+  var LVL = MF.currentLevel();
+  var codeEl = document.getElementById("dash-lvl-code");
+  if (codeEl) codeEl.textContent = MF.levelCode();
+  MF.loadJSON("data/levels.json").then(function (m) {
+    var L = m[LVL];
+    if (!L) return;
+    TOTAL = { words: L.words, reading: L.reading, listening: L.listening, grammar: L.grammar, tests: L.tests };
+    if (typeof paint === "function") paint();
+  }).catch(function () { });
 
   function paint() {
     var s = MF.store.read();

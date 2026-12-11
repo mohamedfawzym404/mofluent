@@ -82,13 +82,13 @@ MF.ready(function () {
   var id = new URLSearchParams(location.search).get("id");
   var track = null, idx = 0, playing = false, rate = 1;
 
-  MF.loadJSON("data/a1/vocabulary.json").then(function (v) { MF.setDict(v.words); });
-  MF.loadJSON("data/a1/listening.json").then(function (data) {
+  MF.loadJSON(MF.data("vocabulary")).then(function (v) { MF.setDict(v.words); });
+  MF.loadJSON(MF.data("listening")).then(function (data) {
     track = data.tracks.find(function (t) { return t.id === id; }) || data.tracks[0];
     document.title = track.title + " — MOFLUENT";
     document.getElementById("bc").textContent = track.title;
     document.getElementById("title").textContent = track.title;
-    document.getElementById("meta").innerHTML = '<span class="badge badge--sky">A1</span><span>' + track.accent.replace("en-", "") + "</span><span>" + MF.escape(track.setting) + "</span>";
+    document.getElementById("meta").innerHTML = '<span class="badge badge--sky">' + MF.levelCode() + '</span><span>' + track.accent.replace("en-", "") + "</span><span>" + MF.escape(track.setting) + "</span>";
     document.getElementById("hint").textContent = MF.t("Two voices: the two speakers sound different on purpose.", "صوتين: المتكلمين بيختلف صوتهم عن قصد.");
 
     document.getElementById("transcript").innerHTML = track.lines.map(function (l, i) {

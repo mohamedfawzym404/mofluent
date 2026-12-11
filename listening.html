@@ -15,7 +15,7 @@
 <div id="site-header"></div>
 <main>
   <div class="container page-head">
-    <div class="breadcrumb"><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a> <span>/</span> <a href="level.html?level=a1">A1</a> <span>/</span> <span data-en="Listening" data-ar="الاستماع">Listening</span></div>
+    <div class="breadcrumb"><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a> <span>/</span> <a href="level.html?level=a1" data-bc-level>A1</a> <span>/</span> <span data-en="Listening" data-ar="الاستماع">Listening</span></div>
     <h1 data-en="Listening lab" data-ar="معمل الاستماع">Listening lab</h1>
     <p class="lede" data-en="Five conversations for real situations: a café, an airport, a hotel phone call, a doctor's visit and a first day at work. American and British voices, three speeds, and a mode that hides the text." data-ar="خمس محادثات لمواقف حقيقية: كافيه، مطار، مكالمة فندق، زيارة دكتور، وأول يوم شغل. أصوات أمريكي وبريطاني، تلات سرعات، ووضع بيخفي النص.">Five conversations for real situations: a café, an airport, a hotel phone call, a doctor's visit and a first day at work. American and British voices, three speeds, and a mode that hides the text.</p>
   </div>
@@ -28,12 +28,12 @@
 <script>
 MF.ready(function () {
   MF.mountChrome("listening.html");
-  MF.loadJSON("data/a1/listening.json").then(function (data) {
+  MF.loadJSON(MF.data("listening")).then(function (data) {
     var s = MF.store.read();
     document.getElementById("tracks").innerHTML = data.tracks.map(function (t) {
       var done = s.listening[t.id];
       return '<a class="card card--hover" href="listen.html?id=' + t.id + '" style="text-decoration:none;display:flex;flex-direction:column">' +
-        '<div class="card-meta" style="margin-bottom:8px"><span class="badge badge--sky">A1</span><span>' + t.accent.replace("en-", "") + '</span><span>' + t.lines.length + " " + MF.t("lines", "سطر") + "</span>" +
+        '<div class="card-meta" style="margin-bottom:8px"><span class="badge badge--sky">' + MF.levelCode() + '</span><span>' + t.accent.replace("en-", "") + '</span><span>' + t.lines.length + " " + MF.t("lines", "سطر") + "</span>" +
         (done ? '<span class="badge">' + done.score + "/" + done.total + "</span>" : "") + "</div>" +
         '<h3 style="margin-bottom:6px">' + MF.escape(t.title) + "</h3>" +
         '<p style="color:var(--muted);font-size:.9rem">' + MF.escape(t.setting) + "</p>" +

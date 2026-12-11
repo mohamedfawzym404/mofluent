@@ -15,7 +15,7 @@
 <div id="site-header"></div>
 <main>
   <div class="container page-head">
-    <div class="breadcrumb"><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a> <span>/</span> <a href="level.html?level=a1">A1</a> <span>/</span> <span data-en="Speaking" data-ar="التحدث">Speaking</span></div>
+    <div class="breadcrumb"><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a> <span>/</span> <a href="level.html?level=a1" data-bc-level>A1</a> <span>/</span> <span data-en="Speaking" data-ar="التحدث">Speaking</span></div>
     <h1 data-en="Speaking practice" data-ar="تدريب التحدث">Speaking practice</h1>
     <p class="lede" data-en="Hear the sentence, say it out loud, record yourself, and listen back. Recording uses your device microphone and stays on your device." data-ar="اسمع الجملة، قولها بصوت عالي، سجّل نفسك، واسمع نفسك. التسجيل بيستخدم مايك الجهاز وبيبقى على جهازك.">Hear the sentence, say it out loud, record yourself, and listen back. Recording uses your device microphone and stays on your device.</p>
   </div>
@@ -39,11 +39,11 @@
 <script>
 MF.ready(function () {
   MF.mountChrome("speaking.html");
-  MF.loadJSON("data/a1/vocabulary.json").then(function (v) { MF.setDict(v.words); });
+  MF.loadJSON(MF.data("vocabulary")).then(function (v) { MF.setDict(v.words); });
 
   var rec = null, chunks = [], currentBtn = null;
 
-  MF.loadJSON("data/a1/speaking.json").then(function (data) {
+  MF.loadJSON(MF.data("speaking")).then(function (data) {
     var tabs = document.getElementById("tabs");
     tabs.innerHTML = data.sets.map(function (s, i) {
       return '<button role="tab" data-set="' + s.id + '" aria-selected="' + (i === 0) + '">' + MF.escape(MF.lang() === "ar" ? s.titleAr : s.title) + "</button>";

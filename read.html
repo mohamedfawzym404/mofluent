@@ -111,14 +111,14 @@ MF.ready(function () {
   var id = new URLSearchParams(location.search).get("id");
   var piece = null, sentences = [], player = null, sentEls = [];
 
-  MF.loadJSON("data/a1/vocabulary.json").then(function (v) { MF.setDict(v.words); });
-  MF.loadJSON("data/a1/reading.json").then(function (data) {
+  MF.loadJSON(MF.data("vocabulary")).then(function (v) { MF.setDict(v.words); });
+  MF.loadJSON(MF.data("reading")).then(function (data) {
     piece = data.pieces.find(function (p) { return p.id === id; }) || data.pieces[0];
     document.title = piece.title + " — MOFLUENT";
     document.getElementById("bc").textContent = piece.title;
     document.getElementById("title").textContent = piece.title;
     document.getElementById("meta").innerHTML =
-      '<span class="badge badge--sky">A1</span><span>' + piece.minutes + " " + MF.t("min read", "دقايق قراءة") +
+      '<span class="badge badge--sky">' + MF.levelCode() + '</span><span>' + piece.minutes + " " + MF.t("min read", "دقايق قراءة") +
       "</span><span>" + piece.accent.replace("en-", "") + "</span><span>" + piece.paragraphs.join(" ").split(/\s+/).length + " " + MF.t("words", "كلمة") + "</span>";
 
     /* build sentences + word spans */

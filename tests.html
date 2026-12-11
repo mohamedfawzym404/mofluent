@@ -15,9 +15,9 @@
 <div id="site-header"></div>
 <main>
   <div class="container page-head">
-    <div class="breadcrumb"><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a> <span>/</span> <a href="level.html?level=a1">A1</a> <span>/</span> <span data-en="Tests" data-ar="الاختبارات">Tests</span></div>
+    <div class="breadcrumb"><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a> <span>/</span> <a href="level.html?level=a1" data-bc-level>A1</a> <span>/</span> <span data-en="Tests" data-ar="الاختبارات">Tests</span></div>
     <h1 data-en="Tests &amp; exams" data-ar="الاختبارات">Tests &amp; exams</h1>
-    <p class="lede" data-en="The A1 level test measures four things: vocabulary, grammar, reading and listening. You get a score for each, so you know what to work on next." data-ar="اختبار المستوى A1 بيقيس أربع حاجات: المفردات، القواعد، القراءة والاستماع. بتاخد نتيجة لكل واحد، فتعرف تشتغل على إيه بعد كده.">The A1 level test measures four things: vocabulary, grammar, reading and listening. You get a score for each, so you know what to work on next.</p>
+    <p class="lede" data-en="The level test measures four things: vocabulary, grammar, reading and listening. You get a score for each, so you know what to work on next." data-ar="اختبار المستوى A1 بيقيس أربع حاجات: المفردات، القواعد، القراءة والاستماع. بتاخد نتيجة لكل واحد، فتعرف تشتغل على إيه بعد كده.">The A1 level test measures four things: vocabulary, grammar, reading and listening. You get a score for each, so you know what to work on next.</p>
   </div>
   <section class="section section--tight" id="list-section">
     <div class="container">
@@ -45,15 +45,15 @@
 MF.ready(function () {
   MF.mountChrome("tests.html");
   var TESTS = [];
-  MF.loadJSON("data/a1/vocabulary.json").then(function (v) { MF.setDict(v.words); });
-  MF.loadJSON("data/a1/tests.json").then(function (d) {
+  MF.loadJSON(MF.data("vocabulary")).then(function (v) { MF.setDict(v.words); });
+  MF.loadJSON(MF.data("tests")).then(function (d) {
     TESTS = d.tests;
     var s = MF.store.read();
     document.getElementById("tests").innerHTML = TESTS.map(function (t) {
       var done = s.tests[t.id];
       var total = t.sections.reduce(function (a, x) { return a + x.questions.length; }, 0);
       return '<div class="card card--hover" style="display:flex;flex-direction:column">' +
-        '<div class="card-meta" style="margin-bottom:8px"><span class="badge badge--sky">A1</span><span>' + total + " " + MF.t("questions", "سؤال") + "</span><span>" + t.minutes + " " + MF.t("min", "دقيقة") + "</span>" +
+        '<div class="card-meta" style="margin-bottom:8px"><span class="badge badge--sky">' + MF.levelCode() + '</span><span>' + total + " " + MF.t("questions", "سؤال") + "</span><span>" + t.minutes + " " + MF.t("min", "دقيقة") + "</span>" +
         (done ? '<span class="badge">' + done.score + "/" + done.total + "</span>" : "") + "</div>" +
         "<h3>" + MF.escape(MF.lang() === "ar" ? t.titleAr : t.title) + "</h3>" +
         '<p style="color:var(--muted);font-size:.9rem">' + MF.escape(MF.lang() === "ar" ? t.aboutAr : t.aboutEn) + "</p>" +

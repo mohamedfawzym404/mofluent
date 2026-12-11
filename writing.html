@@ -15,7 +15,7 @@
 <div id="site-header"></div>
 <main>
   <div class="container page-head">
-    <div class="breadcrumb"><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a> <span>/</span> <a href="level.html?level=a1">A1</a> <span>/</span> <span data-en="Writing" data-ar="الكتابة">Writing</span></div>
+    <div class="breadcrumb"><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a> <span>/</span> <a href="level.html?level=a1" data-bc-level>A1</a> <span>/</span> <span data-en="Writing" data-ar="الكتابة">Writing</span></div>
     <h1 data-en="Writing lab" data-ar="معمل الكتابة">Writing lab</h1>
     <p class="lede" data-en="Write a paragraph, a message or a short story. Then get real checks: spelling against the course dictionary, capital letters, punctuation, sentence length and repeated words." data-ar="اكتب فقرة أو رسالة أو قصة قصيرة. وبعدين خد فحص حقيقي: الإملاء من قاموس الكورس، الحروف الكبيرة، العلامات، طول الجمل، والكلمات المكررة.">Write a paragraph, a message or a short story. Then get real checks: spelling against the course dictionary, capital letters, punctuation, sentence length and repeated words.</p>
   </div>
@@ -78,10 +78,10 @@ MF.ready(function () {
     });
   }
   Promise.all([
-    MF.loadJSON("data/a1/vocabulary.json"),
-    MF.loadJSON("data/a1/reading.json"),
-    MF.loadJSON("data/a1/listening.json"),
-    MF.loadJSON("data/a1/grammar.json")
+    MF.loadJSON(MF.data("vocabulary")),
+    MF.loadJSON(MF.data("reading")),
+    MF.loadJSON(MF.data("listening")),
+    MF.loadJSON(MF.data("grammar"))
   ]).then(function (res) {
     MF.setDict(res[0].words);
     res[0].words.forEach(function (w) { harvest(w.word); harvest(w.example); });
@@ -97,7 +97,7 @@ MF.ready(function () {
 
   var tasks = [], cur = null;
   function loadTasks() {
-    MF.loadJSON("data/a1/writing.json").then(function (d) {
+    MF.loadJSON(MF.data("writing")).then(function (d) {
       tasks = d.tasks;
       document.getElementById("tasks").innerHTML = tasks.map(function (t, i) {
         return '<button class="chip" data-task="' + t.id + '" aria-pressed="' + (i === 0) + '">' + MF.escape(MF.lang() === "ar" ? t.titleAr : t.title) + "</button>";
