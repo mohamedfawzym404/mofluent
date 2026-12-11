@@ -85,7 +85,7 @@
         </div>
 
         <aside class="sticky-side">
-          <div class="card card--tint" style="margin-bottom:14px">
+          <div class="card card--tint" id="key-words-card" style="margin-bottom:14px">
             <h4 style="margin-bottom:8px" data-en="Words in this piece" data-ar="كلمات في القطعة">Words in this piece</h4>
             <div id="key-words" style="display:grid;gap:8px"></div>
           </div>
@@ -208,7 +208,9 @@ MF.ready(function () {
     });
 
     /* key words */
-    document.getElementById("key-words").innerHTML = (piece.words || []).map(function (w) {
+    var kw = Array.isArray(piece.words) ? piece.words : [];
+    document.getElementById("key-words-card").hidden = kw.length === 0;
+    document.getElementById("key-words").innerHTML = kw.map(function (w) {
       var entry = MF.lookup(w);
       if (!entry) return "";
       return '<div style="display:flex;align-items:center;justify-content:space-between;gap:8px">' +
@@ -230,7 +232,7 @@ MF.ready(function () {
       });
       MF.progress.xp(score * 3);
       MF.progress.activity("reading", piece.id, piece.title + " " + score + "/" + total);
-      piece.words.forEach(function (w) { if (MF.lookup(w)) MF.progress.word(w, score >= 3); });
+      (Array.isArray(piece.words) ? piece.words : []).forEach(function (w) { if (MF.lookup(w)) MF.progress.word(w, score >= 3); });
       MF.toast(MF.t("Saved to your progress. +", "اتحفظ في تقدمك. +") + (score * 3) + " XP");
     });
   }).catch(function (e) {

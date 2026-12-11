@@ -8,11 +8,7 @@
    "minutes": 4,
    "accent": "en-GB",
    "words": [
-    "drought",
-    "adapt",
-    "emissions",
-    "sustainable",
-    "biodiversity"
+    "claim"
    ],
    "paragraphs": [
     "For most of the last century, the river at El Marg ran through the middle of the town and the town was proud of it. In the 1990s, engineers straightened the channel to stop the spring floods. It worked for twenty years. Then the rain became less regular: two dry winters, then a single week in which half a year's rain fell in three days.",
@@ -91,11 +87,11 @@
    "minutes": 4,
    "accent": "en-US",
    "words": [
-    "motivation",
+    "framing",
     "assumption",
     "resilience",
-    "self-esteem",
-    "cognitive"
+    "motivation",
+    "self-esteem"
    ],
    "paragraphs": [
     "There is a widely held assumption about motivation: that it comes first, and action follows. Most advice about learning and exercise is built on it. Wait until you feel ready, find your why, and then begin. The research suggests the order is usually the other way round. Small actions produce progress, progress produces a feeling of movement, and that feeling is what people describe as motivation.",
@@ -174,11 +170,10 @@
    "minutes": 4,
    "accent": "en-GB",
    "words": [
-    "workload",
-    "turnover",
     "delegate",
     "appraisal",
-    "initiative"
+    "workload",
+    "turnover"
    ],
    "paragraphs": [
     "When the software company Kite announced a four-day week at full pay, half the staff assumed it was a mistake and the other half assumed it was a trick. The chief executive was careful in the announcement: this was a six-month experiment, the workload would not change, and if the numbers went the wrong way the old schedule would return.",
@@ -257,12 +252,11 @@
    "minutes": 4,
    "accent": "en-US",
    "words": [
-    "framing",
+    "claim",
     "nuance",
+    "framing",
     "misinformation",
-    "outlet",
-    "scrutiny",
-    "rhetoric"
+    "scrutiny"
    ],
    "paragraphs": [
     "Last month a public health report was published with a sentence that almost every newsroom in the country quoted: \"Screen time before bed is associated with poorer sleep in adolescents.\" Three outlets covered it. The first headline read: \"Phones Destroy Teenage Sleep.\" The second read: \"Study Links Evening Screens to Slightly Worse Sleep.\" The third read: \"Researchers Urge Caution on Screen-Time Claims.\"",
@@ -341,12 +335,11 @@
    "minutes": 4,
    "accent": "en-GB",
    "words": [
+    "curriculum",
     "vocational",
     "apprenticeship",
-    "curriculum",
     "assessment",
-    "dropout",
-    "literacy"
+    "dropout"
    ],
    "paragraphs": [
     "Mariam left school at seventeen with good grades and no interest in a university lecture hall. Her parents were disappointed; her teachers assumed she would change her mind. Instead she started a three-year apprenticeship at a hospital maintenance department, where she learned to service the machines that keep operating theatres running.",
@@ -425,12 +418,8 @@
    "minutes": 4,
    "accent": "en-US",
    "words": [
-    "revenue",
     "margin",
-    "invest",
-    "shareholder",
-    "inflation",
-    "startup"
+    "inflation"
    ],
    "paragraphs": [
     "The shirt costs four pounds. It is made of cotton, sewn by a person, shipped across an ocean and displayed in a shop that pays rent and wages. Somewhere in that chain, every participant claims to be making almost nothing. Following the money backwards is a useful exercise, because it shows that 'cheap' is not a property of the shirt. It is a description of who paid for it.",
