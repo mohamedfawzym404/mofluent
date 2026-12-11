@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Challenge zone — MOFLUENT A1</title>
+<meta name="description" content="Seven quick English games built from the A1 course: word choice, word order, error hunt, gap fill, matching, timed quiz and meaning from context.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2310325A'/%3E%3Ctext x='32' y='44' font-family='system-ui,sans-serif' font-size='34' font-weight='800' fill='%235CBDEA' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+  .match-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  @media(max-width:640px){.match-grid{grid-template-columns:1fr}}
+  .match-btn{width:100%;text-align:start;border:1px solid var(--line);background:#fff;border-radius:12px;padding:11px 13px;cursor:pointer;transition:.18s}
+  .match-btn:hover{border-color:var(--sky-400)}
+  .match-btn.sel{border-color:var(--navy-700);background:var(--sky-50)}
+  .match-btn.done{opacity:.45;pointer-events:none;border-color:var(--mint-500);background:var(--mint-100)}
+  .bank{display:flex;flex-wrap:wrap;gap:8px;min-height:56px;border:1px dashed var(--line-strong);border-radius:14px;padding:12px;background:var(--bg)}
+  .tile{border:1px solid var(--line-strong);background:#fff;border-radius:10px;padding:8px 12px;font-weight:600;cursor:pointer;font-size:.92rem}
+  .tile:hover{border-color:var(--sky-400)}
+  .answer-line{display:flex;flex-wrap:wrap;gap:8px;min-height:56px;border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:10px;background:#fff}
+  .timer{font-family:var(--font-display);font-weight:800;font-size:1.4rem;color:var(--navy-800)}
+</style>
+</head>
+<body>
+<div id="site-header"></div>
+<main>
+  <div class="container page-head">
+    <div class="breadcrumb"><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a> <span>/</span> <a href="level.html?level=a1">A1</a> <span>/</span> <span data-en="Challenges" data-ar="التحديات">Challenges</span></div>
+    <h1 data-en="Challenge zone" data-ar="منطقة التحديات">Challenge zone</h1>
+    <p class="lede" data-en="Seven short games, all built from the words and sentences you have already met in this level. Fast, mobile-friendly, and every answer counts towards your progress." data-ar="سبع ألعاب قصيرة، كلها من الكلمات والجمل اللي شفتها في المستوى ده. سريعة، مناسبة للموبايل، وكل إجابة بتتحسب في تقدمك.">Seven short games, all built from the words and sentences you have already met in this level. Fast, mobile-friendly, and every answer counts towards your progress.</p>
+  </div>
+  <section class="section section--tight">
+    <div class="container">
+      <div class="grid grid-3" id="games"></div>
+      <div id="stage-wrap" hidden style="margin-top:26px">
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px">
+            <h2 style="margin:0" id="stage-title"></h2>
+            <button class="btn btn--ghost btn--sm" id="stage-close" data-en="Close" data-ar="إغلاق">Close</button>
+          </div>
+          <div id="stage"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<div id="site-footer" class="footer"></div>
+<script src="assets/js/core.js"></script>
+<script>
+MF.ready(function () {
+  MF.mountChrome("challenges.html");
+  var WORDS = [], GRAMMAR = [], LEVEL = "a1";
+
+  var GAMES = [
+    { id: "choose", en: "Choose the word", ar: "اختار الكلمة", dEn: "Match the English word with its Arabic meaning.", dAr: "وصّل الكلمة الإنجليزية بمعناها العربي." },
+    { id: "order", en: "Build the sentence", ar: "رتّب الجملة", dEn: "Put the words in the right order.", dAr: "رتّب الكلمات بالشكل الصح." },
+    { id: "error", en: "Find the correct sentence", ar: "شوف الجملة الصح", dEn: "Three of the four sentences contain a real mistake.", dAr: "تلات جمل فيهم غلط حقيقي." },
+    { id: "gap", en: "Complete the sentence", ar: "كمّل الجملة", dEn: "One word is missing. Choose it.", dAr: "كلمة ناقصة. اختارها." },
+    { id: "match", en: "Match the pairs", ar: "وصّل الأزواج", dEn: "Six words, six meanings. Match them all.", dAr: "ست كلمات وست معاني. وصّلهم كلهم." },
+    { id: "timed", en: "Beat the clock", ar: "اسبق الوقت", dEn: "Sixty seconds, as many words as you can.", dAr: "ستين ثانية، حل أكبر عدد من الكلمات." },
+    { id: "context", en: "Guess from context", ar: "خمّن من السياق", dEn: "Read the sentence and work out the meaning.", dAr: "اقرأ الجملة واستنتج المعنى." }
+  ];
+
+  function shuffle(a) { return a.slice().sort(function () { return Math.random() - 0.5; }); }
+  function pickN(a, n) { return shuffle(a).slice(0, n); }
+
+  document.getElementById("games").innerHTML = GAMES.map(function (g) {
+    return '<button class="card card--hover" data-game="' + g.id + '" style="text-align:start;cursor:pointer;background:#fff;border:1px solid var(--line)">' +
+      '<span class="card-icon card-icon--navy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l9 5v8l-9 5-9-5V8z"/><path d="m9 12 2 2 4-4"/></svg></span>' +
+      '<h3 style="margin:12px 0 4px" data-en="' + g.en + '" data-ar="' + g.ar + '">' + g.en + "</h3>" +
+      '<p style="margin:0;color:var(--muted);font-size:.86rem" data-en="' + g.dEn + '" data-ar="' + g.dAr + '">' + g.dEn + "</p></button>";
+  }).join("");
+
+  Promise.all([MF.loadJSON("data/a1/vocabulary.json"), MF.loadJSON("data/a1/grammar.json")]).then(function (r) {
+    WORDS = r[0].words; GRAMMAR = r[1].lessons;
+    MF.setDict(WORDS);
+  });
+
+  document.getElementById("games").addEventListener("click", function (e) {
+    var b = e.target.closest("[data-game]");
+    if (!b) return;
+    if (!WORDS.length) { MF.toast(MF.t("Loading the words…", "بحمل الكلمات…")); return; }
+    var g = GAMES.find(function (x) { return x.id === b.dataset.game; });
+    document.getElementById("stage-wrap").hidden = false;
+    document.getElementById("stage-title").textContent = MF.lang() === "ar" ? g.ar : g.en;
+    document.getElementById("stage-wrap").scrollIntoView({ behavior: "smooth", block: "start" });
+    ({ choose: gameChoose, order: gameOrder, error: gameError, gap: gameGap, match: gameMatch, timed: gameTimed, context: gameContext })[g.id]();
+  });
+  document.getElementById("stage-close").onclick = function () { document.getElementById("stage-wrap").hidden = true; };
+
+  function finish(score, total, label) {
+    MF.progress.xp(score * 2);
+    MF.progress.activity("challenge", label, label + " " + score + "/" + total);
+    MF.toast(MF.t("Game saved. +", "اللعبة اتحفظت. +") + (score * 2) + " XP");
+  }
+
+  function gameChoose() {
+    var set = pickN(WORDS, 8);
+    var qs = set.map(function (w) {
+      var opts = shuffle(pickN(WORDS.filter(function (x) { return x.word !== w.word; }), 3).map(function (x) { return x.ar; }).concat([w.ar]));
+      return { q: w.word, options: opts, answer: opts.indexOf(w.ar), explain: w.example, word: w.word };
+    });
+    MF.quiz(document.getElementById("stage"), qs, function (s, t) {
+      qs.forEach(function (q, i) { MF.progress.word(q.word, true); });
+      finish(s, t, "Choose the word");
+    });
+  }
+
+  function gameGap() {
+    var set = pickN(WORDS, 8);
+    var qs = set.map(function (w) {
+      var blank = w.example.replace(new RegExp(w.word.split(" ")[0], "i"), "____");
+      var opts = shuffle(pickN(WORDS.filter(function (x) { return x.word !== w.word; }), 3).map(function (x) { return x.word; }).concat([w.word]));
+      return { q: blank, options: opts, answer: opts.indexOf(w.word), explain: w.ar, word: w.word };
+    });
+    MF.quiz(document.getElementById("stage"), qs, function (s, t) { finish(s, t, "Complete the sentence"); });
+  }
+
+  function gameContext() {
+    var set = pickN(WORDS, 8);
+    var qs = set.map(function (w) {
+      var opts = shuffle(pickN(WORDS.filter(function (x) { return x.word !== w.word; }), 3).map(function (x) { return x.ar; }).concat([w.ar]));
+      return { q: "\"" + w.example.replace(new RegExp(w.word.split(" ")[0], "i"), "____") + "\" — " + MF.t("which word fits?", "أنهي كلمة تناسب؟"), options: opts, answer: opts.indexOf(w.ar), explain: w.word + " = " + w.ar, word: w.word };
+    });
+    MF.quiz(document.getElementById("stage"), qs, function (s, t) { finish(s, t, "Guess from context"); });
+  }
+
+  function gameError() {
+    var mistakes = [];
+    GRAMMAR.forEach(function (l) { l.mistakes.forEach(function (m) { mistakes.push(m); }); });
+    var qs = pickN(mistakes, 6).map(function (m) {
+      var wrongs = pickN(mistakes.filter(function (x) { return x.wrong !== m.wrong; }), 3).map(function (x) { return x.wrong; });
+      var opts = shuffle(wrongs.concat([m.right]));
+      return { q: MF.t("Which sentence is correct?", "أنهي جملة صحيحة؟"), options: opts, answer: opts.indexOf(m.right), explain: m.whyAr };
+    });
+    MF.quiz(document.getElementById("stage"), qs, function (s, t) { finish(s, t, "Find the correct sentence"); });
+  }
+
+  function gameOrder() {
+    var set = pickN(WORDS, 5);
+    var stage = document.getElementById("stage");
+    var i = 0, score = 0;
+    function next() {
+      if (i >= set.length) {
+        stage.innerHTML = '<div class="quiz-result show">' + MF.t("Finished: ", "خلصت: ") + score + " / " + set.length + "</div>";
+        finish(score, set.length, "Build the sentence");
+        return;
+      }
+      var w = set[i];
+      var target = w.example.replace(/[.!?]$/, "");
+      var words = target.split(/\s+/);
+      var bank = shuffle(words);
+      stage.innerHTML =
+        '<p style="color:var(--muted);font-size:.86rem">' + MF.t("Sentence ", "جملة ") + (i + 1) + " / " + set.length + "</p>" +
+        '<div class="answer-line" id="ans"></div>' +
+        '<div class="bank" id="bank">' + bank.map(function (x, j) { return '<button class="tile" data-w="' + MF.escape(x) + '">' + MF.escape(x) + "</button>"; }).join("") + "</div>" +
+        '<div style="display:flex;gap:10px;margin-top:12px;flex-wrap:wrap"><button class="btn btn--primary btn--sm" id="check">' + MF.t("Check", "تحقق") + '</button><button class="btn btn--ghost btn--sm" id="reset">' + MF.t("Reset", "من الأول") + "</button></div>" +
+        '<div id="fb" style="margin-top:10px"></div>';
+      var ans = document.getElementById("ans");
+      stage.querySelector("#bank").addEventListener("click", function (e) {
+        var t = e.target.closest(".tile"); if (!t) return;
+        ans.appendChild(t);
+      });
+      ans.addEventListener("click", function (e) {
+        var t = e.target.closest(".tile"); if (!t) return;
+        document.getElementById("bank").appendChild(t);
+      });
+      document.getElementById("reset").onclick = next;
+      document.getElementById("check").onclick = function () {
+        var built = [].slice.call(ans.querySelectorAll(".tile")).map(function (x) { return x.textContent; }).join(" ");
+        var ok = built.toLowerCase() === target.toLowerCase();
+        if (ok) score++;
+        document.getElementById("fb").innerHTML = '<div class="' + (ok ? "notice notice--info" : "notice") + '">' +
+          (ok ? MF.t("Correct. ", "صح. ") : MF.t("The sentence is: ", "الجملة هي: ") + "<b>" + MF.escape(target) + "</b>. ") +
+          '<span style="font-family:var(--font-ar);direction:rtl">' + MF.escape(w.ar) + "</span></div>" +
+          '<button class="btn btn--navy btn--sm" id="nxt" style="margin-top:10px">' + MF.t("Next", "اللي بعده") + "</button>";
+        document.getElementById("nxt").onclick = function () { i++; next(); };
+      };
+    }
+    next();
+  }
+
+  function gameMatch() {
+    var set = pickN(WORDS, 6);
+    var stage = document.getElementById("stage");
+    stage.innerHTML =
+      '<p style="color:var(--muted);font-size:.86rem">' + MF.t("Tap a word, then its meaning.", "دوس على كلمة وبعدين على معناها.") + "</p>" +
+      '<div class="match-grid"><div id="col-a"></div><div id="col-b"></div></div>' +
+      '<div id="match-msg" style="margin-top:12px"></div>';
+    var a = document.getElementById("col-a"), b = document.getElementById("col-b");
+    a.innerHTML = set.map(function (w) { return '<button class="match-btn" data-k="' + MF.escape(w.word) + '" style="margin-bottom:8px;font-weight:700">' + MF.escape(w.word) + "</button>"; }).join("");
+    b.innerHTML = shuffle(set).map(function (w) { return '<button class="match-btn" data-k="' + MF.escape(w.word) + '" style="margin-bottom:8px;font-family:var(--font-ar);direction:rtl;text-align:start">' + MF.escape(w.ar) + "</button>"; }).join("");
+    var sel = null, done = 0;
+    function onClick(e) {
+      var btn = e.target.closest(".match-btn"); if (!btn) return;
+      if (!sel) { sel = btn; btn.classList.add("sel"); return; }
+      if (sel === btn) { sel.classList.remove("sel"); sel = null; return; }
+      if (sel.dataset.k === btn.dataset.k) {
+        sel.classList.add("done"); btn.classList.add("done");
+        done++;
+        sel.classList.remove("sel"); sel = null;
+        if (done === set.length) {
+          document.getElementById("match-msg").innerHTML = '<div class="notice notice--info">' + MF.t("All six matched.", "الستة اتوصلوا.") + "</div>";
+          set.forEach(function (w) { MF.progress.word(w.word, true); });
+          finish(set.length, set.length, "Match the pairs");
+        }
+      } else {
+        btn.dataset.state = "wrong";
+        MF.toast(MF.t("Not a pair. Try again.", "مش زوج. حاول تاني."));
+        sel.classList.remove("sel"); sel = null;
+      }
+    }
+    a.addEventListener("click", onClick); b.addEventListener("click", onClick);
+  }
+
+  function gameTimed() {
+    var stage = document.getElementById("stage");
+    var left = 60, score = 0, q = null, timer = null;
+    stage.innerHTML = '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px"><span class="timer" id="clock">60</span><span id="sc">0</span></div>' +
+      '<div id="tq" style="font-size:1.4rem;font-weight:800;color:var(--navy-800);margin-bottom:14px"></div>' +
+      '<div class="options" id="topts"></div><div id="tres" style="margin-top:14px"></div>';
+    function ask() {
+      var w = pickN(WORDS, 1)[0];
+      var opts = shuffle(pickN(WORDS.filter(function (x) { return x.word !== w.word; }), 3).map(function (x) { return x.ar; }).concat([w.ar]));
+      q = { w: w, answer: w.ar };
+      document.getElementById("tq").textContent = w.word;
+      document.getElementById("topts").innerHTML = opts.map(function (o) { return '<button class="option" data-o="' + MF.escape(o) + '"><span class="mark">✓</span><span>' + MF.escape(o) + "</span></button>"; }).join("");
+    }
+    document.getElementById("topts").addEventListener("click", function (e) {
+      var b = e.target.closest(".option"); if (!b) return;
+      if (b.dataset.o === q.answer) { score++; MF.progress.word(q.w.word, true); document.getElementById("sc").textContent = score; }
+      else { MF.progress.word(q.w.word, false); }
+      ask();
+    });
+    ask();
+    timer = setInterval(function () {
+      left--;
+      document.getElementById("clock").textContent = left;
+      if (left <= 0) {
+        clearInterval(timer);
+        document.getElementById("tres").innerHTML = '<div class="quiz-result show">' + MF.t("Time. You scored ", "الوقت خلص. نتيجتك ") + score + "</div>";
+        finish(score, Math.max(score, 1), "Beat the clock");
+      }
+    }, 1000);
+  }
+});
+</script>
+</body>
+</html>

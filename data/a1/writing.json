@@ -1,0 +1,73 @@
+{
+  "level": "a1",
+  "tasks": [
+    {
+      "id": "about-me",
+      "title": "Write about yourself",
+      "titleAr": "اكتب عن نفسك",
+      "promptEn": "Write 5 sentences about yourself: your name, your city, your work or study, one thing you like, and one thing you do every day.",
+      "promptAr": "اكتب ٥ جمل عن نفسك: اسمك، مدينتك، شغلك أو دراستك، حاجة بتحبها، وحاجة بتعملها كل يوم.",
+      "minWords": 40,
+      "checklistEn": ["Use 'I am' and 'I have'", "Use the present simple", "End sentences with a full stop", "Start every sentence with a capital letter"],
+      "checklistAr": ["استخدم I am و I have", "استخدم المضارع البسيط", "اقفل كل جملة بنقطة", "ابدأ كل جملة بحرف كبير"],
+      "model": "My name is Mohamed. I am from Egypt and I live in a small city near Cairo. I am a student and I study medicine. I like reading and I drink tea every evening. Every day I learn ten new English words."
+    },
+    {
+      "id": "my-day",
+      "title": "My day",
+      "titleAr": "يومي",
+      "promptEn": "Describe your day from morning to night in 6 sentences. Use time words: at seven o'clock, then, after that, in the evening.",
+      "promptAr": "اوصف يومك من الصبح للليل في ٦ جمل. استخدم كلمات الوقت: at seven o'clock, then, after that, in the evening.",
+      "minWords": 50,
+      "checklistEn": ["Use time words", "Use the present simple", "Use 'and' and 'then' to connect"],
+      "checklistAr": ["استخدم كلمات الوقت", "استخدم المضارع البسيط", "اربط بـ and و then"],
+      "model": "I wake up at seven o'clock. I take a shower and I have breakfast with my family. Then I go to work by bus. At two o'clock I eat lunch with my friends. After that I study English for thirty minutes. In the evening I watch a film and I sleep at eleven."
+    },
+    {
+      "id": "message-friend",
+      "title": "A message to a friend",
+      "titleAr": "رسالة لصاحبك",
+      "promptEn": "Write a short message to a friend. Invite them somewhere, say the day and the time, and ask them to answer.",
+      "promptAr": "اكتب رسالة قصيرة لصاحبك. اعزمه على حاجة، قول اليوم والساعة، واطلب منه يرد.",
+      "minWords": 30,
+      "checklistEn": ["Use 'Can you...?' or 'Would you like...?'", "Give a day and a time", "Ask a question at the end"],
+      "checklistAr": ["استخدم Can you أو Would you like", "حدد اليوم والساعة", "اسأل سؤال في الآخر"],
+      "model": "Hi Omar, how are you? Would you like to come to the café on Friday at six o'clock? We can study English together for one hour. Can you come? Write to me, please. Mohamed."
+    },
+    {
+      "id": "describe-place",
+      "title": "Describe a place you like",
+      "titleAr": "اوصف مكان بتحبه",
+      "promptEn": "Write 6 sentences about a place you like. Where is it? What is there? Why do you like it?",
+      "promptAr": "اكتب ٦ جمل عن مكان بتحبه. فين؟ فيه إيه؟ ليه بتحبه؟",
+      "minWords": 50,
+      "checklistEn": ["Use 'There is' and 'There are'", "Use adjectives (quiet, big, beautiful)", "Give a reason with 'because'"],
+      "checklistAr": ["استخدم There is و There are", "استخدم صفات زي quiet و big", "اذكر سبب بـ because"],
+      "model": "My favourite place is a small café near my house. It is on a quiet street, and there are five tables inside. There is a big window and a small garden. The coffee is good and the people are kind. I go there every Friday because I can read for one hour. I like it because it is quiet and near my home."
+    },
+    {
+      "id": "short-story",
+      "title": "Tell a short story in the past",
+      "titleAr": "احكي قصة قصيرة في الماضي",
+      "promptEn": "Write 6 sentences about something that happened last week. Use the past simple: went, saw, ate, was, met.",
+      "promptAr": "اكتب ٦ جمل عن حاجة حصلت الأسبوع اللي فات. استخدم الماضي البسيط: went, saw, ate, was, met.",
+      "minWords": 45,
+      "checklistEn": ["Use past simple verbs", "Use 'yesterday' or 'last week'", "Use 'but' or 'and' to connect"],
+      "checklistAr": ["استخدم أفعال الماضي", "استخدم yesterday أو last week", "اربط بـ but أو and"],
+      "model": "Last Friday I went to the market with my mother. We bought bread, cheese and fruit. I met my old friend there and we talked for ten minutes. Then we drank tea in a small café. It was very hot, but we were happy. In the evening I went home and I slept early."
+    },
+    {
+      "id": "opinion",
+      "title": "Give a simple opinion",
+      "titleAr": "قول رأيك ببساطة",
+      "promptEn": "Answer in 5 sentences: Is it better to learn a language at school or alone? Use 'I think', 'because' and 'for example'.",
+      "promptAr": "جاوب في ٥ جمل: الأفضل تتعلم لغة في المدرسة ولا لوحدك؟ استخدم I think و because و for example.",
+      "minWords": 45,
+      "checklistEn": ["Start with 'I think...'", "Give two reasons with 'because'", "Add one example"],
+      "checklistAr": ["ابدأ بـ I think", "اذكر سببين بـ because", "ضيف مثال واحد"],
+      "model": "I think learning a language alone is good, but a teacher helps more. A teacher can correct your mistakes because you cannot hear your own errors. For example, my teacher showed me how to say 'I have been' and I used it wrong for a year. Also, a class gives you people to practise with. For these reasons I think school and alone together is the best way."
+    }
+  ],
+  "noteEn": "Correction here is done on your device: it checks spelling against the course dictionary, capital letters, punctuation, sentence length and repeated words. An AI writing corrector is not connected yet, so it is not shown as one.",
+  "noteAr": "التصحيح هنا بيحصل على جهازك: بيتأكد من الإملاء من قاموس الكورس، والحروف الكبيرة، والعلامات، وطول الجمل، وتكرار الكلمات. مصحح كتابة بالذكاء الاصطناعي مش متوصل لسه، فمش بنعرضه على إنه موجود."
+}

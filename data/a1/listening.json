@@ -1,0 +1,135 @@
+{
+  "level": "a1",
+  "tracks": [
+    {
+      "id": "cafe-order",
+      "title": "At the Café",
+      "setting": "Ordering breakfast in a small café",
+      "accent": "en-US",
+      "minutes": 1,
+      "lines": [
+        {"s":"Waiter","t":"Good morning. What can I get you?"},
+        {"s":"Customer","t":"Good morning. Can I have a coffee, please?"},
+        {"s":"Waiter","t":"Of course. Small or large?"},
+        {"s":"Customer","t":"Large, please. And one cheese sandwich."},
+        {"s":"Waiter","t":"Anything to drink with that?"},
+        {"s":"Customer","t":"Just water, please. How much is it?"},
+        {"s":"Waiter","t":"That is seven dollars."},
+        {"s":"Customer","t":"Here you are. Thank you."},
+        {"s":"Waiter","t":"Thank you. Your food will be ready in five minutes."},
+        {"s":"Customer","t":"Perfect. I am sitting near the window."}
+      ],
+      "questions": [
+        {"q":"What does the customer order to drink?","options":["Tea","A large coffee and water","Orange juice","Milk"],"answer":1,"explain":"\"Can I have a coffee... Large, please\" and \"Just water, please.\"","explainAr":"طلب قهوة كبيرة ومياه."},
+        {"q":"What does he order to eat?","options":["A cheese sandwich","Bread and eggs","A cake","Chicken"],"answer":0,"explain":"\"And one cheese sandwich.\"","explainAr":"طلب ساندوتش جبنة."},
+        {"q":"How much does it cost?","options":["Five dollars","Six dollars","Seven dollars","Ten dollars"],"answer":2,"explain":"\"That is seven dollars.\"","explainAr":"الحساب سبع دولارات."},
+        {"q":"How long will the food take?","options":["Two minutes","Five minutes","Ten minutes","Twenty minutes"],"answer":1,"explain":"\"Your food will be ready in five minutes.\"","explainAr":"الأكل هيكون جاهز في خمس دقايق."},
+        {"q":"Where does the customer sit?","options":["Near the door","Outside","Near the window","At the back"],"answer":2,"explain":"\"I am sitting near the window.\"","explainAr":"قعد جنب الشباك."}
+      ]
+    },
+    {
+      "id": "airport-checkin",
+      "title": "At the Airport",
+      "setting": "Checking in for a flight",
+      "accent": "en-GB",
+      "minutes": 1,
+      "lines": [
+        {"s":"Staff","t":"Good afternoon. May I see your passport, please?"},
+        {"s":"Traveller","t":"Here you are."},
+        {"s":"Staff","t":"Thank you. Are you checking in any bags?"},
+        {"s":"Traveller","t":"Yes, one bag. And this small bag I will take with me."},
+        {"s":"Staff","t":"Put your big bag on the scale, please. That is fine."},
+        {"s":"Traveller","t":"What time does the plane leave?"},
+        {"s":"Staff","t":"At four thirty. The gate closes at four o'clock."},
+        {"s":"Traveller","t":"Which gate is it?"},
+        {"s":"Staff","t":"Gate twelve. It is a ten-minute walk from here."},
+        {"s":"Traveller","t":"Thank you very much."}
+      ],
+      "questions": [
+        {"q":"How many bags is the traveller checking in?","options":["None","One","Two","Three"],"answer":1,"explain":"\"Yes, one bag.\"","explainAr":"شنطة واحدة."},
+        {"q":"What time does the plane leave?","options":["Three thirty","Four o'clock","Four thirty","Five o'clock"],"answer":2,"explain":"\"At four thirty.\"","explainAr":"الطيارة بتقوم الساعة أربعة ونص."},
+        {"q":"When does the gate close?","options":["At four o'clock","At four thirty","At five","At three"],"answer":0,"explain":"\"The gate closes at four o'clock.\"","explainAr":"البوابة بتقفل الساعة أربعة."},
+        {"q":"Which gate is it?","options":["Gate two","Gate ten","Gate twelve","Gate twenty"],"answer":2,"explain":"\"Gate twelve.\"","explainAr":"بوابة رقم اتناشر."},
+        {"q":"How far is the gate?","options":["A ten-minute walk","One hour","Next to the desk","Two minutes"],"answer":0,"explain":"\"It is a ten-minute walk from here.\"","explainAr":"على بعد عشر دقايق مشي."}
+      ]
+    },
+    {
+      "id": "hotel-call",
+      "title": "A Phone Call to a Hotel",
+      "setting": "Booking a room by phone",
+      "accent": "en-US",
+      "minutes": 1,
+      "lines": [
+        {"s":"Reception","t":"Good evening, Sea View Hotel. How can I help you?"},
+        {"s":"Guest","t":"Hello. I would like a room for two nights, please."},
+        {"s":"Reception","t":"Certainly. When would you like to arrive?"},
+        {"s":"Guest","t":"On Friday, the twelfth."},
+        {"s":"Reception","t":"A single room or a double room?"},
+        {"s":"Guest","t":"A single room with a sea view, if possible."},
+        {"s":"Reception","t":"Yes, we have one. It is sixty dollars a night."},
+        {"s":"Guest","t":"Does that include breakfast?"},
+        {"s":"Reception","t":"Yes, breakfast is from seven to ten."},
+        {"s":"Guest","t":"Great. My name is Karim Ali."}
+      ],
+      "questions": [
+        {"q":"How many nights does the guest want?","options":["One","Two","Three","Five"],"answer":1,"explain":"\"I would like a room for two nights.\"","explainAr":"عايز أوضة لليلتين."},
+        {"q":"When will the guest arrive?","options":["On Thursday","On Friday, the twelfth","On Sunday","Tomorrow"],"answer":1,"explain":"\"On Friday, the twelfth.\"","explainAr":"يوم الجمعة ١٢."},
+        {"q":"What kind of room does he want?","options":["A double room","A single room with a sea view","A family room","A room near the lift"],"answer":1,"explain":"\"A single room with a sea view.\"","explainAr":"أوضة فردية بإطلالة على البحر."},
+        {"q":"How much is the room per night?","options":["Sixteen dollars","Sixty dollars","Seventy dollars","One hundred dollars"],"answer":1,"explain":"\"It is sixty dollars a night.\"","explainAr":"ستين دولار في الليلة."},
+        {"q":"What is included?","options":["Dinner","Breakfast","Lunch","A car"],"answer":1,"explain":"\"Does that include breakfast?\" \"Yes...\"","explainAr":"الفطار داخل في السعر."}
+      ]
+    },
+    {
+      "id": "at-the-doctor",
+      "title": "At the Doctor",
+      "setting": "Describing how you feel",
+      "accent": "en-GB",
+      "minutes": 1,
+      "lines": [
+        {"s":"Doctor","t":"Good morning. What is the problem?"},
+        {"s":"Patient","t":"I have a bad headache and I feel tired."},
+        {"s":"Doctor","t":"When did it start?"},
+        {"s":"Patient","t":"Three days ago. I cannot sleep at night."},
+        {"s":"Doctor","t":"Do you drink a lot of coffee?"},
+        {"s":"Patient","t":"Yes, maybe five cups a day."},
+        {"s":"Doctor","t":"That is a lot. Drink water instead, and rest."},
+        {"s":"Patient","t":"Do I need medicine?"},
+        {"s":"Doctor","t":"Take one tablet in the evening for five days."},
+        {"s":"Patient","t":"Thank you, doctor."}
+      ],
+      "questions": [
+        {"q":"What is the patient's problem?","options":["A bad headache and tiredness","A broken arm","A stomach pain","A cold"],"answer":0,"explain":"\"I have a bad headache and I feel tired.\"","explainAr":"صداع شديد وإحساس بالتعب."},
+        {"q":"When did it start?","options":["Yesterday","Three days ago","One week ago","This morning"],"answer":1,"explain":"\"Three days ago.\"","explainAr":"بدأ من تلات أيام."},
+        {"q":"How much coffee does he drink?","options":["One cup","Two cups","Five cups a day","None"],"answer":2,"explain":"\"Maybe five cups a day.\"","explainAr":"خمس كوبايات في اليوم."},
+        {"q":"What does the doctor say about coffee?","options":["Drink more","Drink water instead","Add milk","It is fine"],"answer":1,"explain":"\"That is a lot. Drink water instead, and rest.\"","explainAr":"الدكتور قاله يشرب مياه بدل القهوة ويرتاح."},
+        {"q":"How long should he take the tablet?","options":["One day","Three days","Five days","One month"],"answer":2,"explain":"\"Take one tablet in the evening for five days.\"","explainAr":"قرص واحد بالليل لمدة خمس أيام."}
+      ]
+    },
+    {
+      "id": "first-day-office",
+      "title": "First Day at the Office",
+      "setting": "Two colleagues meet for the first time",
+      "accent": "en-US",
+      "minutes": 1,
+      "lines": [
+        {"s":"Nada","t":"Hi. Are you the new designer?"},
+        {"s":"Omar","t":"Yes, I am Omar. It is my first day."},
+        {"s":"Nada","t":"Welcome. I am Nada. I work in the office next to yours."},
+        {"s":"Omar","t":"Nice to meet you. Where can I get a coffee?"},
+        {"s":"Nada","t":"There is a small kitchen on this floor, near the stairs."},
+        {"s":"Omar","t":"Perfect. And what time is the meeting?"},
+        {"s":"Nada","t":"At eleven. The manager likes to start on time."},
+        {"s":"Omar","t":"Thank you. I will be there at ten fifty."},
+        {"s":"Nada","t":"Good idea. If you need anything, my desk is right there."},
+        {"s":"Omar","t":"Thanks a lot, Nada."}
+      ],
+      "questions": [
+        {"q":"What is Omar's job?","options":["Designer","Manager","Teacher","Driver"],"answer":0,"explain":"\"Are you the new designer?\" \"Yes, I am Omar.\"","explainAr":"شغله مصمم."},
+        {"q":"Where is the kitchen?","options":["On another floor","Near the stairs","Outside","In the manager's office"],"answer":1,"explain":"\"There is a small kitchen on this floor, near the stairs.\"","explainAr":"المطبخ في نفس الدور جنب السلم."},
+        {"q":"What time is the meeting?","options":["Ten fifty","Eleven","Twelve","Nine"],"answer":1,"explain":"\"At eleven.\"","explainAr":"الاجتماع الساعة ١١."},
+        {"q":"What will Omar do at ten fifty?","options":["Go home","Go to the meeting","Have lunch","Call Nada"],"answer":1,"explain":"\"I will be there at ten fifty.\"","explainAr":"هيروح الاجتماع قبل معاده."},
+        {"q":"Where is Nada's desk?","options":["On another floor","Right there, next to Omar's office","Outside the building","In the kitchen"],"answer":1,"explain":"\"My desk is right there.\"","explainAr":"مكتبها قريب منه."}
+      ]
+    }
+  ]
+}

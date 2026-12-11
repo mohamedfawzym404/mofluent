@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Level — MOFLUENT</title>
+<meta name="description" content="Every MOFLUENT level has vocabulary, reading with audio, listening, grammar, speaking, writing, challenges and tests.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2310325A'/%3E%3Ctext x='32' y='44' font-family='system-ui,sans-serif' font-size='34' font-weight='800' fill='%235CBDEA' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main>
+  <div class="container page-head">
+    <div class="breadcrumb"><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a> <span>/</span> <a href="index.html#levels" data-en="Levels" data-ar="المستويات">Levels</a> <span>/</span> <span id="bc-level">A1</span></div>
+    <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap">
+      <div>
+        <span class="eyebrow" id="lvl-eyebrow">A1 · Beginner</span>
+        <h1 style="margin:12px 0 8px" id="lvl-title">A1 — Beginner</h1>
+        <p class="lede" id="lvl-desc" style="max-width:620px"></p>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <a class="btn btn--primary" id="lvl-start" href="vocabulary.html"><span data-en="Start this level" data-ar="ابدأ المستوى ده">Start this level</span></a>
+        <a class="btn btn--ghost" href="dashboard.html" data-en="My progress" data-ar="تقدمي">My progress</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="section section--tight">
+    <div class="container">
+      <div id="availability"></div>
+      <div class="grid grid-4" id="sections" style="margin-top:22px"></div>
+    </div>
+  </section>
+
+  <section class="section section--tight" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <h2 data-en="What you will be able to do at this level" data-ar="هتقدر تعمل إيه في المستوى ده">What you will be able to do at this level</h2>
+      <div class="grid grid-2" id="skills" style="margin-top:18px"></div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="container">
+      <div class="card" style="display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap">
+        <div>
+          <h3 style="margin-bottom:4px" data-en="Not sure this is your level?" data-ar="مش متأكد إن ده مستواك؟">Not sure this is your level?</h3>
+          <p style="margin:0;color:var(--muted)" data-en="The placement test suggests where to start. It takes about ten minutes." data-ar="اختبار تحديد المستوى بيقترح تبدأ منين. بياخد حوالي عشر دقايق.">The placement test suggests where to start. It takes about ten minutes.</p>
+        </div>
+        <a class="btn btn--navy" href="placement.html" data-en="Take the placement test" data-ar="اعمل اختبار تحديد المستوى">Take the placement test</a>
+      </div>
+    </div>
+  </section>
+</main>
+<div id="site-footer" class="footer"></div>
+<script src="assets/js/core.js"></script>
+<script>
+MF.ready(function () {
+  MF.mountChrome("level.html");
+  var id = MF.currentLevel();
+  var meta = MF.levelMeta[id] || MF.levelMeta.a1;
+
+  var DESCS = {
+    a1: ["You will introduce yourself, ask simple questions, order food, tell the time and understand short clear texts about daily life.",
+         "هتتعرف على نفسك، تسأل أسئلة بسيطة، تطلب أكل، تقول الوقت، وتفهم نصوص قصيرة وواضحة عن الحياة اليومية."],
+    a2: ["You will handle travel, shopping and work routines, talk about the past and the future, and write short messages.",
+         "هتتعامل مع السفر والتسوق وروتين الشغل، تتكلم عن الماضي والمستقبل، وتكتب رسائل قصيرة."],
+    b1: ["You will give opinions, tell stories, follow the main point of an article and deal with most everyday situations.",
+         "هتدّي رأيك، تحكي حكايات، تفهم الفكرة الأساسية لمقال، وتتعامل مع أغلب المواقف اليومية."],
+    b2: ["You will argue a position, follow fast speech, read longer texts and write clear detailed paragraphs.",
+         "هتدافع عن رأي، تتابع كلام سريع، تقرأ نصوص أطول، وتكتب فقرات واضحة ومفصلة."],
+    c1: ["You will use English flexibly for work and study, understand implicit meaning and write precise, well-organised text.",
+         "هتستخدم الإنجليزي بمرونة في الشغل والدراسة، تفهم المعنى الضمني، وتكتب نص دقيق ومنظم."],
+    c2: ["You will understand almost everything you read or hear, and express yourself with precision and control of style.",
+         "هتفهم تقريبًا كل حاجة تقراها أو تسمعها، وتعبّر بدقة وتحكم في الأسلوب."]
+  };
+  var d = DESCS[id] || DESCS.a1;
+  document.getElementById("bc-level").textContent = meta.code;
+  document.getElementById("lvl-eyebrow").textContent = meta.code + " · " + meta.en;
+  document.getElementById("lvl-title").textContent = meta.code + " — " + meta.en;
+  document.getElementById("lvl-desc").setAttribute("data-en", d[0]);
+  document.getElementById("lvl-desc").setAttribute("data-ar", d[1]);
+  document.getElementById("lvl-desc").textContent = MF.lang() === "ar" ? d[1] : d[0];
+  document.getElementById("lvl-start").href = "vocabulary.html?level=" + id;
+
+  var live = id === "a1";
+  var SECTIONS = [
+    { href: "vocabulary.html", icon: "M4 5h7v14H4zM13 5h7v14h-7z", en: "Vocabulary", ar: "المفردات", dEn: "Words by topic, with audio, examples and search.", dAr: "كلمات حسب الموضوع، بصوت وأمثلة وبحث." },
+    { href: "reading.html", icon: "M4 5h7v14H4zM13 5h7v14h-7z", en: "Reading", ar: "القراءة", dEn: "Long texts with audio that follows each sentence.", dAr: "نصوص طويلة بصوت بيتابع كل جملة." },
+    { href: "listening.html", icon: "M12 3v18M5 8v8M19 8v8", en: "Listening", ar: "الاستماع", dEn: "Conversations, three speeds, and listen-without-reading.", dAr: "محادثات، تلات سرعات، واستماع بدون نص." },
+    { href: "grammar.html", icon: "M4 6h16M4 12h10M4 18h7", en: "Grammar", ar: "القواعد", dEn: "Rules explained in Arabic, with drills and a short quiz.", dAr: "قواعد بشرح عربي، بتدريبات واختبار قصير." },
+    { href: "speaking.html", icon: "M12 2a7 7 0 017 7c0 3-2 5-3 6v3H8v-3c-1-1-3-3-3-6a7 7 0 017-7z", en: "Speaking", ar: "التحدث", dEn: "Sentences, situations and real recording.", dAr: "جمل ومواقف وتسجيل حقيقي." },
+    { href: "writing.html", icon: "M4 6h16M4 12h10M4 18h7", en: "Writing", ar: "الكتابة", dEn: "Write, then get real checks on your text.", dAr: "اكتب، وبعدين خد فحص حقيقي لنصك." },
+    { href: "challenges.html", icon: "M12 3l9 5v8l-9 5-9-5V8z", en: "Challenges", ar: "التحديات", dEn: "Seven quick games built from this level's words.", dAr: "سبع ألعاب سريعة من كلمات المستوى." },
+    { href: "tests.html", icon: "M9 12l2 2 4-4M12 3l9 5v8l-9 5-9-5V8z", en: "Tests & Exams", ar: "الاختبارات", dEn: "The level test and what it measures.", dAr: "اختبار المستوى وبيقس إيه." }
+  ];
+
+  document.getElementById("availability").innerHTML = live
+    ? '<div class="notice notice--info"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg><div>' +
+      '<b>' + MF.t("A1 is live and complete.", "المستوى A1 جاهز وكامل.") + '</b> ' +
+      MF.t("100 words across 10 topics, 10 reading pieces with audio and 50 questions, 5 listening conversations, 10 grammar lessons, speaking and writing practice, 7 games and a 20-question level test.", "١٠٠ كلمة في ١٠ مواضيع، ١٠ قطع قراءة بصوت و٥٠ سؤال، ٥ محادثات استماع، ١٠ دروس قواعد، تدريب تحدث وكتابة، ٧ ألعاب، واختبار مستوى ٢٠ سؤال.") +
+      '</div></div>'
+    : '<div class="notice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg><div>' +
+      '<b>' + MF.t("This level is still being written.", "المستوى ده لسه بيتكتب.") + '</b> ' +
+      MF.t("The structure is ready, but the lessons for this level are not published yet. Nothing here is filled with placeholder content. A1 is complete and open now.", "الهيكل جاهز، لكن دروس المستوى ده لسه ماتنشرتش. مفيش حاجة هنا معمولة بمحتوى وهمي. المستوى A1 كامل ومتاح دلوقتي.") +
+      ' <a href="level.html?level=a1">' + MF.t("Open A1", "افتح A1") + '</a></div></div>';
+
+  document.getElementById("sections").innerHTML = SECTIONS.map(function (s) {
+    return '<a class="card card--hover" href="' + s.href + '?level=' + id + '" style="text-decoration:none">' +
+      '<span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="' + s.icon + '"/></svg></span>' +
+      '<h3 style="margin:12px 0 4px" data-en="' + s.en + '" data-ar="' + s.ar + '">' + s.en + '</h3>' +
+      '<p style="color:var(--muted);font-size:.88rem;margin:0" data-en="' + s.dEn + '" data-ar="' + s.dAr + '">' + s.dEn + '</p>' +
+      (live ? '' : '<span class="badge badge--soon" style="margin-top:10px" data-en="Being written" data-ar="بتتكتب">Being written</span>') +
+      '</a>';
+  }).join("");
+
+  var SKILLS = [
+    ["Introduce yourself and ask simple questions", "تعرّف نفسك وتسأل أسئلة بسيطة"],
+    ["Order food and drink, and ask the price", "تطلب أكل وشرب وتسأل عن السعر"],
+    ["Talk about your day, family and work", "تتكلم عن يومك وعيلتك وشغلك"],
+    ["Understand short clear conversations", "تفهم محادثات قصيرة وواضحة"],
+    ["Write short sentences about yourself", "تكتب جمل قصيرة عن نفسك"],
+    ["Read a 150-word story and answer questions about it", "تقرأ قصة ١٥٠ كلمة وتجاوب عليها"]
+  ];
+  document.getElementById("skills").innerHTML = SKILLS.map(function (s) {
+    return '<div class="feature"><span class="card-icon card-icon--mint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 13l4 4L19 7"/></svg></span>' +
+      '<p style="margin:0;color:var(--ink-soft)" data-en="' + s[0] + '" data-ar="' + s[1] + '">' + s[0] + '</p></div>';
+  }).join("");
+
+  MF.applyLang();
+});
+</script>
+</body>
+</html>

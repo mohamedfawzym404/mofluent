@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Writing lab — MOFLUENT A1</title>
+<meta name="description" content="A1 writing lab: six guided tasks with real on-device checks for spelling, capitals, punctuation and sentence length.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2310325A'/%3E%3Ctext x='32' y='44' font-family='system-ui,sans-serif' font-size='34' font-weight='800' fill='%235CBDEA' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main>
+  <div class="container page-head">
+    <div class="breadcrumb"><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a> <span>/</span> <a href="level.html?level=a1">A1</a> <span>/</span> <span data-en="Writing" data-ar="الكتابة">Writing</span></div>
+    <h1 data-en="Writing lab" data-ar="معمل الكتابة">Writing lab</h1>
+    <p class="lede" data-en="Write a paragraph, a message or a short story. Then get real checks: spelling against the course dictionary, capital letters, punctuation, sentence length and repeated words." data-ar="اكتب فقرة أو رسالة أو قصة قصيرة. وبعدين خد فحص حقيقي: الإملاء من قاموس الكورس، الحروف الكبيرة، العلامات، طول الجمل، والكلمات المكررة.">Write a paragraph, a message or a short story. Then get real checks: spelling against the course dictionary, capital letters, punctuation, sentence length and repeated words.</p>
+  </div>
+
+  <section class="section section--tight">
+    <div class="container">
+      <div class="split">
+        <div>
+          <div class="chips" id="tasks" style="margin-bottom:16px"></div>
+          <div class="card" id="task-card"></div>
+          <div class="card" style="margin-top:16px">
+            <label class="field">
+              <span data-en="Your writing" data-ar="كتابتك">Your writing</span>
+              <textarea id="editor" data-ph-en="Start writing here…" data-ph-ar="ابدأ الكتابة هنا…" placeholder="Start writing here…"></textarea>
+            </label>
+            <div class="card-meta" style="justify-content:space-between;margin-bottom:12px">
+              <span id="counter">0 words</span>
+              <span id="saved-note"></span>
+            </div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap">
+              <button class="btn btn--primary" id="check" data-en="Check my writing" data-ar="افحص كتابتي">Check my writing</button>
+              <button class="btn btn--ghost" id="show-model" data-en="Show a model answer" data-ar="شوف إجابة نموذجية">Show a model answer</button>
+              <button class="btn btn--soft" id="clear" data-en="Clear" data-ar="امسح">Clear</button>
+            </div>
+          </div>
+          <div id="report" style="margin-top:16px"></div>
+        </div>
+        <aside class="sticky-side">
+          <div class="card card--tint">
+            <h4 style="margin-bottom:8px" data-en="What is checked" data-ar="بيتفحص إيه">What is checked</h4>
+            <ul style="margin:0;padding-inline-start:18px;font-size:.86rem;color:var(--muted);line-height:1.8">
+              <li data-en="Spelling against the A1 dictionary and common words." data-ar="الإملاء من قاموس A1 والكلمات الشائعة.">Spelling against the A1 dictionary and common words.</li>
+              <li data-en="Every sentence starts with a capital letter." data-ar="كل جملة تبدأ بحرف كبير.">Every sentence starts with a capital letter.</li>
+              <li data-en="Every sentence ends with . ! or ?" data-ar="كل جملة تنتهي بنقطة أو علامة تعجب أو سؤال.">Every sentence ends with . ! or ?</li>
+              <li data-en="Sentences that are too long for A1." data-ar="جمل طويلة أوي على مستوى A1.">Sentences that are too long for A1.</li>
+              <li data-en="Words you repeat too often." data-ar="كلمات بتكررها كتير.">Words you repeat too often.</li>
+            </ul>
+            <p style="font-size:.8rem;color:var(--muted);margin:10px 0 0" data-en="No AI corrector is connected, so nothing here is presented as AI feedback." data-ar="مفيش مصحح ذكاء اصطناعي متوصل، فمفيش حاجة هنا بتتعرض كتقييم AI.">No AI corrector is connected, so nothing here is presented as AI feedback.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+<div id="site-footer" class="footer"></div>
+<script src="assets/js/core.js"></script>
+<script>
+MF.ready(function () {
+  MF.mountChrome("writing.html");
+  var COMMON = ("a about after again all also always am an and another answer any apple are around as ask at away back bad be because bed been before begin best better big book both boy bread breakfast bring brother bus but buy by call can car cat chair change child children city class clean close cold come computer cook could country day did different do does dog door down drink drive each early easy eat egg eight end enough even evening every everyone family far fast father feel few find finish first fish five food for four free friend from full get girl give go good got great green group grow had hand happy hard has have he head hear hello help her here high him his home hope horse hospital hot hour house how hundred hungry i idea if important in into is it its job just keep kind know language large last late learn leave left less let letter life light like line listen little live long look lot love make man many may me mean men might milk mind minute miss money month more morning most mother move much music must my name near need never new next nice night no not nothing now number of off often old on once one only open or other our out over own page paper part people person phone place plan play please point put question quick rain read ready real really remember rest right river road room run said same say school sea second see sentence she shop short should show side sister sit six sleep small so some something son soon sound speak stand start stay still stop story street student study such take talk tea teach teacher tell than that the their them then there these they thing think this those three through time to today together too town tree try turn two under understand until up us use very wait walk want was watch water way we week well went were what when where which while who why will window with woman word work world would write year yes yesterday you young your " +
+    "able accident across add address afraid afternoon age ago agree air alone already also always angry animal answer anything apartment area arm arrive art ask aunt autumn baby bag ball banana bank bath beach beautiful become beer behind believe below beside between bicycle bird birthday bit black blue boat body bone born borrow bottle bottom bowl box bridge bright bring broken brown build building business busy butter cake call camera can capital captain care careful carry catch cause centre century certain chance cheap check cheese chicken choose cinema circle clothes cloud coat coffee coin colour cook corner cost cotton could count cover cross crowd cry cup cut dance danger dark date daughter dead dear decide deep delicious describe desk die dinner dirty dish doctor dog dollar double draw dress drink drop dry during ear earth east easy edge education effect egg eight either else empty end enemy enjoy enter example exercise expect explain eye face fact fall famous farm fat favourite feed feet field fight fill film final fine finger fire floor flower fly follow food foot forest forget form fox fresh fruit funny game garden gate gift glad glass go goal gold grass great ground guess guest hair half hall hang happen hat hate heavy hello hen hide hill history hole holiday hope however ice ill imagine inch include ink insect inside instead interest iron island join journey jump key kill kiss kitchen knife knock lady lake lamp land large laugh law lazy leaf leg lend length lesson lie lift listen lonely lose loud low luck lunch machine main make map mark market marry match meal meat meet middle mind mistake mix model moment moon mountain mouse mouth move nail narrow near neck needle neighbour nest net news newspaper nice noise none noon north nose note notice ocean offer officer often oil onion only opinion orange order other outside oven over own pair paper parent park party pass past pay peace pencil pepper perfect pick picture piece pig pink plane plant plate pleasant please pocket police polite pool poor popular post potato pour practise prepare present pretty price print prison prize problem produce promise proud pull pupil push quarter queen question quiet quite radio railway raise rather reach receive record red remember rent repeat reply report return rice rich ride ring rise rock roll roof round row rubber rule rush sad safe sail salt same sand save science scissors search seat sell send sense serve seven several shade shape sharp sheep shelf shell shine shirt shoe shoot short shoulder shout sick sign silver simple since sing single sir size skin skirt slow smell smile smoke snow soap soft soldier solve soon sorry sort soup south space speed spell spend spoon sport spread spring square stamp star station stay steal step stick stone store storm straight strange street strong subject sudden sugar suggest summer supper sure surprise sweet swim table tail take talk tall taste tax teach team tear telephone television tell ten terrible test thank thin thing third thirsty throw ticket tidy tie time tire tired today together tomorrow tonight tooth top touch toward tower town toy trade train travel trouble trousers true trust truth try twice uncle until use usual vegetable village visit voice wait wake walk wall want warm wash waste watch wave weak wear weather wedding week weight welcome west wet wheel where white whole wide wife wild win wind wine winter wish woman wonder wood wool word worry worse write wrong yellow young zero").split(" ");
+  var allowed = {};
+  COMMON.forEach(function (w) { allowed[w] = 1; });
+  /* The spelling reference is the course's own English: the word list plus
+     every sentence in the reading, listening and grammar material. A word the
+     learner has already met in a lesson is never reported as a mistake. */
+  function harvest(text) {
+    String(text || "").toLowerCase().replace(/[^a-z' ]/g, " ").split(/\s+/).forEach(function (p) {
+      if (p) allowed[p] = 1;
+    });
+  }
+  Promise.all([
+    MF.loadJSON("data/a1/vocabulary.json"),
+    MF.loadJSON("data/a1/reading.json"),
+    MF.loadJSON("data/a1/listening.json"),
+    MF.loadJSON("data/a1/grammar.json")
+  ]).then(function (res) {
+    MF.setDict(res[0].words);
+    res[0].words.forEach(function (w) { harvest(w.word); harvest(w.example); });
+    res[1].pieces.forEach(function (p) { p.paragraphs.forEach(harvest); p.questions.forEach(function (q) { harvest(q.q); q.options.forEach(harvest); }); });
+    res[2].tracks.forEach(function (t) { t.lines.forEach(function (l) { harvest(l.t); }); });
+    res[3].lessons.forEach(function (l) {
+      l.examples.forEach(function (e) { harvest(e.en); });
+      l.mistakes.forEach(function (m) { harvest(m.right); });
+      l.exercises.forEach(function (x) { harvest(x.q); x.options.forEach(harvest); });
+    });
+    loadTasks();
+  });
+
+  var tasks = [], cur = null;
+  function loadTasks() {
+    MF.loadJSON("data/a1/writing.json").then(function (d) {
+      tasks = d.tasks;
+      document.getElementById("tasks").innerHTML = tasks.map(function (t, i) {
+        return '<button class="chip" data-task="' + t.id + '" aria-pressed="' + (i === 0) + '">' + MF.escape(MF.lang() === "ar" ? t.titleAr : t.title) + "</button>";
+      }).join("");
+      document.getElementById("tasks").addEventListener("click", function (e) {
+        var b = e.target.closest("[data-task]"); if (!b) return;
+        document.querySelectorAll("#tasks .chip").forEach(function (c) { c.setAttribute("aria-pressed", String(c === b)); });
+        pick(b.dataset.task);
+      });
+      pick(tasks[0].id);
+    });
+  }
+
+  function pick(id) {
+    cur = tasks.find(function (t) { return t.id === id; });
+    var saved = MF.store.read().writing[id];
+    document.getElementById("task-card").innerHTML =
+      "<h3 style='margin-bottom:6px'>" + MF.escape(MF.lang() === "ar" ? cur.titleAr : cur.title) + "</h3>" +
+      '<p style="color:var(--ink-soft)">' + MF.escape(MF.lang() === "ar" ? cur.promptAr : cur.promptEn) + "</p>" +
+      '<div class="card-meta"><span class="badge badge--sky">' + MF.t("at least ", "على الأقل ") + cur.minWords + " " + MF.t("words", "كلمة") + "</span></div>" +
+      '<div style="margin-top:12px;font-size:.86rem;color:var(--muted)"><b>' + MF.t("Checklist", "قائمة التحقق") + ":</b><ul style='margin:6px 0 0;padding-inline-start:18px'>" +
+      (MF.lang() === "ar" ? cur.checklistAr : cur.checklistEn).map(function (c) { return "<li>" + MF.escape(c) + "</li>"; }).join("") + "</ul></div>";
+    document.getElementById("editor").value = saved && saved.text ? saved.text : "";
+    updateCount();
+  }
+
+  function updateCount() {
+    var t = document.getElementById("editor").value.trim();
+    var n = t ? t.split(/\s+/).length : 0;
+    document.getElementById("counter").textContent = n + " " + MF.t("words", "كلمة") + (cur ? " · " + MF.t("target", "المطلوب") + " " + cur.minWords : "");
+  }
+  document.getElementById("editor").addEventListener("input", updateCount);
+  document.getElementById("clear").onclick = function () {
+    document.getElementById("editor").value = "";
+    document.getElementById("report").innerHTML = "";
+    updateCount();
+  };
+  document.getElementById("show-model").onclick = function () {
+    document.getElementById("report").innerHTML =
+      '<div class="card"><h4 style="margin-bottom:8px">' + MF.t("Model answer", "إجابة نموذجية") + '</h4><p style="color:var(--ink-soft);line-height:1.9">' + MF.escape(cur.model) + '</p>' +
+      '<button class="btn btn--sm btn--soft" id="say-model">' + MF.t("Hear it", "اسمعها") + "</button></div>";
+    document.getElementById("say-model").onclick = function () { MF.speech.say(cur.model, { rate: 0.92 }); };
+  };
+
+  document.getElementById("check").onclick = function () {
+    var text = document.getElementById("editor").value.trim();
+    if (!text) { MF.toast(MF.t("Write something first.", "اكتب حاجة الأول.")); return; }
+    var sentences = text.match(/[^.!?]+[.!?]*/g) || [];
+    var issues = [];
+    var words = text.split(/\s+/);
+    var misspelled = [];
+    var seen = {};
+    words.forEach(function (raw, i) {
+      var w = raw.replace(/^[^A-Za-z']+|[^A-Za-z']+$/g, "");
+      if (!w) return;
+      var low = w.toLowerCase();
+      seen[low] = (seen[low] || 0) + 1;
+      /* a capitalised word is treated as a name and skipped: the capitals
+         check below covers sentence openings separately */
+      var isName = /^[A-Z]/.test(w);
+      if (!isName && !allowed[low]) misspelled.push(w);
+    });
+    sentences.forEach(function (s, i) {
+      var t = s.trim();
+      if (!t) return;
+      if (/^[a-z]/.test(t)) issues.push(MF.t("Sentence " + (i + 1) + " starts with a small letter.", "الجملة " + (i + 1) + " بتبدأ بحرف صغير."));
+      if (!/[.!?]$/.test(t)) issues.push(MF.t("Sentence " + (i + 1) + " has no full stop, ? or !", "الجملة " + (i + 1) + " ملهاش نقطة أو علامة."));
+      var n = t.split(/\s+/).length;
+      if (n > 26) issues.push(MF.t("Sentence " + (i + 1) + " is " + n + " words long. Split it.", "الجملة " + (i + 1) + " طويلة (" + n + " كلمة). قسّمها."));
+    });
+    var repeated = Object.keys(seen).filter(function (k) { return seen[k] >= 5 && k.length > 2; });
+    var uniq = Object.keys(seen).length;
+    var wc = words.length;
+
+    var rows = [];
+    rows.push(row(MF.t("Words", "عدد الكلمات"), wc + " / " + cur.minWords, wc >= cur.minWords));
+    rows.push(row(MF.t("Spelling", "الإملاء"), misspelled.length ? misspelled.slice(0, 8).join(", ") : MF.t("no problems found", "مفيش مشاكل"), !misspelled.length));
+    rows.push(row(MF.t("Sentences", "الجمل"), sentences.length + " · " + MF.t("unique words", "كلمة مختلفة") + ": " + uniq, true));
+    rows.push(row(MF.t("Punctuation and capitals", "العلامات والحروف الكبيرة"), issues.length ? issues.length + " " + MF.t("to fix", "محتاجة تصليح") : MF.t("clean", "سليم"), !issues.length));
+    rows.push(row(MF.t("Repeated words", "كلمات مكررة"), repeated.length ? repeated.join(", ") : MF.t("none", "مفيش"), !repeated.length));
+
+    document.getElementById("report").innerHTML =
+      '<div class="card"><h3 style="margin-bottom:12px">' + MF.t("Your report", "تقريرك") + "</h3>" +
+      rows.join("") +
+      (issues.length ? '<div style="margin-top:12px"><b style="font-size:.9rem">' + MF.t("Details", "التفاصيل") + '</b><ul style="margin:6px 0 0;padding-inline-start:18px;color:var(--muted);font-size:.88rem">' + issues.map(function (x) { return "<li>" + MF.escape(x) + "</li>"; }).join("") + "</ul></div>" : "") +
+      '<p style="font-size:.8rem;color:var(--muted);margin:12px 0 0">' + MF.t("This is a rule-based check on your device. It does not judge style or meaning.", "ده فحص بالقواعد على جهازك. مش بيحكم على الأسلوب أو المعنى.") + "</p></div>";
+
+    MF.store.patch(function (s) {
+      s.writing[cur.id] = { text: text, words: wc, at: new Date().toISOString() };
+    });
+    if (wc >= cur.minWords) {
+      MF.progress.xp(8);
+      MF.progress.activity("writing", cur.id, cur.title);
+      document.getElementById("saved-note").textContent = MF.t("Saved · +8 XP", "اتحفظ · ‎+٨ نقاط");
+    }
+  };
+
+  function row(label, value, ok) {
+    return '<div style="display:flex;gap:12px;align-items:flex-start;padding:9px 0;border-bottom:1px dashed var(--line)">' +
+      '<span style="flex:0 0 22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:.72rem;font-weight:800;background:' + (ok ? "var(--mint-100);color:#0E8A6C" : "var(--amber-100);color:#A9701A") + '">' + (ok ? "✓" : "!") + "</span>" +
+      '<span style="flex:0 0 150px;font-weight:700;color:var(--navy-800);font-size:.88rem">' + MF.escape(label) + "</span>" +
+      '<span style="color:var(--muted);font-size:.88rem">' + MF.escape(value) + "</span></div>";
+  }
+});
+</script>
+</body>
+</html>

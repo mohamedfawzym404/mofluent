@@ -1,0 +1,301 @@
+{
+  "level": "a1",
+  "lessons": [
+    {
+      "id": "verb-to-be",
+      "title": "Verb to be: am / is / are",
+      "titleAr": "فعل الكينونة: am / is / are",
+      "summary": "The first verb you need: I am, you are, he is.",
+      "explainAr": "فعل to be معناه «يكون»، وفي العربي بنقوله أحيانًا ومابنقولهوش. في الإنجليزي لازم يبقى موجود في كل جملة فيها وصف أو تعريف. بنستخدم am مع I، و is مع he/she/it، و are مع you/we/they. السؤال بيتعمل بنقل الفعل قبل الفاعل، والنفي بنحط not بعده.",
+      "rules": [
+        {"en":"I am — I am a student.","ar":"أنا طالب."},
+        {"en":"He / She / It is — She is tired.","ar":"هي تعبانة."},
+        {"en":"You / We / They are — They are at home.","ar":"هما في البيت."},
+        {"en":"Negative: add not — I am not ready.","ar":"النفي: بنحط not بعد الفعل."},
+        {"en":"Question: swap the verb — Are you ready?","ar":"السؤال: بنقدم الفعل على الفاعل."}
+      ],
+      "examples": [
+        {"en":"I am from Egypt.","ar":"أنا من مصر."},
+        {"en":"My brother is a doctor.","ar":"أخويا دكتور."},
+        {"en":"We are very happy today.","ar":"إحنا مبسوطين جدًا النهاردة."},
+        {"en":"Is she at work?","ar":"هي في الشغل؟"}
+      ],
+      "mistakes": [
+        {"wrong":"I am agree.","right":"I agree.","whyAr":"agree فعل عادي مش وصف، فمش محتاج am."},
+        {"wrong":"He are tired.","right":"He is tired.","whyAr":"مع he بنستخدم is دايمًا."},
+        {"wrong":"I no am ready.","right":"I am not ready.","whyAr":"not بتتحط بعد الفعل مش قبله."}
+      ],
+      "exercises": [
+        {"q":"She ___ my sister.","options":["am","is","are","be"],"answer":1,"explain":"With she we use is.","explainAr":"مع she بنستخدم is."},
+        {"q":"They ___ at the station.","options":["am","is","are","be"],"answer":2,"explain":"With they we use are.","explainAr":"مع they بنستخدم are."},
+        {"q":"___ you hungry?","options":["Am","Is","Are","Do"],"answer":2,"explain":"Question with you: Are you...?","explainAr":"السؤال مع you بيبدأ بـ Are."},
+        {"q":"I ___ not tired.","options":["is","am","are","be"],"answer":1,"explain":"I am not.","explainAr":"مع I بنقول am not."}
+      ]
+    },
+    {
+      "id": "pronouns",
+      "title": "Subject and possessive words",
+      "titleAr": "الضمائر وصفات الملكية",
+      "summary": "I / my / me — and the same for you, he, she, we, they.",
+      "explainAr": "في الإنجليزي بنفرّق بين الضمير اللي بيعمل الفعل (I, he, they) والضمير اللي بعد الفعل أو حرف الجر (me, him, them) والكلمة اللي بتوضح الملكية (my, his, their). بالعربي ممكن نقول «كتابي» بكلمة واحدة، لكن في الإنجليزي لازم كلمتين: my book.",
+      "rules": [
+        {"en":"Subject: I, you, he, she, it, we, they","ar":"الفاعل: أنا، أنت، هو..."},
+        {"en":"Object: me, you, him, her, it, us, them","ar":"المفعول: ني، ك، ه..."},
+        {"en":"Possessive adjective: my, your, his, her, its, our, their + noun","ar":"صفة الملكية بتجي قبل الاسم."}
+      ],
+      "examples": [
+        {"en":"She called me yesterday.","ar":"هي كلمتني امبارح."},
+        {"en":"This is my bag.","ar":"دي شنطتي."},
+        {"en":"Their house is big.","ar":"بيتهم كبير."},
+        {"en":"Can you help us?","ar":"ممكن تساعدنا؟"}
+      ],
+      "mistakes": [
+        {"wrong":"Me am tired.","right":"I am tired.","whyAr":"قبل الفعل بنستخدم I مش me."},
+        {"wrong":"This is I book.","right":"This is my book.","whyAr":"الملكية بتحتاج my مش I."},
+        {"wrong":"Her is a teacher.","right":"She is a teacher.","whyAr":"her بتجي بعد الفعل مش قبله."}
+      ],
+      "exercises": [
+        {"q":"___ am a student.","options":["Me","My","I","Mine"],"answer":2,"explain":"Subject pronoun: I.","explainAr":"ضمير الفاعل هو I."},
+        {"q":"This is ___ phone. (he)","options":["he","him","his","her"],"answer":2,"explain":"Possessive of he is his.","explainAr":"ملكية he هي his."},
+        {"q":"Please call ___. (we)","options":["we","us","our","ours"],"answer":1,"explain":"Object pronoun of we is us.","explainAr":"ضمير المفعول لـ we هو us."},
+        {"q":"___ name is Nada. (she)","options":["She","Her","Hers","Him"],"answer":1,"explain":"Her name = اسمها.","explainAr":"اسمها = Her name."}
+      ]
+    },
+    {
+      "id": "present-simple",
+      "title": "Present simple",
+      "titleAr": "المضارع البسيط",
+      "summary": "Every day, always, never — and the -s for he, she, it.",
+      "explainAr": "المضارع البسيط بنستخدمه للحاجات اللي بتتكرر أو الحقايق. القاعدة الأهم: مع he/she/it بنزوّد s على الفعل (works)، ومع I/you/we/they الفعل بيفضل زي ما هو (work). في السؤال والنفي بنستخدم do/does والفعل بيرجع لأصله.",
+      "rules": [
+        {"en":"I / you / we / they + verb","ar":"بدون إضافة."},
+        {"en":"he / she / it + verb + s","ar":"بنزود s مع المفرد الغائب."},
+        {"en":"Negative: do not / does not + verb","ar":"النفي بـ don't / doesn't والفعل بدون s."},
+        {"en":"Question: Do / Does + subject + verb?","ar":"السؤال بيبدأ بـ Do أو Does."}
+      ],
+      "examples": [
+        {"en":"I study English every evening.","ar":"بذاكر إنجليزي كل مسا."},
+        {"en":"He works in a hotel.","ar":"هو بيشتغل في فندق."},
+        {"en":"She does not drink coffee.","ar":"هي مش بتشرب قهوة."},
+        {"en":"Do you live near here?","ar":"إنت ساكن قريب من هنا؟"}
+      ],
+      "mistakes": [
+        {"wrong":"He work in a bank.","right":"He works in a bank.","whyAr":"مع he لازم s على الفعل."},
+        {"wrong":"She don't like tea.","right":"She doesn't like tea.","whyAr":"مع she بنستخدم doesn't."},
+        {"wrong":"Does he works here?","right":"Does he work here?","whyAr":"بعد Does الفعل بيرجع لأصله."}
+      ],
+      "exercises": [
+        {"q":"My sister ___ in a hospital.","options":["work","works","working","is work"],"answer":1,"explain":"She works — add s.","explainAr":"مع she بنزود s."},
+        {"q":"___ you speak English?","options":["Do","Does","Are","Is"],"answer":0,"explain":"Question with you takes Do.","explainAr":"مع you بنستخدم Do."},
+        {"q":"He ___ not like fish.","options":["do","does","is","are"],"answer":1,"explain":"He does not.","explainAr":"مع he بنقول does not."},
+        {"q":"We ___ dinner at eight.","options":["has","have","haves","having"],"answer":1,"explain":"We have.","explainAr":"مع we بنستخدم have."}
+      ]
+    },
+    {
+      "id": "articles",
+      "title": "a / an / the",
+      "titleAr": "أدوات التعريف والتنكير",
+      "summary": "When to say a book, an apple, or the book.",
+      "explainAr": "في العربي بنقول «كتاب» أو «الكتاب». في الإنجليزي: a قبل أي اسم مفرد بيتكلم عنه أول مرة، و an لو الكلمة بتبدأ بحرف متحرك (a, e, i, o, u)، و the لما الحاجة معروفة أو اتكلمنا عنها قبل كده. مافيش a/the مع الجمع أو الأسماء اللي مش معدودة زي water.",
+      "rules": [
+        {"en":"a + consonant sound: a book, a hotel","ar":"قبل الحرف الساكن."},
+        {"en":"an + vowel sound: an apple, an hour","ar":"قبل الحرف المتحرك في النطق."},
+        {"en":"the = something specific or already mentioned","ar":"لما الحاجة معروفة."},
+        {"en":"No article with plurals or uncountable nouns in general","ar":"مع الجمع العام بدون أداة."}
+      ],
+      "examples": [
+        {"en":"I have a dog and a cat.","ar":"عندي كلب وقطة."},
+        {"en":"She ate an orange.","ar":"هي أكلت برتقانة."},
+        {"en":"The dog is in the garden.","ar":"الكلب في الجنينة."},
+        {"en":"I drink water every morning.","ar":"بشرب مياه كل صباح."}
+      ],
+      "mistakes": [
+        {"wrong":"I need a water.","right":"I need water.","whyAr":"water مش معدودة، فمش بتاخد a."},
+        {"wrong":"She is a engineer.","right":"She is an engineer.","whyAr":"engineer بتبدأ بصوت متحرك."},
+        {"wrong":"I bought the new phone yesterday. (first mention)","right":"I bought a new phone yesterday.","whyAr":"أول مرة بنتكلم عنها بنستخدم a."}
+      ],
+      "exercises": [
+        {"q":"He is ___ teacher.","options":["a","an","the","-"],"answer":0,"explain":"teacher starts with a consonant sound.","explainAr":"teacher بتبدأ بصوت ساكن."},
+        {"q":"I eat ___ apple every day.","options":["a","an","the","-"],"answer":1,"explain":"apple starts with a vowel sound.","explainAr":"apple بتبدأ بصوت متحرك."},
+        {"q":"Please close ___ door.","options":["a","an","the","-"],"answer":2,"explain":"A specific door: the door.","explainAr":"باب معروف، فنستخدم the."},
+        {"q":"I like ___ milk.","options":["a","an","the","-"],"answer":3,"explain":"Uncountable, general: no article.","explainAr":"اسم غير معدود بشكل عام، بدون أداة."}
+      ]
+    },
+    {
+      "id": "plurals-demonstratives",
+      "title": "Plurals and this / these",
+      "titleAr": "الجمع و this / these",
+      "summary": "One book, two books — and pointing at things.",
+      "explainAr": "الجمع في الإنجليزي غالبًا بنزوّد s أو es. some الكلمات بتتغير بالكامل (man → men, child → children). وبنستخدم this للمفرد القريب، these للجمع القريب، that للمفرد البعيد، those للجمع البعيد.",
+      "rules": [
+        {"en":"Add -s: book → books","ar":"بنزود s."},
+        {"en":"Add -es after ch, sh, s, x: box → boxes","ar":"بنزود es في حالات معينة."},
+        {"en":"Irregular: man → men, child → children, woman → women","ar":"جمع شاذ بيتغير."},
+        {"en":"this / these (near) — that / those (far)","ar":"قريب وبعيد، مفرد وجمع."}
+      ],
+      "examples": [
+        {"en":"I have two brothers.","ar":"عندي أخين."},
+        {"en":"These boxes are heavy.","ar":"الكراتين دي تقيلة."},
+        {"en":"Those children are my students.","ar":"الأطفال دول طلبتي."},
+        {"en":"This chair is free.","ar":"الكرسي ده فاضي."}
+      ],
+      "mistakes": [
+        {"wrong":"two childs","right":"two children","whyAr":"child جمعها children."},
+        {"wrong":"This books are new.","right":"These books are new.","whyAr":"مع الجمع بنستخدم these."},
+        {"wrong":"three boxs","right":"three boxes","whyAr":"بعد x بنزود es."}
+      ],
+      "exercises": [
+        {"q":"I have three ___.","options":["sister","sisters","sisteres","a sister"],"answer":1,"explain":"Plural: sisters.","explainAr":"الجمع sisters."},
+        {"q":"___ people are from Egypt.","options":["This","That","These","A"],"answer":2,"explain":"Plural: these.","explainAr":"الجمع بياخد these."},
+        {"q":"There are two ___ in the office.","options":["man","mans","men","menes"],"answer":2,"explain":"Irregular plural: men.","explainAr":"جمع man هو men."},
+        {"q":"___ bag over there is mine.","options":["This","These","That","Those"],"answer":2,"explain":"Far singular: that.","explainAr":"بعيد ومفرد: that."}
+      ]
+    },
+    {
+      "id": "there-is-are",
+      "title": "There is / There are",
+      "titleAr": "يوجد: There is / There are",
+      "summary": "Saying that something exists, and some / any.",
+      "explainAr": "لما بتقول «فيه كذا» أو «مفيش كذا» بنبدأ الجملة بـ There is للمفرد و There are للجمع. النفي: There isn't / There aren't. السؤال: Is there...? / Are there...? وبنستخدم some في الإثبات و any في النفي والسؤال.",
+      "rules": [
+        {"en":"There is + singular — There is a bank near here.","ar":"للمفرد."},
+        {"en":"There are + plural — There are two rooms.","ar":"للجمع."},
+        {"en":"some in positive, any in negative and questions","ar":"some للإثبات و any للنفي والسؤال."}
+      ],
+      "examples": [
+        {"en":"There is a small kitchen on this floor.","ar":"فيه مطبخ صغير في الدور ده."},
+        {"en":"There are no tickets left.","ar":"مفيش تذاكر باقية."},
+        {"en":"Are there any questions?","ar":"فيه أسئلة؟"},
+        {"en":"There isn't any milk in the fridge.","ar":"مفيش لبن في التلاجة."}
+      ],
+      "mistakes": [
+        {"wrong":"There is two dogs in the garden.","right":"There are two dogs in the garden.","whyAr":"الجمع بياخد are."},
+        {"wrong":"I have any money.","right":"I have some money.","whyAr":"في الإثبات بنستخدم some."},
+        {"wrong":"Is there many people?","right":"Are there many people?","whyAr":"people جمع، فبنستخدم are."}
+      ],
+      "exercises": [
+        {"q":"___ a hospital near my house.","options":["There is","There are","There have","It is"],"answer":0,"explain":"Singular: There is.","explainAr":"مفرد: There is."},
+        {"q":"___ three students in the class.","options":["There is","There are","There have","They are"],"answer":1,"explain":"Plural: There are.","explainAr":"جمع: There are."},
+        {"q":"Are there ___ chairs?","options":["some","any","a","much"],"answer":1,"explain":"any in questions.","explainAr":"في السؤال بنستخدم any."},
+        {"q":"There ___ any bread.","options":["is not","are not","not is","no"],"answer":0,"explain":"Bread is uncountable: There isn't any bread.","explainAr":"bread غير معدود، فنستخدم isn't."}
+      ]
+    },
+    {
+      "id": "can",
+      "title": "Can / can't",
+      "titleAr": "القدرة: Can / can't",
+      "summary": "I can swim. Can you help me?",
+      "explainAr": "can بتستخدم للقدرة والطلب. بعدها الفعل بيجي في أصله بدون to وبدون s. النفي can't (cannot). السؤال بنقدم can على الفاعل: Can you swim? ومهم جدًا إنك تستخدمها في الطلبات المهذبة: Can you help me, please?",
+      "rules": [
+        {"en":"can + base verb: I can speak English.","ar":"بعد can الفعل في أصله."},
+        {"en":"can't = cannot","ar":"النفي."},
+        {"en":"Question: Can + subject + verb?","ar":"السؤال بنقل can للأول."}
+      ],
+      "examples": [
+        {"en":"I can swim, but I can't drive.","ar":"أعرف أعوم، بس مش أعرف أسوق."},
+        {"en":"Can you help me with this bag?","ar":"ممكن تساعدني في الشنطة دي؟"},
+        {"en":"She can come at six.","ar":"هي تقدر تيجي الساعة ستة."},
+        {"en":"We can't hear you.","ar":"إحنا مش سامعينك."}
+      ],
+      "mistakes": [
+        {"wrong":"He can speaks English.","right":"He can speak English.","whyAr":"بعد can الفعل بدون s."},
+        {"wrong":"I can to swim.","right":"I can swim.","whyAr":"بعد can مفيش to."},
+        {"wrong":"Do you can help me?","right":"Can you help me?","whyAr":"السؤال بـ Can مش Do."}
+      ],
+      "exercises": [
+        {"q":"She ___ drive a car.","options":["can","cans","can to","is can"],"answer":0,"explain":"can never takes s.","explainAr":"can مابتاخدش s."},
+        {"q":"___ you open the window, please?","options":["Do","Are","Can","Is"],"answer":2,"explain":"Request with Can.","explainAr":"الطلب بيبدأ بـ Can."},
+        {"q":"I ___ not come today.","options":["can","do","am","have"],"answer":0,"explain":"cannot / can't.","explainAr":"النفي can not."},
+        {"q":"They can ___ English well.","options":["speaks","speaking","speak","to speak"],"answer":2,"explain":"Base verb after can.","explainAr":"الفعل في أصله بعد can."}
+      ]
+    },
+    {
+      "id": "present-continuous",
+      "title": "Present continuous",
+      "titleAr": "المضارع المستمر",
+      "summary": "Happening now: I am working.",
+      "explainAr": "لو الحاجة بتحصل دلوقتي بالظبط، بنستخدم am/is/are + الفعل + ing. زي «أنا بشتغل دلوقتي» = I am working now. بنستخدمه كمان للخطط القريبة: I am meeting him tomorrow.",
+      "rules": [
+        {"en":"am / is / are + verb-ing","ar":"الفعل + ing مع am/is/are."},
+        {"en":"Spelling: run → running, make → making","ar":"قواعد إضافة ing."},
+        {"en":"Negative: am not / isn't / aren't + verb-ing","ar":"النفي على الفعل المساعد."}
+      ],
+      "examples": [
+        {"en":"I am studying English now.","ar":"أنا بذاكر إنجليزي دلوقتي."},
+        {"en":"She is cooking dinner.","ar":"هي بتطبخ العشا."},
+        {"en":"They are not listening.","ar":"هما مش بيسمعوا."},
+        {"en":"Are you working today?","ar":"إنت شغال النهاردة؟"}
+      ],
+      "mistakes": [
+        {"wrong":"I studying now.","right":"I am studying now.","whyAr":"لازم am قبل الفعل."},
+        {"wrong":"He is runing.","right":"He is running.","whyAr":"run بيتضاعف الحرف: running."},
+        {"wrong":"She is cook dinner.","right":"She is cooking dinner.","whyAr":"لازم ing."}
+      ],
+      "exercises": [
+        {"q":"They ___ watching TV.","options":["is","am","are","be"],"answer":2,"explain":"They are + ing.","explainAr":"مع they بنستخدم are."},
+        {"q":"I am ___ a book.","options":["read","reads","reading","to read"],"answer":2,"explain":"verb-ing after am.","explainAr":"بعد am بنستخدم ing."},
+        {"q":"He ___ working today.","options":["is not","are not","do not","not is"],"answer":0,"explain":"He is not working.","explainAr":"النفي: is not."},
+        {"q":"___ she sleeping?","options":["Do","Does","Is","Are"],"answer":2,"explain":"Is she...?","explainAr":"السؤال بـ Is."}
+      ]
+    },
+    {
+      "id": "prepositions",
+      "title": "in / on / at for place and time",
+      "titleAr": "حروف الجر: in / on / at",
+      "summary": "The small words that are always tested.",
+      "explainAr": "in للشهور والسنين والأماكن الكبيرة (in July, in Cairo)، on للأيام والتواريخ والأسطح (on Monday, on the table)، at للساعات والأماكن المحددة (at seven, at the station). دي من أكتر الحاجات اللي بتتغلط فيها، فخد بالك.",
+      "rules": [
+        {"en":"in + months, years, cities, countries","ar":"in مع الشهور والسنين والمدن."},
+        {"en":"on + days, dates, surfaces","ar":"on مع الأيام والتواريخ والأسطح."},
+        {"en":"at + clock times, specific points","ar":"at مع الساعات والنقاط المحددة."}
+      ],
+      "examples": [
+        {"en":"I was born in 2000.","ar":"اتولدت سنة ٢٠٠٠."},
+        {"en":"The meeting is on Thursday.","ar":"الاجتماع يوم الخميس."},
+        {"en":"We meet at eight o'clock.","ar":"بنتقابل الساعة تمانية."},
+        {"en":"Your keys are on the table.","ar":"مفاتيحك على الترابيزة."}
+      ],
+      "mistakes": [
+        {"wrong":"in Monday","right":"on Monday","whyAr":"الأيام بتاخد on."},
+        {"wrong":"at 2026","right":"in 2026","whyAr":"السنين بتاخد in."},
+        {"wrong":"on eight o'clock","right":"at eight o'clock","whyAr":"الساعات بتاخد at."}
+      ],
+      "exercises": [
+        {"q":"My birthday is ___ January.","options":["at","on","in","to"],"answer":2,"explain":"Months take in.","explainAr":"الشهور بتاخد in."},
+        {"q":"The class starts ___ nine o'clock.","options":["at","on","in","of"],"answer":0,"explain":"Clock times take at.","explainAr":"الساعات بتاخد at."},
+        {"q":"We have a meeting ___ Friday.","options":["in","at","on","to"],"answer":2,"explain":"Days take on.","explainAr":"الأيام بتاخد on."},
+        {"q":"The book is ___ the desk.","options":["in","on","at","of"],"answer":1,"explain":"Surface: on.","explainAr":"على السطح: on."}
+      ]
+    },
+    {
+      "id": "past-simple",
+      "title": "Past simple",
+      "titleAr": "الماضي البسيط",
+      "summary": "Yesterday, last week — and the -ed verbs.",
+      "explainAr": "لما نتكلم عن حاجة خلصت في وقت معين في الماضي، بنستخدم الماضي البسيط. الأفعال المنتظمة بتاخد ed (work → worked)، وفيه أفعال شاذة لازم تحفظها (go → went, eat → ate). النفي والسؤال بـ did والفعل بيرجع لأصله.",
+      "rules": [
+        {"en":"Regular: verb + ed — worked, played","ar":"المنتظم بياخد ed."},
+        {"en":"Irregular: go → went, eat → ate, see → saw","ar":"الشاذ بيتحفظ."},
+        {"en":"Negative: did not + base verb","ar":"النفي بـ didn't + الفعل الأصلي."},
+        {"en":"Question: Did + subject + base verb?","ar":"السؤال بـ Did + الفعل الأصلي."}
+      ],
+      "examples": [
+        {"en":"I visited my grandmother last weekend.","ar":"زرت جدتي الويكند اللي فات."},
+        {"en":"He went to the market yesterday.","ar":"هو راح السوق امبارح."},
+        {"en":"We did not eat at home.","ar":"إحنا ماكلناش في البيت."},
+        {"en":"Did you see the film?","ar":"شفت الفيلم؟"}
+      ],
+      "mistakes": [
+        {"wrong":"I did not went.","right":"I did not go.","whyAr":"بعد did not الفعل بيرجع لأصله."},
+        {"wrong":"Did you saw him?","right":"Did you see him?","whyAr":"بعد Did الفعل الأصلي."},
+        {"wrong":"She goed home.","right":"She went home.","whyAr":"go فعل شاذ: went."}
+      ],
+      "exercises": [
+        {"q":"Yesterday I ___ to the park.","options":["go","goes","went","going"],"answer":2,"explain":"Past of go is went.","explainAr":"ماضي go هو went."},
+        {"q":"She ___ TV last night.","options":["watch","watched","watches","watching"],"answer":1,"explain":"Regular past: watched.","explainAr":"ماضي منتظم: watched."},
+        {"q":"They ___ not come to the party.","options":["do","did","was","were"],"answer":1,"explain":"did not come.","explainAr":"النفي: did not."},
+        {"q":"___ you eat breakfast?","options":["Do","Did","Was","Were"],"answer":1,"explain":"Past question: Did you...?","explainAr":"السؤال في الماضي: Did."}
+      ]
+    }
+  ]
+}

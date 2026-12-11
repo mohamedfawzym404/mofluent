@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading library — MOFLUENT A1</title>
+<meta name="description" content="A1 reading library: ten long stories with full audio, sentence highlighting and comprehension questions.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2310325A'/%3E%3Ctext x='32' y='44' font-family='system-ui,sans-serif' font-size='34' font-weight='800' fill='%235CBDEA' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main>
+  <div class="container page-head">
+    <div class="breadcrumb"><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a> <span>/</span> <a href="level.html?level=a1">A1</a> <span>/</span> <span data-en="Reading" data-ar="القراءة">Reading</span></div>
+    <h1 data-en="Reading library" data-ar="مكتبة القراءة">Reading library</h1>
+    <p class="lede" data-en="Ten A1 pieces, 1,500 words in total. Each one has a full audio reading that follows the sentence you are on, tap-to-translate words, and five questions." data-ar="عشر قطع A1، حوالي ١٥٠٠ كلمة. كل قطعة فيها قراءة صوتية كاملة بتتابع الجملة اللي إنت فيها، ودوس على أي كلمة تعرف معناها، وخمسة أسئلة.">Ten A1 pieces, 1,500 words in total. Each one has a full audio reading that follows the sentence you are on, tap-to-translate words, and five questions.</p>
+  </div>
+  <section class="section section--tight">
+    <div class="container">
+      <div class="grid grid-3" id="pieces"></div>
+    </div>
+  </section>
+</main>
+<div id="site-footer" class="footer"></div>
+<script src="assets/js/core.js"></script>
+<script>
+MF.ready(function () {
+  MF.mountChrome("reading.html");
+  MF.loadJSON("data/a1/reading.json").then(function (data) {
+    MF.loadJSON("data/a1/vocabulary.json").then(function (v) { MF.setDict(v.words); });
+    var s = MF.store.read();
+    document.getElementById("pieces").innerHTML = data.pieces.map(function (p) {
+      var done = s.reading[p.id];
+      return '<a class="card card--hover" href="read.html?id=' + p.id + '" style="text-decoration:none;display:flex;flex-direction:column">' +
+        '<div class="card-meta" style="margin-bottom:8px"><span class="badge badge--sky">A1</span>' +
+        '<span>' + p.minutes + " " + MF.t("min", "دقيقة") + '</span>' +
+        '<span>' + p.accent.replace("en-", "") + '</span>' +
+        (done ? '<span class="badge">' + MF.t("Read", "مقروءة") + " " + done.score + "/" + done.total + "</span>" : "") +
+        '</div>' +
+        '<h3 style="margin-bottom:6px">' + MF.escape(p.title) + '</h3>' +
+        '<p style="color:var(--muted);font-size:.9rem">' + MF.escape(p.summary) + '</p>' +
+        '<span style="margin-top:auto;font-size:.82rem;font-weight:700;color:var(--sky-600)">' + MF.t("Read + listen →", "اقرأ + اسمع ←") + "</span>" +
+      "</a>";
+    }).join("");
+  });
+});
+</script>
+</body>
+</html>

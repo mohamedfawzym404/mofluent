@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speaking practice — MOFLUENT A1</title>
+<meta name="description" content="A1 speaking practice: daily sentences, everyday situations and questions, with real recording and playback.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2310325A'/%3E%3Ctext x='32' y='44' font-family='system-ui,sans-serif' font-size='34' font-weight='800' fill='%235CBDEA' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main>
+  <div class="container page-head">
+    <div class="breadcrumb"><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a> <span>/</span> <a href="level.html?level=a1">A1</a> <span>/</span> <span data-en="Speaking" data-ar="التحدث">Speaking</span></div>
+    <h1 data-en="Speaking practice" data-ar="تدريب التحدث">Speaking practice</h1>
+    <p class="lede" data-en="Hear the sentence, say it out loud, record yourself, and listen back. Recording uses your device microphone and stays on your device." data-ar="اسمع الجملة، قولها بصوت عالي، سجّل نفسك، واسمع نفسك. التسجيل بيستخدم مايك الجهاز وبيبقى على جهازك.">Hear the sentence, say it out loud, record yourself, and listen back. Recording uses your device microphone and stays on your device.</p>
+  </div>
+
+  <section class="section section--tight">
+    <div class="container">
+      <div class="notice" id="score-note" style="margin-bottom:20px">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg>
+        <div><b data-en="No fake scores." data-ar="مفيش تقييم وهمي.">No fake scores.</b>
+          <span data-en="Pronunciation scoring needs a speech-analysis service. That service is not connected yet, so you get recording and playback, and no number is invented." data-ar="تقييم النطق محتاج خدمة تحليل صوت. الخدمة دي مش متوصلة لسه، فهتلاقي تسجيل وتشغيل، ومفيش رقم بيتألف.">Pronunciation scoring needs a speech-analysis service. That service is not connected yet, so you get recording and playback, and no number is invented.</span>
+        </div>
+      </div>
+      <div class="tabs" id="tabs" role="tablist"></div>
+      <div id="set-intro" class="lede" style="margin:18px 0"></div>
+      <div class="grid grid-2" id="items" style="gap:14px"></div>
+    </div>
+  </section>
+</main>
+<div id="site-footer" class="footer"></div>
+<script src="assets/js/core.js"></script>
+<script>
+MF.ready(function () {
+  MF.mountChrome("speaking.html");
+  MF.loadJSON("data/a1/vocabulary.json").then(function (v) { MF.setDict(v.words); });
+
+  var rec = null, chunks = [], currentBtn = null;
+
+  MF.loadJSON("data/a1/speaking.json").then(function (data) {
+    var tabs = document.getElementById("tabs");
+    tabs.innerHTML = data.sets.map(function (s, i) {
+      return '<button role="tab" data-set="' + s.id + '" aria-selected="' + (i === 0) + '">' + MF.escape(MF.lang() === "ar" ? s.titleAr : s.title) + "</button>";
+    }).join("");
+    tabs.addEventListener("click", function (e) {
+      var b = e.target.closest("[data-set]"); if (!b) return;
+      tabs.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-selected", String(x === b)); });
+      show(data.sets.find(function (s) { return s.id === b.dataset.set; }));
+    });
+    show(data.sets[0]);
+    document.addEventListener("mf:lang", function () { location.reload(); });
+  });
+
+  function show(set) {
+    document.getElementById("set-intro").textContent = MF.lang() === "ar" ? set.introAr : set.introEn;
+    document.getElementById("items").innerHTML = set.items.map(function (it, i) {
+      var model = it.model ? '<div style="background:var(--sky-50);border:1px solid var(--sky-100);border-radius:12px;padding:10px 12px;margin-top:8px"><b style="color:var(--navy-800)">' + MF.escape(it.model) + '</b><span style="display:block;font-family:var(--font-ar);direction:rtl;color:var(--muted);font-size:.86rem">' + MF.escape(it.modelAr || "") + "</span></div>" : "";
+      var sayText = it.model || it.en;
+      return '<div class="card">' +
+        '<div style="display:flex;gap:10px;align-items:flex-start">' +
+          '<span class="card-icon card-icon--navy" style="width:32px;height:32px;font-weight:800;font-size:.85rem">' + (i + 1) + "</span>" +
+          '<div style="flex:1">' +
+            '<p style="margin:0;font-weight:700;color:var(--navy-800)">' + MF.escape(it.en) + "</p>" +
+            '<p style="margin:2px 0 0;font-family:var(--font-ar);direction:rtl;text-align:start;color:var(--muted);font-size:.9rem">' + MF.escape(it.ar) + "</p>" +
+            (it.note ? '<p style="margin:6px 0 0;font-size:.8rem;color:var(--sky-600)">' + MF.escape(it.note) + "</p>" : "") +
+            model +
+            '<div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">' +
+              '<button class="btn btn--sm btn--soft" data-say="' + MF.escape(sayText) + '">' + MF.t("Hear it", "اسمعها") + "</button>" +
+              '<button class="btn btn--sm btn--ghost" data-say-slow="' + MF.escape(sayText) + '">' + MF.t("Slow", "ببطء") + "</button>" +
+              '<button class="btn btn--sm btn--navy" data-record>' + MF.t("Record", "سجّل") + "</button>" +
+              '<button class="btn btn--sm btn--ghost" data-done>' + MF.t("I said it", "قلتها") + "</button>" +
+            "</div>" +
+            '<audio controls hidden style="width:100%;margin-top:10px"></audio>' +
+          "</div>" +
+        "</div></div>";
+    }).join("");
+  }
+
+  document.getElementById("items").addEventListener("click", function (e) {
+    var s = e.target.closest("[data-say]");
+    if (s) { MF.speech.say(s.dataset.say, { rate: 0.9 }); return; }
+    var ss = e.target.closest("[data-say-slow]");
+    if (ss) { MF.speech.say(ss.dataset.saySlow, { rate: 0.65 }); return; }
+    var done = e.target.closest("[data-done]");
+    if (done) {
+      MF.progress.xp(2);
+      MF.progress.activity("speaking", "spoken", "Spoken practice");
+      MF.toast(MF.t("+2 XP. Say the next one.", "‎+٢ نقاط. قول اللي بعده."));
+      return;
+    }
+    var btn = e.target.closest("[data-record]");
+    if (!btn) return;
+    if (!navigator.mediaDevices || !window.MediaRecorder) {
+      MF.toast(MF.t("This browser cannot record audio.", "المتصفح ده مش بيسجل صوت."));
+      return;
+    }
+    if (rec && rec.state === "recording") {
+      rec.stop();
+      return;
+    }
+    navigator.mediaDevices.getUserMedia({ audio: true }).then(function (stream) {
+      chunks = [];
+      currentBtn = btn;
+      rec = new MediaRecorder(stream);
+      rec.ondataavailable = function (ev) { if (ev.data.size) chunks.push(ev.data); };
+      rec.onstop = function () {
+        stream.getTracks().forEach(function (t) { t.stop(); });
+        var blob = new Blob(chunks, { type: "audio/webm" });
+        var audio = btn.closest(".card").querySelector("audio");
+        audio.src = URL.createObjectURL(blob);
+        audio.hidden = false;
+        btn.textContent = MF.t("Record again", "سجّل تاني");
+        MF.progress.activity("speaking", "recording", "Recording");
+      };
+      rec.start();
+      btn.textContent = MF.t("Stop", "وقف");
+      MF.toast(MF.t("Recording… speak now.", "بيسجل… اتكلم دلوقتي."));
+    }).catch(function () {
+      MF.toast(MF.t("Microphone permission was refused.", "إذن المايك مرفوض."));
+    });
+  });
+});
+</script>
+</body>
+</html>

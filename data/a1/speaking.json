@@ -1,0 +1,59 @@
+{
+  "level": "a1",
+  "sets": [
+    {
+      "id": "daily-sentences",
+      "title": "Ten sentences for every day",
+      "titleAr": "عشر جمل تستخدمها كل يوم",
+      "type": "repeat",
+      "introEn": "Listen, then say each sentence out loud. Record yourself and compare with the model.",
+      "introAr": "اسمع، وبعدين قول الجملة بصوت عالي. سجّل نفسك وقارن بالصوت.",
+      "items": [
+        {"en":"Good morning. How are you?","ar":"صباح الخير. إزيك؟","note":"Say it with a smile; the voice goes up at the end."},
+        {"en":"My name is Mohamed. Nice to meet you.","ar":"اسمي محمد. تشرفنا.","note":"Stress 'name' and 'meet'."},
+        {"en":"I am learning English every day.","ar":"أنا بتعلم إنجليزي كل يوم.","note":"Stress 'English' and 'every'."},
+        {"en":"Could you say that again, please?","ar":"ممكن تقولها تاني، لو سمحت؟","note":"The most useful sentence in this list."},
+        {"en":"I would like a coffee, please.","ar":"عايز قهوة، لو سمحت.","note":"'I would' becomes 'I'd' in fast speech."},
+        {"en":"Where is the nearest bus station?","ar":"فين أقرب محطة أتوبيس؟","note":"Stress 'nearest'."},
+        {"en":"Sorry, I do not understand.","ar":"آسف، أنا مش فاهم.","note":"Do not rush it; clarity beats speed."},
+        {"en":"Thank you very much. That is very kind.","ar":"شكرًا جزيلًا. ده لطف كبير.","note":"Stress 'thank' and 'kind'."},
+        {"en":"See you tomorrow at eight.","ar":"أشوفك بكره الساعة تمانية.","note":"Link 'at eight' as 'a-teight'."},
+        {"en":"Have a good day.","ar":"يومك سعيد.","note":"Short and warm; use it when you leave."}
+      ]
+    },
+    {
+      "id": "situations",
+      "title": "Everyday situations",
+      "titleAr": "مواقف يومية",
+      "type": "situation",
+      "introEn": "You are in each situation. Say your part out loud, then check the model answers.",
+      "introAr": "إنت في كل موقف. قول دورك بصوت عالي، وبعدين شوف الإجابات النموذجية.",
+      "items": [
+        {"en":"You are in a café and want a tea and a sandwich.","ar":"إنت في كافيه وعايز شاي وساندوتش.","model":"Can I have a tea and a cheese sandwich, please?","modelAr":"ممكن شاي وساندوتش جبنة لو سمحت؟"},
+        {"en":"Someone speaks too fast and you did not understand.","ar":"حد بيتكلم بسرعة وإنت مش فاهم.","model":"Sorry, could you speak more slowly, please?","modelAr":"آسف، ممكن تتكلم أبطأ شوية؟"},
+        {"en":"You are late for a meeting and want to say sorry.","ar":"إنت متأخر على اجتماع وعايز تعتذر.","model":"I am very sorry I am late. The bus was full.","modelAr":"أنا آسف جدًا إني متأخر. الأتوبيس كان مليان."},
+        {"en":"You want to know the price of a shirt.","ar":"عايز تعرف سعر قميص.","model":"Excuse me, how much is this shirt?","modelAr":"لو سمحت، القميص ده بكام؟"},
+        {"en":"You are at a hotel and the room is too hot.","ar":"إنت في فندق والأوضة حر أوي.","model":"Excuse me, the air conditioner is not working. Could you help me?","modelAr":"لو سمحت، التكييف مش شغال. ممكن تساعدني؟"},
+        {"en":"You meet a new colleague on your first day.","ar":"تقابل زميل جديد أول يوم.","model":"Hi, I am Mohamed. It is my first day here. Nice to meet you.","modelAr":"أهلًا، أنا محمد. ده أول يوم ليا هنا. تشرفنا."}
+      ]
+    },
+    {
+      "id": "questions",
+      "title": "Questions to answer about yourself",
+      "titleAr": "أسئلة تجاوب عنها عن نفسك",
+      "type": "answer",
+      "introEn": "Answer each question in one or two full sentences. Then record it and listen back.",
+      "introAr": "جاوب على كل سؤال بجملة أو جملتين كاملين. وبعدين سجّل واسمع نفسك.",
+      "items": [
+        {"en":"What is your name and where are you from?","ar":"اسمك إيه وإنت منين؟","model":"My name is Mohamed and I am from Egypt.","modelAr":"اسمي محمد وأنا من مصر."},
+        {"en":"What do you do?","ar":"بتشتغل إيه؟","model":"I am a student. I study medicine.","modelAr":"أنا طالب. بدرس طب."},
+        {"en":"What time do you wake up?","ar":"بتصحى الساعة كام؟","model":"I wake up at seven o'clock every morning.","modelAr":"بصحى الساعة سبعة كل صباح."},
+        {"en":"Why are you learning English?","ar":"بتتعلم إنجليزي ليه؟","model":"I am learning English because I want to work abroad.","modelAr":"بتعلم إنجليزي عشان عايز أشتغل بره."},
+        {"en":"What do you do in your free time?","ar":"بتعمل إيه في وقتك الفاضي؟","model":"In my free time I read and I walk with my friends.","modelAr":"في وقت فراغي بقرأ وبمشي مع أصحابي."},
+        {"en":"Describe your family.","ar":"اوصف عيلتك.","model":"My family is small. I have one brother and one sister.","modelAr":"عيلتي صغيرة. عندي أخ وأخت."}
+      ]
+    }
+  ],
+  "noteEn": "Pronunciation scoring needs a speech-analysis service, which is not connected yet. Recording and playback work; the score does not exist, so we do not show one.",
+  "noteAr": "تقييم النطق محتاج خدمة تحليل صوت، وهي مش متوصلة لسه. التسجيل والتشغيل شغالين؛ لكن التقييم مش موجود، فإحنا مش بنعرض رقم وهمي."
+}

@@ -1,0 +1,624 @@
+{
+ "level": "a1",
+ "tests": [
+  {
+   "id": "a1-test",
+   "title": "A1 level test",
+   "titleAr": "اختبار المستوى A1",
+   "minutes": 15,
+   "aboutEn": "20 questions: vocabulary, grammar, reading and listening. A score of 14 or more means you are ready for A2.",
+   "aboutAr": "٢٠ سؤال: مفردات، قواعد، قراءة واستماع. نتيجة ١٤ أو أكتر معناها إنك جاهز لـ A2.",
+   "passMark": 14,
+   "sections": [
+    {
+     "name": "Vocabulary",
+     "nameAr": "المفردات",
+     "questions": [
+      {
+       "q": "I am very ___ . Can I have some water?",
+       "options": [
+        "hungry",
+        "thirsty",
+        "tired",
+        "angry"
+       ],
+       "answer": 1,
+       "explain": "Thirsty = you need water.",
+       "explainAr": "thirsty يعني عطشان."
+      },
+      {
+       "q": "She ___ the bus to work every day.",
+       "options": [
+        "takes",
+        "makes",
+        "does",
+        "gets"
+       ],
+       "answer": 0,
+       "explain": "We take the bus.",
+       "explainAr": "بنقول take the bus."
+      },
+      {
+       "q": "The opposite of 'quiet' is ___.",
+       "options": [
+        "clean",
+        "noisy",
+        "small",
+        "slow"
+       ],
+       "answer": 1,
+       "explain": "Quiet ↔ noisy.",
+       "explainAr": "عكس quiet هو noisy."
+      },
+      {
+       "q": "I need to ___ my phone. The battery is empty.",
+       "options": [
+        "charge",
+        "close",
+        "count",
+        "clean"
+       ],
+       "answer": 0,
+       "explain": "Charge = put electricity in.",
+       "explainAr": "charge يعني يشحن."
+      },
+      {
+       "q": "He is ___ because he worked all day.",
+       "options": [
+        "excited",
+        "tired",
+        "delicious",
+        "quiet"
+       ],
+       "answer": 1,
+       "explain": "Tired = needs rest.",
+       "explainAr": "tired يعني تعبان."
+      },
+      {
+       "q": "We need a ___ for the train.",
+       "options": [
+        "ticket",
+        "menu",
+        "photo",
+        "clock"
+       ],
+       "answer": 0,
+       "explain": "You buy a ticket for a journey.",
+       "explainAr": "بتشتري تذكرة للسفر."
+      },
+      {
+       "q": "My head hurts. I have a ___ .",
+       "options": [
+        "pain",
+        "party",
+        "page",
+        "plan"
+       ],
+       "answer": 0,
+       "explain": "A pain = it hurts.",
+       "explainAr": "pain يعني وجع."
+      }
+     ]
+    },
+    {
+     "name": "Grammar",
+     "nameAr": "القواعد",
+     "questions": [
+      {
+       "q": "My brother ___ a doctor.",
+       "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+       ],
+       "answer": 1,
+       "explain": "He is.",
+       "explainAr": "مع المفرد الغائب is."
+      },
+      {
+       "q": "They ___ not at home now.",
+       "options": [
+        "is",
+        "am",
+        "are",
+        "do"
+       ],
+       "answer": 2,
+       "explain": "They are not.",
+       "explainAr": "مع they بنستخدم are not."
+      },
+      {
+       "q": "___ she like tea?",
+       "options": [
+        "Do",
+        "Does",
+        "Is",
+        "Are"
+       ],
+       "answer": 1,
+       "explain": "Does + she + base verb.",
+       "explainAr": "مع she بنستخدم Does."
+      },
+      {
+       "q": "There ___ two beds in the room.",
+       "options": [
+        "is",
+        "are",
+        "be",
+        "have"
+       ],
+       "answer": 1,
+       "explain": "Plural: there are.",
+       "explainAr": "الجمع بياخد are."
+      },
+      {
+       "q": "I ___ swim when I was five.",
+       "options": [
+        "can",
+        "could",
+        "am",
+        "did"
+       ],
+       "answer": 1,
+       "explain": "Past ability: could.",
+       "explainAr": "القدرة في الماضي: could."
+      },
+      {
+       "q": "We met ___ Monday.",
+       "options": [
+        "in",
+        "at",
+        "on",
+        "to"
+       ],
+       "answer": 2,
+       "explain": "Days take on.",
+       "explainAr": "الأيام بتاخد on."
+      }
+     ]
+    },
+    {
+     "name": "Reading",
+     "nameAr": "القراءة",
+     "passage": "Nour works in a small bakery near her house. She starts at five in the morning, when the street is still quiet. She makes bread for three hours. At eight, people come and buy bread, cakes and tea. Nour likes her job because she meets many people. On Friday she does not work, and she visits her mother in the village.",
+     "questions": [
+      {
+       "q": "Where does Nour work?",
+       "options": [
+        "In a hotel",
+        "In a bakery",
+        "In a school",
+        "In a hospital"
+       ],
+       "answer": 1,
+       "explain": "\"Nour works in a small bakery.\"",
+       "explainAr": "بتشتغل في فرن صغير."
+      },
+      {
+       "q": "What time does she start?",
+       "options": [
+        "At eight",
+        "At five",
+        "At three",
+        "At ten"
+       ],
+       "answer": 1,
+       "explain": "\"She starts at five in the morning.\"",
+       "explainAr": "بتبدأ الساعة خمسة الصبح."
+      },
+      {
+       "q": "Why does she like her job?",
+       "options": [
+        "The money",
+        "She meets many people",
+        "It is near her house",
+        "She likes cakes"
+       ],
+       "answer": 1,
+       "explain": "\"... because she meets many people.\"",
+       "explainAr": "بتحبه عشان بتقابل ناس كتير."
+      },
+      {
+       "q": "What does she do on Friday?",
+       "options": [
+        "She works more",
+        "She visits her mother",
+        "She sleeps all day",
+        "She travels"
+       ],
+       "answer": 1,
+       "explain": "\"On Friday ... she visits her mother.\"",
+       "explainAr": "يوم الجمعة بتزور أمها."
+      }
+     ]
+    },
+    {
+     "name": "Listening",
+     "nameAr": "الاستماع",
+     "listeningNote": "This section is read aloud by your device voice, twice, before the questions appear.",
+     "script": "Hello, this is a message for Mr Ali. Your train leaves at six fifteen from platform four, not platform two. Please arrive twenty minutes early. Thank you.",
+     "questions": [
+      {
+       "q": "What time does the train leave?",
+       "options": [
+        "Six o'clock",
+        "Six fifteen",
+        "Six fifty",
+        "Seven"
+       ],
+       "answer": 1,
+       "explain": "\"Your train leaves at six fifteen.\"",
+       "explainAr": "القطر بيقوم ستة وربع."
+      },
+      {
+       "q": "Which platform?",
+       "options": [
+        "Two",
+        "Four",
+        "Fourteen",
+        "Six"
+       ],
+       "answer": 1,
+       "explain": "\"from platform four, not platform two\".",
+       "explainAr": "رصيف أربعة."
+      },
+      {
+       "q": "How early should he arrive?",
+       "options": [
+        "Ten minutes",
+        "Twenty minutes",
+        "Five minutes",
+        "One hour"
+       ],
+       "answer": 1,
+       "explain": "\"Please arrive twenty minutes early.\"",
+       "explainAr": "يوصل قبلها بعشرين دقيقة."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "placement",
+   "title": "Placement test: find your level",
+   "titleAr": "اختبار تحديد المستوى",
+   "minutes": 20,
+   "aboutEn": "24 questions that get harder. The result is an approximate starting point, not a certificate: four questions per level can only suggest where to begin.",
+   "aboutAr": "٢٤ سؤال بيكبر صعوبتهم. النتيجة نقطة بداية تقريبية مش شهادة: أربع أسئلة لكل مستوى بتقدر بس تقترح تبدأ منين.",
+   "isPlacement": true,
+   "sections": [
+    {
+     "name": "Part 1",
+     "nameAr": "الجزء ١",
+     "level": "a1",
+     "questions": [
+      {
+       "q": "I ___ a student.",
+       "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+       ],
+       "answer": 0,
+       "explain": "I am.",
+       "explainAr": "مع I بنقول am."
+      },
+      {
+       "q": "She ___ coffee every morning.",
+       "options": [
+        "drink",
+        "drinks",
+        "drinking",
+        "is drink"
+       ],
+       "answer": 1,
+       "explain": "She drinks.",
+       "explainAr": "مع she بنزود s."
+      },
+      {
+       "q": "There ___ a book on the table.",
+       "options": [
+        "is",
+        "are",
+        "have",
+        "be"
+       ],
+       "answer": 0,
+       "explain": "Singular: is.",
+       "explainAr": "مفرد: is."
+      },
+      {
+       "q": "___ you like fish?",
+       "options": [
+        "Does",
+        "Do",
+        "Are",
+        "Is"
+       ],
+       "answer": 1,
+       "explain": "Do you...?",
+       "explainAr": "مع you بنستخدم Do."
+      }
+     ]
+    },
+    {
+     "name": "Part 2",
+     "nameAr": "الجزء ٢",
+     "level": "a2",
+     "questions": [
+      {
+       "q": "Yesterday I ___ to the market.",
+       "options": [
+        "go",
+        "gone",
+        "went",
+        "going"
+       ],
+       "answer": 2,
+       "explain": "Past of go: went.",
+       "explainAr": "ماضي go هو went."
+      },
+      {
+       "q": "She is ___ than her sister.",
+       "options": [
+        "tall",
+        "taller",
+        "tallest",
+        "more tall"
+       ],
+       "answer": 1,
+       "explain": "Comparative: taller.",
+       "explainAr": "المقارنة: taller."
+      },
+      {
+       "q": "I have lived here ___ 2020.",
+       "options": [
+        "for",
+        "since",
+        "from",
+        "during"
+       ],
+       "answer": 1,
+       "explain": "since + point in time.",
+       "explainAr": "since مع نقطة زمنية."
+      },
+      {
+       "q": "If it rains, we ___ at home.",
+       "options": [
+        "stay",
+        "stayed",
+        "will stay",
+        "staying"
+       ],
+       "answer": 2,
+       "explain": "First conditional: will stay.",
+       "explainAr": "الشرط الأول: will stay."
+      }
+     ]
+    },
+    {
+     "name": "Part 3",
+     "nameAr": "الجزء ٣",
+     "level": "b1",
+     "questions": [
+      {
+       "q": "I have ___ finished my homework.",
+       "options": [
+        "yet",
+        "already",
+        "still",
+        "ever"
+       ],
+       "answer": 1,
+       "explain": "Already in positive sentences.",
+       "explainAr": "already في الإثبات."
+      },
+      {
+       "q": "She said she ___ tired.",
+       "options": [
+        "is",
+        "was",
+        "were",
+        "be"
+       ],
+       "answer": 1,
+       "explain": "Reported speech backshift: was.",
+       "explainAr": "في الكلام المنقول: was."
+      },
+      {
+       "q": "The film was so boring that I ___ asleep.",
+       "options": [
+        "fell",
+        "felt",
+        "fallen",
+        "falling"
+       ],
+       "answer": 0,
+       "explain": "Fall asleep → fell asleep.",
+       "explainAr": "fall asleep ماضيها fell asleep."
+      },
+      {
+       "q": "He is used to ___ early.",
+       "options": [
+        "get up",
+        "getting up",
+        "got up",
+        "gets up"
+       ],
+       "answer": 1,
+       "explain": "be used to + -ing.",
+       "explainAr": "be used to بياخد ing."
+      }
+     ]
+    },
+    {
+     "name": "Part 4",
+     "nameAr": "الجزء ٤",
+     "level": "b2",
+     "questions": [
+      {
+       "q": "Had I known, I ___ differently.",
+       "options": [
+        "would act",
+        "would have acted",
+        "had acted",
+        "will act"
+       ],
+       "answer": 1,
+       "explain": "Third conditional.",
+       "explainAr": "الشرط التالت."
+      },
+      {
+       "q": "The report needs ___ before Friday.",
+       "options": [
+        "finish",
+        "to finish",
+        "finishing",
+        "finished"
+       ],
+       "answer": 2,
+       "explain": "need + -ing (passive meaning).",
+       "explainAr": "need + ing بمعنى مبني للمجهول."
+      },
+      {
+       "q": "She is the kind of person ___ never gives up.",
+       "options": [
+        "which",
+        "who",
+        "whose",
+        "whom"
+       ],
+       "answer": 1,
+       "explain": "Relative pronoun for people: who.",
+       "explainAr": "who للأشخاص."
+      },
+      {
+       "q": "By next month, they ___ the project.",
+       "options": [
+        "will finish",
+        "will have finished",
+        "finish",
+        "are finishing"
+       ],
+       "answer": 1,
+       "explain": "Future perfect.",
+       "explainAr": "المستقبل التام."
+      }
+     ]
+    },
+    {
+     "name": "Part 5",
+     "nameAr": "الجزء ٥",
+     "level": "c1",
+     "questions": [
+      {
+       "q": "___ the delay, the meeting went ahead.",
+       "options": [
+        "Despite",
+        "Although",
+        "However",
+        "Whereas"
+       ],
+       "answer": 0,
+       "explain": "Despite + noun phrase.",
+       "explainAr": "Despite مع اسم."
+      },
+      {
+       "q": "The proposal was met with ___ opposition.",
+       "options": [
+        "stiff",
+        "stiffly",
+        "stiffen",
+        "stiffness"
+       ],
+       "answer": 0,
+       "explain": "Adjective before noun: stiff opposition.",
+       "explainAr": "صفة قبل الاسم."
+      },
+      {
+       "q": "Not until much later ___ the truth.",
+       "options": [
+        "he realised",
+        "did he realise",
+        "he did realise",
+        "realised he"
+       ],
+       "answer": 1,
+       "explain": "Negative inversion: did he realise.",
+       "explainAr": "بعد Not until بنقلب الترتيب."
+      },
+      {
+       "q": "She tends to ___ criticism personally.",
+       "options": [
+        "take",
+        "make",
+        "do",
+        "get"
+       ],
+       "answer": 0,
+       "explain": "Collocation: take criticism personally.",
+       "explainAr": "التعبير الصح take criticism personally."
+      }
+     ]
+    },
+    {
+     "name": "Part 6",
+     "nameAr": "الجزء ٦",
+     "level": "c2",
+     "questions": [
+      {
+       "q": "His argument was ___ , resting on a single example.",
+       "options": [
+        "tenuous",
+        "tenacious",
+        "tentative",
+        "tedious"
+       ],
+       "answer": 0,
+       "explain": "Tenuous = weak, thin.",
+       "explainAr": "tenuous يعني ضعيف."
+      },
+      {
+       "q": "The committee's decision was ___ by the chair.",
+       "options": [
+        "railroaded",
+        "railed",
+        "railed off",
+        "railing"
+       ],
+       "answer": 0,
+       "explain": "Railroaded = forced through.",
+       "explainAr": "railroaded يعني أتُفرض بسرعة."
+      },
+      {
+       "q": "___ as it may seem, the policy worked.",
+       "options": [
+        "Strange",
+        "Strangely",
+        "As strange",
+        "Strange though"
+       ],
+       "answer": 0,
+       "explain": "'Strange as it may seem' — formal concession.",
+       "explainAr": "تركيب تنازلي رسمي."
+      },
+      {
+       "q": "She has an ___ command of three languages.",
+       "options": [
+        "imperious",
+        "impervious",
+        "impeccable",
+        "implacable"
+       ],
+       "answer": 2,
+       "explain": "Impeccable = perfect.",
+       "explainAr": "impeccable يعني من غير عيب."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

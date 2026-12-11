@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grammar academy — MOFLUENT A1</title>
+<meta name="description" content="A1 grammar academy: ten lessons explained in Arabic, with examples, common mistakes and practice.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2310325A'/%3E%3Ctext x='32' y='44' font-family='system-ui,sans-serif' font-size='34' font-weight='800' fill='%235CBDEA' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main>
+  <div class="container page-head">
+    <div class="breadcrumb"><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a> <span>/</span> <a href="level.html?level=a1">A1</a> <span>/</span> <span data-en="Grammar" data-ar="القواعد">Grammar</span></div>
+    <h1 data-en="Grammar academy" data-ar="أكاديمية القواعد">Grammar academy</h1>
+    <p class="lede" data-en="Ten A1 rules in the order you actually need them. Each one: a plain Arabic explanation, examples with translation, the mistakes people really make, and practice." data-ar="عشر قواعد A1 بالترتيب اللي إنت محتاجه فعلًا. كل قاعدة: شرح عربي بسيط، أمثلة مترجمة، الأخطاء اللي الناس بتعملها فعلًا، وتدريب.">Ten A1 rules in the order you actually need them. Each one: a plain Arabic explanation, examples with translation, the mistakes people really make, and practice.</p>
+  </div>
+  <section class="section section--tight">
+    <div class="container">
+      <div class="split">
+        <div id="lesson-view" hidden></div>
+        <div id="list-view">
+          <div class="grid grid-2" id="lessons"></div>
+        </div>
+        <aside class="sticky-side">
+          <div class="card card--tint">
+            <h4 style="margin-bottom:8px" data-en="Order matters" data-ar="الترتيب مهم">Order matters</h4>
+            <p style="font-size:.86rem;color:var(--muted);margin:0" data-en="Take these in order the first time. Lesson 3 (present simple) is the base for half of everything that follows." data-ar="خدهم بالترتيب أول مرة. الدرس التالت (المضارع البسيط) أساس نص اللي جاي بعده.">Take these in order the first time. Lesson 3 (present simple) is the base for half of everything that follows.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+<div id="site-footer" class="footer"></div>
+<script src="assets/js/core.js"></script>
+<script>
+MF.ready(function () {
+  MF.mountChrome("grammar.html");
+  var LESSONS = [];
+  MF.loadJSON("data/a1/vocabulary.json").then(function (v) { MF.setDict(v.words); });
+  MF.loadJSON("data/a1/grammar.json").then(function (d) {
+    LESSONS = d.lessons;
+    var s = MF.store.read();
+    document.getElementById("lessons").innerHTML = LESSONS.map(function (l, i) {
+      var done = s.grammar[l.id];
+      return '<button class="card card--hover" data-lesson="' + l.id + '" style="text-align:start;cursor:pointer;border:1px solid var(--line);background:#fff">' +
+        '<div class="card-meta" style="margin-bottom:6px"><span class="badge badge--sky">' + (i + 1) + "</span>" +
+        (done ? '<span class="badge">' + MF.t("done", "خلصت") + "</span>" : "") + "</div>" +
+        '<h3 style="margin-bottom:4px;font-size:1.02rem">' + MF.escape(l.title) + "</h3>" +
+        '<p style="margin:0;color:var(--muted);font-size:.86rem;font-family:var(--font-ar);direction:rtl;text-align:start">' + MF.escape(l.titleAr) + "</p></button>";
+    }).join("");
+    document.getElementById("lessons").addEventListener("click", function (e) {
+      var b = e.target.closest("[data-lesson]");
+      if (b) open(b.dataset.lesson);
+    });
+    var qid = new URLSearchParams(location.search).get("lesson");
+    if (qid) open(qid);
+  });
+
+  function open(id) {
+    var l = LESSONS.find(function (x) { return x.id === id; });
+    if (!l) return;
+    var list = document.getElementById("list-view");
+    var view = document.getElementById("lesson-view");
+    list.hidden = true; view.hidden = false;
+    window.scrollTo({ top: 0, behavior: "smooth" });
+
+    view.innerHTML =
+      '<button class="btn btn--ghost btn--sm" id="back">' + MF.t("← All lessons", "← كل الدروس") + "</button>" +
+      '<div class="card" style="margin-top:14px">' +
+        "<h1 style='font-size:clamp(1.5rem,3vw,2rem)'>" + MF.escape(l.title) + "</h1>" +
+        '<p style="font-family:var(--font-ar);direction:rtl;text-align:start;color:var(--muted);margin-top:-6px">' + MF.escape(l.titleAr) + "</p>" +
+        '<div style="font-family:var(--font-ar);direction:rtl;text-align:start;font-size:1rem;line-height:2;background:var(--sky-50);border:1px solid var(--sky-100);border-radius:14px;padding:14px 16px">' + MF.escape(l.explainAr) + "</div>" +
+        '<h3 style="margin-top:22px">' + MF.t("The rules", "القواعد") + "</h3>" +
+        '<ul style="padding-inline-start:18px;line-height:1.9">' + l.rules.map(function (r) {
+          return '<li><b style="color:var(--navy-800)">' + MF.escape(r.en) + '</b><span style="display:block;font-family:var(--font-ar);direction:rtl;color:var(--muted);font-size:.9rem">' + MF.escape(r.ar) + "</span></li>";
+        }).join("") + "</ul>" +
+        '<h3 style="margin-top:22px">' + MF.t("Examples", "أمثلة") + "</h3>" +
+        '<div style="display:grid;gap:8px">' + l.examples.map(function (ex) {
+          return '<div style="display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:12px;padding:10px 12px">' +
+            '<button class="mini-btn" data-say="' + MF.escape(ex.en) + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M16 9a4 4 0 010 6"/></svg></button>' +
+            '<span style="flex:1"><b style="color:var(--navy-800)">' + MF.escape(ex.en) + '</b><span style="display:block;font-family:var(--font-ar);direction:rtl;color:var(--muted);font-size:.88rem">' + MF.escape(ex.ar) + "</span></span></div>";
+        }).join("") + "</div>" +
+        '<h3 style="margin-top:22px">' + MF.t("Common mistakes", "أخطاء شائعة") + "</h3>" +
+        '<div style="display:grid;gap:8px">' + l.mistakes.map(function (m) {
+          return '<div style="border:1px solid #F3D9D6;background:var(--rose-100);border-radius:12px;padding:10px 12px">' +
+            '<div><span style="color:#B2403A;text-decoration:line-through">' + MF.escape(m.wrong) + '</span> → <b style="color:#0E8A6C">' + MF.escape(m.right) + "</b></div>" +
+            '<div style="font-family:var(--font-ar);direction:rtl;text-align:start;font-size:.86rem;color:#7A4A45;margin-top:4px">' + MF.escape(m.whyAr) + "</div></div>";
+        }).join("") + "</div>" +
+      "</div>" +
+      '<h2 style="margin-top:26px">' + MF.t("Practice", "تدريب") + "</h2>" +
+      '<div class="quiz" id="lesson-quiz"></div>' +
+      '<div style="display:flex;gap:10px;margin-top:16px;flex-wrap:wrap">' +
+        '<button class="btn btn--primary" id="complete">' + MF.t("Mark this lesson as done", "اعتبرها خلصت") + "</button>" +
+        '<button class="btn btn--ghost" id="next-lesson">' + MF.t("Next lesson →", "الدرس اللي بعده ←") + "</button>" +
+      "</div>";
+
+    document.getElementById("back").onclick = function () {
+      view.hidden = true; list.hidden = false;
+    };
+    view.addEventListener("click", function (e) {
+      var b = e.target.closest("[data-say]");
+      if (b) MF.speech.say(b.dataset.say, { rate: 0.92 });
+    });
+    MF.quiz(document.getElementById("lesson-quiz"), l.exercises, function (score, total) {
+      MF.progress.xp(score * 2);
+      if (score >= Math.ceil(total * 0.6)) {
+        MF.store.patch(function (s) { s.grammar[l.id] = { score: score, total: total, at: new Date().toISOString() }; });
+        MF.progress.activity("grammar", l.id, l.title);
+        MF.toast(MF.t("Lesson recorded. +", "الدرس اتسجل. +") + (score * 2) + " XP");
+      }
+    });
+    document.getElementById("complete").onclick = function () {
+      MF.store.patch(function (s) { s.grammar[l.id] = s.grammar[l.id] || { at: new Date().toISOString() }; s.grammar[l.id].done = true; });
+      MF.progress.xp(10);
+      MF.toast(MF.t("Marked as done. +10 XP", "اتسجلت خلصت. +١٠ نقاط"));
+    };
+    document.getElementById("next-lesson").onclick = function () {
+      var i = LESSONS.findIndex(function (x) { return x.id === l.id; });
+      var n = LESSONS[i + 1];
+      if (n) open(n.id); else MF.toast(MF.t("That is the last lesson at this level.", "ده آخر درس في المستوى ده."));
+    };
+  }
+});
+</script>
+</body>
+</html>

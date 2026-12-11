@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tests & exams — MOFLUENT A1</title>
+<meta name="description" content="A1 level test: 20 questions on vocabulary, grammar, reading and listening, with a section-by-section result.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2310325A'/%3E%3Ctext x='32' y='44' font-family='system-ui,sans-serif' font-size='34' font-weight='800' fill='%235CBDEA' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main>
+  <div class="container page-head">
+    <div class="breadcrumb"><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a> <span>/</span> <a href="level.html?level=a1">A1</a> <span>/</span> <span data-en="Tests" data-ar="الاختبارات">Tests</span></div>
+    <h1 data-en="Tests &amp; exams" data-ar="الاختبارات">Tests &amp; exams</h1>
+    <p class="lede" data-en="The A1 level test measures four things: vocabulary, grammar, reading and listening. You get a score for each, so you know what to work on next." data-ar="اختبار المستوى A1 بيقيس أربع حاجات: المفردات، القواعد، القراءة والاستماع. بتاخد نتيجة لكل واحد، فتعرف تشتغل على إيه بعد كده.">The A1 level test measures four things: vocabulary, grammar, reading and listening. You get a score for each, so you know what to work on next.</p>
+  </div>
+  <section class="section section--tight" id="list-section">
+    <div class="container">
+      <div class="grid grid-2" id="tests"></div>
+      <div class="notice notice--info" style="margin-top:20px">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg>
+        <div data-en="A short test is a progress check, not a certificate. MOFLUENT does not issue CEFR certificates, and nothing here claims to." data-ar="الاختبار القصير ده قياس تقدم، مش شهادة. MOFLUENT مابيطلعش شهادات CEFR، ومفيش حاجة هنا بتدّعي كده.">A short test is a progress check, not a certificate. MOFLUENT does not issue CEFR certificates, and nothing here claims to.</div>
+      </div>
+    </div>
+  </section>
+  <section class="section section--tight" id="run" hidden>
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px">
+        <h2 style="margin:0" id="run-title"></h2>
+        <button class="btn btn--ghost btn--sm" id="run-close" data-en="Close" data-ar="إغلاق">Close</button>
+      </div>
+      <div id="run-body"></div>
+    </div>
+  </section>
+</main>
+<div id="site-footer" class="footer"></div>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/test-runner.js"></script>
+<script>
+MF.ready(function () {
+  MF.mountChrome("tests.html");
+  var TESTS = [];
+  MF.loadJSON("data/a1/vocabulary.json").then(function (v) { MF.setDict(v.words); });
+  MF.loadJSON("data/a1/tests.json").then(function (d) {
+    TESTS = d.tests;
+    var s = MF.store.read();
+    document.getElementById("tests").innerHTML = TESTS.map(function (t) {
+      var done = s.tests[t.id];
+      var total = t.sections.reduce(function (a, x) { return a + x.questions.length; }, 0);
+      return '<div class="card card--hover" style="display:flex;flex-direction:column">' +
+        '<div class="card-meta" style="margin-bottom:8px"><span class="badge badge--sky">A1</span><span>' + total + " " + MF.t("questions", "سؤال") + "</span><span>" + t.minutes + " " + MF.t("min", "دقيقة") + "</span>" +
+        (done ? '<span class="badge">' + done.score + "/" + done.total + "</span>" : "") + "</div>" +
+        "<h3>" + MF.escape(MF.lang() === "ar" ? t.titleAr : t.title) + "</h3>" +
+        '<p style="color:var(--muted);font-size:.9rem">' + MF.escape(MF.lang() === "ar" ? t.aboutAr : t.aboutEn) + "</p>" +
+        '<button class="btn btn--primary btn--sm" data-run="' + t.id + '" style="margin-top:auto;align-self:flex-start">' + MF.t("Start", "ابدأ") + "</button></div>";
+    }).join("");
+    document.getElementById("tests").addEventListener("click", function (e) {
+      var b = e.target.closest("[data-run]");
+      if (!b) return;
+      var t = TESTS.find(function (x) { return x.id === b.dataset.run; });
+      document.getElementById("list-section").hidden = true;
+      document.getElementById("run").hidden = false;
+      document.getElementById("run-title").textContent = MF.lang() === "ar" ? t.titleAr : t.title;
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      MF.runTest(t, document.getElementById("run-body"));
+    });
+  });
+  document.getElementById("run-close").onclick = function () {
+    document.getElementById("run").hidden = true;
+    document.getElementById("list-section").hidden = false;
+  };
+});
+</script>
+</body>
+</html>

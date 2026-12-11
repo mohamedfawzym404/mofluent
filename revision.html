@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart revision — MOFLUENT</title>
+<meta name="description" content="Spaced repetition for the words you have met: new words, saved words, mistakes, and what is due today.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2310325A'/%3E%3Ctext x='32' y='44' font-family='system-ui,sans-serif' font-size='34' font-weight='800' fill='%235CBDEA' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main>
+  <div class="container page-head">
+    <div class="breadcrumb"><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a> <span>/</span> <a href="dashboard.html" data-en="Dashboard" data-ar="لوحة التقدم">Dashboard</a> <span>/</span> <span data-en="Revision" data-ar="المراجعة">Revision</span></div>
+    <h1 data-en="Smart revision" data-ar="المراجعة الذكية">Smart revision</h1>
+    <p class="lede" data-en="Words come back on a schedule: after one day, three days, a week, then longer. Each word you meet moves forward, each word you miss comes back tomorrow." data-ar="الكلمات بترجع بجدول: بعد يوم، تلات أيام، أسبوع، وبعدين أطول. كل كلمة تعرفها بتتقدم، وكل كلمة تغلط فيها بترجع بكره.">Words come back on a schedule: after one day, three days, a week, then longer. Each word you meet moves forward, each word you miss comes back tomorrow.</p>
+  </div>
+  <section class="section section--tight">
+    <div class="container">
+      <div class="grid grid-4" id="counts" style="margin-bottom:20px"></div>
+      <div class="split">
+        <div>
+          <div class="card" id="deck-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px">
+              <h2 style="margin:0;font-size:1.2rem" data-en="Today's review" data-ar="مراجعة النهاردة">Today's review</h2>
+              <span class="card-meta" id="deck-pos">0 / 0</span>
+            </div>
+            <div id="deck"></div>
+          </div>
+        </div>
+        <aside class="sticky-side">
+          <div class="card card--tint">
+            <h4 style="margin-bottom:8px" data-en="How it works" data-ar="بيشتغل إزاي">How it works</h4>
+            <ul style="margin:0;padding-inline-start:18px;font-size:.86rem;color:var(--muted);line-height:1.9">
+              <li data-en="Words you answered correctly twice are marked known." data-ar="الكلمة اللي تجاوب عليها صح مرتين بتتسجل متعلمة.">Words you answered correctly twice are marked known.</li>
+              <li data-en="A mistake resets the word to tomorrow." data-ar="الغلط بيرجّع الكلمة لبكره.">A mistake resets the word to tomorrow.</li>
+              <li data-en="Everything is saved on this device." data-ar="كل حاجة بتتحفظ على الجهاز ده.">Everything is saved on this device.</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+<div id="site-footer" class="footer"></div>
+<script src="assets/js/core.js"></script>
+<script>
+MF.ready(function () {
+  MF.mountChrome("revision.html");
+  var WORDS = [], deck = [], idx = 0, revealed = false;
+
+  MF.loadJSON("data/a1/vocabulary.json").then(function (d) {
+    WORDS = d.words;
+    MF.setDict(WORDS);
+    build();
+  });
+
+  function build() {
+    var s = MF.store.read();
+    var today = new Date().toISOString().slice(0, 10);
+    var known = [], learning = [], wrong = [], due = [], fresh = [];
+    WORDS.forEach(function (w) {
+      var r = s.words[w.word];
+      if (!r) { fresh.push(w); return; }
+      if (r.status === "known") known.push(w);
+      if (r.wrong > 0) wrong.push(w);
+      if (r.next && r.next <= today && r.status !== "known") due.push(w);
+      if (r.status === "learning") learning.push(w);
+    });
+    document.getElementById("counts").innerHTML = [
+      [fresh.length, MF.t("new words", "كلمة جديدة")],
+      [known.length, MF.t("known", "متعلمة")],
+      [wrong.length, MF.t("with mistakes", "فيها أخطاء")],
+      [due.length, MF.t("due today", "مستحقة النهاردة")]
+    ].map(function (k) {
+      return '<div class="card" style="padding:16px"><div class="kpi"><b>' + k[0] + "</b><span>" + k[1] + "</span></div></div>";
+    }).join("");
+
+    deck = (due.concat(learning, wrong, fresh)).filter(function (w, i, a) { return a.indexOf(w) === i; }).slice(0, 20);
+    idx = 0; revealed = false;
+    paintCard();
+  }
+
+  function paintCard() {
+    var box = document.getElementById("deck");
+    document.getElementById("deck-pos").textContent = (Math.min(idx + 1, deck.length)) + " / " + deck.length;
+    if (!deck.length) {
+      box.innerHTML = '<div class="empty">' + MF.t("Nothing to review right now. Learn some words first.", "مفيش حاجة تراجعها دلوقتي. اتعلم كلمات الأول.") +
+        '<div style="margin-top:14px"><a class="btn btn--primary btn--sm" href="vocabulary.html">' + MF.t("Go to vocabulary", "روح للمفردات") + "</a></div></div>";
+      return;
+    }
+    if (idx >= deck.length) {
+      box.innerHTML = '<div class="quiz-result show">' + MF.t("Review finished. Come back tomorrow.", "المراجعة خلصت. ارجع بكره.") + "</div>";
+      MF.progress.activity("revision", "daily", "Daily review " + deck.length + " words");
+      MF.progress.xp(deck.length);
+      return;
+    }
+    var w = deck[idx];
+    box.innerHTML =
+      '<div style="text-align:center;padding:18px 0">' +
+        '<div style="font-family:var(--font-display);font-size:clamp(1.8rem,5vw,2.6rem);font-weight:800;color:var(--navy-800)">' + MF.escape(w.word) + "</div>" +
+        '<div style="color:var(--muted);font-size:.85rem;margin-top:4px">' + MF.escape(w.type) + "</div>" +
+        '<button class="btn btn--soft btn--sm" id="say" style="margin-top:10px">' + MF.t("Hear it", "اسمعها") + "</button>" +
+      "</div>" +
+      '<div id="reveal" style="' + (revealed ? "" : "display:none") + '">' +
+        '<div style="background:var(--sky-50);border:1px solid var(--sky-100);border-radius:14px;padding:14px;margin-bottom:14px">' +
+          '<div style="font-family:var(--font-ar);direction:rtl;text-align:start;font-size:1.1rem;color:var(--navy-800)">' + MF.escape(w.ar) + "</div>" +
+          '<div style="font-size:.9rem;color:var(--ink-soft);margin-top:8px">' + MF.escape(w.example) + '<span style="display:block;font-family:var(--font-ar);direction:rtl;text-align:start;color:var(--muted);font-size:.84rem">' + MF.escape(w.exampleAr) + "</span></div>" +
+        "</div>" +
+        '<div style="display:flex;gap:10px;flex-wrap:wrap">' +
+          '<button class="btn btn--ghost" id="again">' + MF.t("Again tomorrow", "تاني بكره") + "</button>" +
+          '<button class="btn btn--primary" id="good">' + MF.t("I know it", "عارفها") + "</button>" +
+        "</div>" +
+      "</div>" +
+      (revealed ? "" : '<button class="btn btn--primary btn--block" id="show">' + MF.t("Show the meaning", "اظهر المعنى") + "</button>");
+
+    document.getElementById("say").onclick = function () { MF.speech.say(w.word, { rate: 0.9 }); };
+    var show = document.getElementById("show");
+    if (show) show.onclick = function () { revealed = true; paintCard(); };
+    var good = document.getElementById("good");
+    if (good) good.onclick = function () { MF.progress.word(w.word, true); idx++; revealed = false; paintCard(); buildCounts(); };
+    var again = document.getElementById("again");
+    if (again) again.onclick = function () { MF.progress.word(w.word, false); idx++; revealed = false; paintCard(); buildCounts(); };
+  }
+
+  function buildCounts() {
+    var s = MF.store.read();
+    var today = new Date().toISOString().slice(0, 10);
+    var due = WORDS.filter(function (w) { var r = s.words[w.word]; return r && r.next && r.next <= today && r.status !== "known"; }).length;
+    var cells = document.querySelectorAll("#counts .kpi b");
+    if (cells[1]) cells[1].textContent = Object.values(s.words).filter(function (x) { return x.status === "known"; }).length;
+    if (cells[3]) cells[3].textContent = due;
+  }
+});
+</script>
+</body>
+</html>

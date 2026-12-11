@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vocabulary — MOFLUENT A1</title>
+<meta name="description" content="A1 vocabulary: 100 words in 10 topics with Arabic meanings, audio, examples and quizzes.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2310325A'/%3E%3Ctext x='32' y='44' font-family='system-ui,sans-serif' font-size='34' font-weight='800' fill='%235CBDEA' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main>
+  <div class="container page-head">
+    <div class="breadcrumb"><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a> <span>/</span> <a href="level.html?level=a1">A1</a> <span>/</span> <span data-en="Vocabulary" data-ar="المفردات">Vocabulary</span></div>
+    <h1 data-en="Vocabulary" data-ar="المفردات">Vocabulary</h1>
+    <p class="lede" data-en="100 A1 words in ten topics. Every word has its Arabic meaning, its type, an example, its translation and real pronunciation." data-ar="١٠٠ كلمة A1 في عشرة مواضيع. كل كلمة معاها معناها بالعربي ونوعها ومثال وترجمته ونطق حقيقي.">100 A1 words in ten topics. Every word has its Arabic meaning, its type, an example, its translation and real pronunciation.</p>
+  </div>
+
+  <section class="section section--tight">
+    <div class="container">
+      <div class="split">
+        <div>
+          <div class="card" style="padding:16px 18px;display:flex;gap:14px;align-items:center;flex-wrap:wrap">
+            <div class="search-wrap" style="flex:1 1 240px">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <input type="search" id="search" data-ph-en="Search a word in English or Arabic…" data-ph-ar="ابحث عن كلمة بالإنجليزي أو العربي…" placeholder="Search a word in English or Arabic…">
+            </div>
+            <div class="chips" id="views">
+              <button class="chip" data-view="all" aria-pressed="true" data-en="All" data-ar="الكل">All</button>
+              <button class="chip" data-view="fav" aria-pressed="false" data-en="★ Favourites" data-ar="★ المفضلة">★ Favourites</button>
+              <button class="chip" data-view="wrong" aria-pressed="false" data-en="Needs review" data-ar="محتاجة مراجعة">Needs review</button>
+            </div>
+          </div>
+
+          <div class="chips" id="topics" style="margin:16px 0"></div>
+
+          <div id="list-meta" class="card-meta" style="margin-bottom:14px"></div>
+          <div class="grid grid-2" id="words" style="gap:12px"></div>
+          <div id="empty" class="empty" hidden></div>
+        </div>
+
+        <aside class="sticky-side">
+          <div class="card card--tint" style="margin-bottom:16px">
+            <h3 style="margin-bottom:10px" data-en="Your words" data-ar="كلماتك">Your words</h3>
+            <div style="display:flex;align-items:center;gap:14px;margin-bottom:14px">
+              <div class="ring" id="ring" style="--p:0"><span id="ring-pct">0%</span></div>
+              <div style="font-size:.84rem;color:var(--muted)">
+                <b style="display:block;color:var(--navy-700)" id="known-count">0</b>
+                <span data-en="words known" data-ar="كلمة متعلمة">words known</span>
+                <div style="margin-top:6px" id="due-count"></div>
+              </div>
+            </div>
+            <button class="btn btn--primary btn--block" id="practice" data-en="Practice this set" data-ar="تمرّن على المجموعة">Practice this set</button>
+            <a class="btn btn--ghost btn--block" href="revision.html" style="margin-top:8px" data-en="Smart revision" data-ar="المراجعة الذكية">Smart revision</a>
+          </div>
+          <div class="card">
+            <h4 style="margin-bottom:8px" data-en="How the audio works" data-ar="الصوت بيشتغل إزاي">How the audio works</h4>
+            <p style="font-size:.85rem;color:var(--muted);margin:0" data-en="Pronunciation is spoken by your device's English voice, so it works offline and never breaks. Press 🔊 on any word." data-ar="النطق بيتقال بصوت إنجليزي من جهازك، فبيشتغل أوفلاين ومش بيبوظ. دوس 🔊 على أي كلمة.">Pronunciation is spoken by your device's English voice, so it works offline and never breaks. Press 🔊 on any word.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight" id="quiz-wrap" hidden style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px">
+        <h2 style="margin:0" data-en="Practice quiz" data-ar="اختبار التمرين">Practice quiz</h2>
+        <button class="btn btn--ghost btn--sm" id="close-quiz" data-en="Close" data-ar="إغلاق">Close</button>
+      </div>
+      <div class="quiz" id="quiz"></div>
+    </div>
+  </section>
+</main>
+<div id="site-footer" class="footer"></div>
+<script src="assets/js/core.js"></script>
+<script>
+MF.ready(function () {
+  MF.mountChrome("vocabulary.html");
+  var DATA = null, state = { topic: "all", view: "all", q: "" };
+
+  function esc(s) { return MF.escape(s); }
+
+  MF.loadJSON("data/a1/vocabulary.json").then(function (data) {
+    DATA = data;
+    MF.setDict(data.words);
+    renderTopics();
+    render();
+  }).catch(function (e) {
+    document.getElementById("words").innerHTML = '<div class="notice">' + MF.t("Could not load the word list.", "مش قادر أحمل قائمة الكلمات.") + " " + esc(e.message) + "</div>";
+  });
+
+  function renderTopics() {
+    var t = document.getElementById("topics");
+    t.innerHTML = '<button class="chip" data-topic="all" aria-pressed="true">' + MF.t("All topics", "كل المواضيع") + "</button>" +
+      DATA.topics.map(function (x) {
+        return '<button class="chip" data-topic="' + x.id + '" aria-pressed="false">' + esc(MF.lang() === "ar" ? x.ar : x.en) + "</button>";
+      }).join("");
+    t.addEventListener("click", function (e) {
+      var b = e.target.closest(".chip"); if (!b) return;
+      state.topic = b.dataset.topic;
+      t.querySelectorAll(".chip").forEach(function (c) { c.setAttribute("aria-pressed", String(c === b)); });
+      render();
+    });
+  }
+  document.getElementById("views").addEventListener("click", function (e) {
+    var b = e.target.closest(".chip"); if (!b) return;
+    state.view = b.dataset.view;
+    document.querySelectorAll("#views .chip").forEach(function (c) { c.setAttribute("aria-pressed", String(c === b)); });
+    render();
+  });
+  document.getElementById("search").addEventListener("input", function (e) {
+    state.q = e.target.value.trim().toLowerCase();
+    render();
+  });
+
+  function filtered() {
+    var s = MF.store.read();
+    return DATA.words.filter(function (w) {
+      if (state.topic !== "all" && w.topic !== state.topic) return false;
+      if (state.view === "fav" && !s.favourites.includes(w.word)) return false;
+      if (state.view === "wrong") {
+        var rec = s.words[w.word];
+        if (!rec || !rec.wrong) return false;
+      }
+      if (state.q) {
+        var hay = (w.word + " " + w.ar + " " + w.example).toLowerCase();
+        if (hay.indexOf(state.q) === -1) return false;
+      }
+      return true;
+    });
+  }
+
+  function render() {
+    var s = MF.store.read();
+    var list = filtered();
+    var wrap = document.getElementById("words");
+    document.getElementById("list-meta").innerHTML =
+      "<span><b>" + list.length + "</b> " + MF.t("words shown", "كلمة معروضة") + "</span>" +
+      (state.topic !== "all" ? '<span class="badge badge--sky">' + esc((DATA.topics.find(function (x) { return x.id === state.topic; }) || {})[MF.lang() === "ar" ? "ar" : "en"] || "") + "</span>" : "");
+    if (!list.length) {
+      wrap.innerHTML = "";
+      var e = document.getElementById("empty");
+      e.hidden = false;
+      e.textContent = MF.t("No words match this filter yet.", "مفيش كلمات مطابقة للفلتر ده.");
+      return;
+    }
+    document.getElementById("empty").hidden = true;
+    wrap.innerHTML = list.map(function (w) {
+      var rec = s.words[w.word] || {};
+      var fav = s.favourites.includes(w.word);
+      var dot = rec.status === "known" ? '<span class="badge" style="font-size:.62rem">' + MF.t("known", "متعلمة") + "</span>" :
+                rec.status === "learning" ? '<span class="badge badge--amber" style="font-size:.62rem">' + MF.t("learning", "بتتعلم") + "</span>" : "";
+      return '<div class="word-card">' +
+        '<div class="top"><span class="w">' + esc(w.word) + '</span>' +
+          '<span class="word-tools">' +
+            '<button class="mini-btn" data-say="' + esc(w.word) + '" aria-label="Pronounce"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M16 9a4 4 0 010 6"/></svg></button>' +
+            '<button class="mini-btn" data-fav="' + esc(w.word) + '" aria-pressed="' + fav + '" aria-label="Favourite"><svg viewBox="0 0 24 24" fill="' + (fav ? "currentColor" : "none") + '" stroke="currentColor" stroke-width="2"><path d="m12 3 2.6 5.6 6.1.8-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 9.4l6.1-.8z"/></svg></button>' +
+          '</span></div>' +
+        '<div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span class="badge badge--sky" style="font-size:.62rem">' + esc(w.type) + "</span>" + dot + "</div>" +
+        '<div class="ar">' + esc(w.ar) + "</div>" +
+        '<div class="ex">' + esc(w.example) + "<span>" + esc(w.exampleAr) + "</span></div>" +
+      "</div>";
+    }).join("");
+
+    var known = Object.values(s.words).filter(function (x) { return x.status === "known"; }).length;
+    var pct = Math.round(known / DATA.words.length * 100);
+    document.getElementById("ring").style.setProperty("--p", pct);
+    document.getElementById("ring-pct").textContent = pct + "%";
+    document.getElementById("known-count").textContent = known + " / " + DATA.words.length;
+    var t = new Date().toISOString().slice(0, 10);
+    var due = Object.keys(s.words).filter(function (k) { return s.words[k].next && s.words[k].next <= t; }).length;
+    document.getElementById("due-count").textContent = due ? due + " " + MF.t("due for review", "مستحقة للمراجعة") : MF.t("nothing due today", "مفيش مراجعة النهاردة");
+  }
+
+  document.getElementById("words").addEventListener("click", function (e) {
+    var say = e.target.closest("[data-say]");
+    if (say) { MF.speech.say(say.dataset.say, { rate: 0.9 }); return; }
+    var fav = e.target.closest("[data-fav]");
+    if (fav) {
+      var on = !MF.progress.isFav(fav.dataset.fav);
+      MF.progress.fav(fav.dataset.fav, on);
+      render();
+    }
+  });
+
+  /* quiz */
+  document.getElementById("practice").addEventListener("click", function () {
+    var pool = filtered();
+    if (pool.length < 4) { MF.toast(MF.t("Pick a topic with at least four words.", "اختار موضوع فيه أربع كلمات على الأقل.")); return; }
+    var shuffled = pool.slice().sort(function () { return Math.random() - 0.5; }).slice(0, 10);
+    var qs = shuffled.map(function (w) {
+      var others = pool.filter(function (x) { return x.word !== w.word; }).sort(function () { return Math.random() - 0.5; }).slice(0, 3);
+      var opts = others.map(function (x) { return x.ar; }).concat([w.ar]).sort(function () { return Math.random() - 0.5; });
+      return { q: w.word + " — " + MF.t("what does it mean?", "معناها إيه؟"), options: opts, answer: opts.indexOf(w.ar), explain: w.example, word: w.word };
+    });
+    var wrap = document.getElementById("quiz-wrap");
+    wrap.hidden = false;
+    wrap.scrollIntoView({ behavior: "smooth", block: "start" });
+    MF.quiz(document.getElementById("quiz"), qs, function (score, total) {
+      qs.forEach(function (q, i) {
+        MF.progress.word(q.word, true); // seen
+      });
+      MF.progress.xp(score * 2);
+      MF.progress.activity("vocabulary", state.topic, "Practice quiz " + score + "/" + total);
+      MF.toast(MF.t("Saved. +", "اتحفظ. +") + (score * 2) + " XP");
+      render();
+    });
+  });
+  document.getElementById("close-quiz").addEventListener("click", function () {
+    document.getElementById("quiz-wrap").hidden = true;
+  });
+
+  document.addEventListener("mf:store", render);
+  document.addEventListener("mf:lang", function () { renderTopics(); render(); });
+});
+</script>
+</body>
+</html>

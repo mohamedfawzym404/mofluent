@@ -1,0 +1,215 @@
+{
+  "level": "a1",
+  "pieces": [
+    {
+      "id": "my-first-morning",
+      "title": "My First Morning in Cairo",
+      "summary": "Sara describes an ordinary day: breakfast, the bus, work and thirty minutes of English.",
+      "minutes": 2,
+      "accent": "en-US",
+      "words": ["wake up", "breakfast", "bus", "office", "tired"],
+      "paragraphs": [
+        "My name is Sara. I live in Cairo with my family. We have a small flat near the river. Every morning I wake up at six o'clock. I take a shower and I have breakfast with my mother. We eat bread and cheese, and we drink tea.",
+        "At seven I walk to the bus station. The bus is often full, so I stand near the door. The street is busy in the morning. Cars, buses and small shops are everywhere. I listen to English on my phone, and I repeat the words quietly.",
+        "I work in an office in the city. My job is not difficult, but I am busy all day. At two o'clock I eat lunch with two friends from the office. We talk about our families and we laugh a lot.",
+        "In the evening I go home. I help my mother in the kitchen, and then I study English for thirty minutes. I am tired, but I am happy. Every day is a small step."
+      ],
+      "questions": [
+        {"q":"Where does Sara live?","options":["In a big house near the sea","In a small flat near the river","In an office in the city","In a village far away"],"answer":1,"explain":"She says: \"We have a small flat near the river.\"","explainAr":"هي بتقول إن عندهم شقة صغيرة قريبة من النهر."},
+        {"q":"What time does she wake up?","options":["At seven o'clock","At six o'clock","At two o'clock","At nine o'clock"],"answer":1,"explain":"\"Every morning I wake up at six o'clock.\"","explainAr":"بتصحى الساعة ستة كل صباح."},
+        {"q":"Why does she stand near the door of the bus?","options":["Because the bus is full","Because she likes the door","Because she is the driver","Because it is cold"],"answer":0,"explain":"\"The bus is often full, so I stand near the door.\"","explainAr":"الأتوبيس بيكون مليان، فبتقف جنب الباب."},
+        {"q":"What does she do on the bus?","options":["She sleeps","She reads a book","She listens to English","She talks to the driver"],"answer":2,"explain":"\"I listen to English on my phone.\"","explainAr":"بتسمع إنجليزي على تليفونها."},
+        {"q":"When does she study English?","options":["In the morning","At lunch","In the evening","At work"],"answer":2,"explain":"\"In the evening ... I study English for thirty minutes.\"","explainAr":"بالمسا بتذاكر إنجليزي تلاتين دقيقة."}
+      ]
+    },
+    {
+      "id": "small-shop",
+      "title": "A Small Shop on Our Street",
+      "summary": "An old shop, a kind shopkeeper and the things a street really needs.",
+      "minutes": 2,
+      "accent": "en-GB",
+      "words": ["bread", "cheese", "money", "customer", "neighbour"],
+      "paragraphs": [
+        "There is a small shop at the end of our street. The shop is very old. It has a blue door and one small window. Inside, there is bread, milk, cheese, water and many boxes of tea.",
+        "The shopkeeper is called Mr Adel. He is sixty years old, and he knows everybody on the street. He remembers the children when they are babies, and he asks about them when they are students.",
+        "In the morning, many people come to the shop. They buy bread for breakfast and milk for the children. Mr Adel is always busy, but he is never angry. He talks to every customer and he laughs with them.",
+        "Sometimes I do not have money for everything. Mr Adel says, \"Take it today, and pay me tomorrow.\" My mother says he is a good neighbour, and I think she is right. The shop is small, but it is important for our street."
+      ],
+      "questions": [
+        {"q":"Where is the shop?","options":["Next to the school","At the end of the street","In the city centre","Near the station"],"answer":1,"explain":"\"There is a small shop at the end of our street.\"","explainAr":"في آخر الشارع."},
+        {"q":"How old is Mr Adel?","options":["Forty","Fifty","Sixty","Seventy"],"answer":2,"explain":"\"He is sixty years old.\"","explainAr":"عمره ستين سنة."},
+        {"q":"What do people buy in the morning?","options":["Bread and milk","Books and pens","Clothes","Tickets"],"answer":0,"explain":"\"They buy bread for breakfast and milk for the children.\"","explainAr":"بيشتروا عيش للفطار ولبن للأطفال."},
+        {"q":"What does Mr Adel do when someone has no money?","options":["He says no","He closes the shop","He lets them pay tomorrow","He calls the police"],"answer":2,"explain":"\"Take it today, and pay me tomorrow.\"","explainAr":"بيقولهم خدوا النهاردة وادفعوا بكره."},
+        {"q":"Why is the shop important?","options":["It is very big","It is new","It helps the people on the street","It sells expensive things"],"answer":2,"explain":"\"The shop is small, but it is important for our street.\"","explainAr":"المحل صغير بس مهم لأهل الشارع."}
+      ]
+    },
+    {
+      "id": "the-late-bus",
+      "title": "The Bus That Was Late",
+      "summary": "A simple past story about a late bus, a kind driver and a first day at a new job.",
+      "minutes": 2,
+      "accent": "en-US",
+      "words": ["bus", "station", "job", "meeting", "help"],
+      "paragraphs": [
+        "Yesterday was my first day at a new job. I woke up early and I put on my best shirt. I left home at seven o'clock because I wanted to arrive before nine.",
+        "I waited at the bus station for a long time. Ten minutes passed. Twenty minutes passed. The bus did not come. I looked at my phone and I felt worried. My first meeting started at nine, and I was still at the station.",
+        "At eight fifteen the bus arrived. The driver looked at my face and said, \"You look worried.\" I told him about my new job. He drove fast, and he stopped near my office, not at the usual stop. \"Go,\" he said. \"You can do it.\"",
+        "I walked into the office at eight fifty. The manager smiled and said, \"Good morning. You are early.\" I laughed quietly. It was a very long morning, but it was a good day."
+      ],
+      "questions": [
+        {"q":"Why did the writer leave home early?","options":["To meet a friend","To arrive before nine","To buy a shirt","To take a holiday"],"answer":1,"explain":"\"I left home at seven o'clock because I wanted to arrive before nine.\"","explainAr":"خرج بدري عشان يوصل قبل تسعة."},
+        {"q":"How did the writer feel at the station?","options":["Worried","Angry","Happy","Tired"],"answer":0,"explain":"\"I looked at my phone and I felt worried.\"","explainAr":"كان قلقان وهو مستني."},
+        {"q":"When did the bus arrive?","options":["At seven","At eight fifteen","At nine","At eight fifty"],"answer":1,"explain":"\"At eight fifteen the bus arrived.\"","explainAr":"الأتوبيس وصل الساعة تمنية وربع."},
+        {"q":"What did the driver do to help?","options":["He called the office","He drove fast and stopped near the office","He gave him money","He drove him home"],"answer":1,"explain":"\"He drove fast, and he stopped near my office.\"","explainAr":"ساق بسرعة ووقف جنب المكتب."},
+        {"q":"What did the manager say?","options":["You are late","You are early","Go home","Wait outside"],"answer":1,"explain":"\"Good morning. You are early.\"","explainAr":"المدير قاله صباح الخير إنت بدري."}
+      ]
+    },
+    {
+      "id": "dinner-with-family",
+      "title": "Dinner With My Family",
+      "summary": "What happens around one table on a Friday evening, and why it matters.",
+      "minutes": 2,
+      "accent": "en-US",
+      "words": ["family", "chicken", "mother", "sister", "laugh"],
+      "paragraphs": [
+        "In my family, Friday dinner is important. We are six people: my father, my mother, my two sisters, my brother and me. My brother is married, and he comes with his wife and their small son.",
+        "My mother starts cooking in the afternoon. She makes chicken and rice, and a big plate of vegetables. My father buys fruit and cold water. My sisters put the plates on the table and I help them.",
+        "We eat at seven o'clock. My father asks about our week, and everybody talks at the same time. My nephew is three years old, and he wants to eat with his hands. We laugh a lot when he does that.",
+        "After dinner, my mother makes tea and we sit together for one more hour. Nobody looks at a phone. This is my favourite part of the week, because we are all in one place."
+      ],
+      "questions": [
+        {"q":"How many people are in the family?","options":["Four","Five","Six","Seven"],"answer":2,"explain":"\"We are six people.\"","explainAr":"إحنا ستة أفراد."},
+        {"q":"What does the mother cook?","options":["Fish and bread","Chicken and rice","Soup and cheese","Pizza"],"answer":1,"explain":"\"She makes chicken and rice.\"","explainAr":"بتعمل فراخ ورز."},
+        {"q":"What time do they eat?","options":["At six","At seven","At eight","At nine"],"answer":1,"explain":"\"We eat at seven o'clock.\"","explainAr":"بياكلوا الساعة سبعة."},
+        {"q":"Who is three years old?","options":["The brother","The nephew","The sister","The father"],"answer":1,"explain":"\"My nephew is three years old.\"","explainAr":"ابن أخوه عنده تلات سنين."},
+        {"q":"Why is this the writer's favourite part of the week?","options":["Because of the food","Because the family is all together","Because he can sleep","Because they watch TV"],"answer":1,"explain":"\"... because we are all in one place.\"","explainAr":"عشان كلهم مع بعض في مكان واحد."}
+      ]
+    },
+    {
+      "id": "learning-to-swim",
+      "title": "Learning to Swim",
+      "summary": "A short story about fear, water and one brave step at a time.",
+      "minutes": 2,
+      "accent": "en-GB",
+      "words": ["afraid", "sea", "learn", "help", "happy"],
+      "paragraphs": [
+        "When I was a child, I was afraid of water. My friends swam in the sea every summer, but I sat on the beach and watched them. I wanted to swim too, but I was afraid.",
+        "One summer, my uncle said, \"I can help you.\" He took me to the small pool near our house. The water was not deep. First, I put my face in the water for two seconds. Then three seconds. Then five.",
+        "Every day we practised for twenty minutes. My uncle said, \"Do not look at the deep water. Look at your hands.\" After two weeks, I could swim five metres. After one month, I could swim across the pool.",
+        "Today I swim in the sea every summer. I am not afraid now. When I see a child at the beach who is afraid of the water, I remember my uncle, and I say the same words to them: \"I can help you.\""
+      ],
+      "questions": [
+        {"q":"What was the writer afraid of as a child?","options":["Dogs","Water","The dark","School"],"answer":1,"explain":"\"When I was a child, I was afraid of water.\"","explainAr":"كان خايف من المياه."},
+        {"q":"Who helped the writer?","options":["A teacher","His uncle","His friend","His mother"],"answer":1,"explain":"\"One summer, my uncle said, 'I can help you.'\"","explainAr":"عمه هو اللي ساعده."},
+        {"q":"How long did they practise every day?","options":["Ten minutes","Twenty minutes","One hour","Two hours"],"answer":1,"explain":"\"Every day we practised for twenty minutes.\"","explainAr":"كانوا بيتمرنوا عشرين دقيقة كل يوم."},
+        {"q":"What could the writer do after one month?","options":["Swim across the pool","Run fast","Dive deep","Teach other children"],"answer":0,"explain":"\"After one month, I could swim across the pool.\"","explainAr":"بعد شهر قدر يعوم عرض الحوض."},
+        {"q":"What does the writer say to afraid children now?","options":["Water is dangerous","Go home","I can help you","Swim fast"],"answer":2,"explain":"\"... I say the same words to them: 'I can help you.'\"","explainAr":"بيقولهم نفس الكلمة: أنا أقدر أساعدك."}
+      ]
+    },
+    {
+      "id": "letter-from-friend",
+      "title": "A Letter From My Friend",
+      "summary": "An email from a friend in another city, with news, questions and an invitation.",
+      "minutes": 2,
+      "accent": "en-US",
+      "words": ["email", "visit", "station", "work", "meet"],
+      "paragraphs": [
+        "Dear Omar, How are you? I hope you and your family are well. I am writing this email from my new flat in Alexandria. It is small, but it is near the sea, and I can hear the water at night.",
+        "I started my new job two weeks ago. I work in a hotel near the station. I speak English with the visitors every day, and this is good for my English. Sometimes I do not understand everything, but I ask them to repeat, and they are kind.",
+        "In the evening I walk near the sea. The street is full of small restaurants and people. I drink tea and I watch the boats. It is very different from our town, but I like it.",
+        "Please visit me next month. You can sleep in my flat, and we can eat fish together. Write to me and tell me the date. Say hello to your mother and your sister. Your friend, Khaled."
+      ],
+      "questions": [
+        {"q":"Where does Khaled live now?","options":["In Omar's town","In Alexandria","In Cairo","In another country"],"answer":1,"explain":"\"I am writing this email from my new flat in Alexandria.\"","explainAr":"بيكتب من شقته الجديدة في إسكندرية."},
+        {"q":"Where does he work?","options":["In a school","In a hotel","In a hospital","In a bank"],"answer":1,"explain":"\"I work in a hotel near the station.\"","explainAr":"بيشتغل في فندق جنب المحطة."},
+        {"q":"What does he do when he does not understand a visitor?","options":["He says nothing","He asks them to repeat","He calls his manager","He goes home"],"answer":1,"explain":"\"... I ask them to repeat.\"","explainAr":"بيطلب منهم يعيدوا الكلام."},
+        {"q":"What does he do in the evening?","options":["He walks near the sea","He studies maths","He works in the hotel","He sleeps early"],"answer":0,"explain":"\"In the evening I walk near the sea.\"","explainAr":"بالليل بيمشي جنب البحر."},
+        {"q":"What does Khaled invite Omar to do?","options":["To find a job","To visit him next month","To sell his flat","To write a book"],"answer":1,"explain":"\"Please visit me next month.\"","explainAr":"بيقول له تعالى زورني الشهر الجاي."}
+      ]
+    },
+    {
+      "id": "cat-under-table",
+      "title": "The Cat Under the Table",
+      "summary": "A very small story with a warm ending, for your first reading in English.",
+      "minutes": 1,
+      "accent": "en-GB",
+      "words": ["home", "hungry", "milk", "family", "cold"],
+      "paragraphs": [
+        "There is a cat under our table. She is grey and very thin. She came to our garden two weeks ago, and she did not leave.",
+        "My mother said, \"Do not give her food. She will stay.\" But my sister gives her milk every morning when my mother is in the kitchen. The cat drinks it in ten seconds.",
+        "Yesterday it rained all day. The cat sat near the door and looked at us. She was wet and cold. My father opened the door and said, \"Come in.\" Now she sleeps near the window.",
+        "We do not have a name for her yet. My sister wants to call her Luna. I want to call her Noor. We will decide this week. My mother says she is not our cat, but she gives her chicken every evening."
+      ],
+      "questions": [
+        {"q":"What colour is the cat?","options":["Black","White","Grey","Brown"],"answer":2,"explain":"\"She is grey and very thin.\"","explainAr":"لونها رمادي وهي رفيعة جدًا."},
+        {"q":"What does the sister give the cat?","options":["Bread","Milk","Water","Fish"],"answer":1,"explain":"\"... my sister gives her milk every morning.\"","explainAr":"أخته بتديها لبن كل صبح."},
+        {"q":"Why did the father open the door?","options":["Because it was hot","Because the cat was wet and cold","Because he wanted to go out","Because the cat was hungry"],"answer":1,"explain":"\"She was wet and cold. My father opened the door.\"","explainAr":"كانت مبلولة وبردانة، فأبوه فتح الباب."},
+        {"q":"Where does the cat sleep now?","options":["Under the table","In the garden","Near the window","In the kitchen"],"answer":2,"explain":"\"Now she sleeps near the window.\"","explainAr":"دلوقتي بتنم جنب الشباك."},
+        {"q":"What does the mother give the cat every evening?","options":["Milk","Chicken","Rice","Nothing"],"answer":1,"explain":"\"... she gives her chicken every evening.\"","explainAr":"بتديها فراخ كل مسا."}
+      ]
+    },
+    {
+      "id": "weekend-in-village",
+      "title": "A Weekend in the Village",
+      "summary": "Two days away from the city: slow mornings, a big tree and a long walk.",
+      "minutes": 2,
+      "accent": "en-US",
+      "words": ["tree", "walk", "quiet", "visit", "wind"],
+      "paragraphs": [
+        "Last weekend I visited my grandmother in the village. The village is two hours from the city by car. There are no big buildings there, only small houses, fields and one long street.",
+        "My grandmother's house is old but very clean. There is a big tree in front of the door, and we sat under it for hours. She made bread in the morning, and the smell was wonderful.",
+        "On Saturday we walked to the fields. We saw cows, birds and a lot of flowers. My grandmother knows the name of every plant. She told me stories about her childhood, and I listened for a long time.",
+        "The village is quiet at night. I could hear the wind and nothing else. On Sunday evening I came back to the city. The bus was full and the street was noisy, but I was happy. I want to visit her again next month."
+      ],
+      "questions": [
+        {"q":"How far is the village from the city?","options":["Twenty minutes","One hour","Two hours by car","A whole day"],"answer":2,"explain":"\"The village is two hours from the city by car.\"","explainAr":"القرية بعيدة ساعتين بالعربية."},
+        {"q":"What is in front of the grandmother's door?","options":["A big tree","A small shop","A bus station","A school"],"answer":0,"explain":"\"There is a big tree in front of the door.\"","explainAr":"فيه شجرة كبيرة قدام الباب."},
+        {"q":"What did they see in the fields?","options":["Cars and buses","Cows, birds and flowers","Hotels","The sea"],"answer":1,"explain":"\"We saw cows, birds and a lot of flowers.\"","explainAr":"شافوا بقر وعصافير وزهور كتير."},
+        {"q":"What did the grandmother tell the writer?","options":["Stories about her childhood","A recipe","The news","A lesson"],"answer":0,"explain":"\"She told me stories about her childhood.\"","explainAr":"حكتله حكايات عن طفولتها."},
+        {"q":"How did the writer feel on Sunday evening?","options":["Sad","Angry","Happy","Afraid"],"answer":2,"explain":"\"... but I was happy.\"","explainAr":"كان مبسوط."}
+      ]
+    },
+    {
+      "id": "my-new-phone",
+      "title": "My New Phone",
+      "summary": "A new phone, a lost password and a lesson about what we really need.",
+      "minutes": 2,
+      "accent": "en-US",
+      "words": ["phone", "screen", "password", "charge", "app"],
+      "paragraphs": [
+        "Last month I bought a new phone. My old phone was five years old, and its screen was broken. The new phone has a big screen and a good camera. I was very happy with it.",
+        "On the first day I put my photos on it and I downloaded three apps: a map, a dictionary and a learning app. I wanted to study English for ten minutes every day.",
+        "Then I had a problem. I could not open my email, because I forgot my password. I tried five times and the phone said, \"Wait one hour.\" I was angry with myself.",
+        "Now I write my passwords in a small book at home. My brother says this is not safe, so I keep the book in a drawer, not in my bag. The phone is very good, but the best app on it is the one that teaches me ten new words a day."
+      ],
+      "questions": [
+        {"q":"Why did the writer buy a new phone?","options":["The old phone was broken","He lost the old phone","He wanted a gift","The old phone was too small"],"answer":0,"explain":"\"My old phone was five years old, and its screen was broken.\"","explainAr":"التليفون القديم كان عنده خمس سنين وشاشته مكسورة."},
+        {"q":"How many apps did he download on the first day?","options":["One","Two","Three","Five"],"answer":2,"explain":"\"... I downloaded three apps.\"","explainAr":"نزّل تلات تطبيقات."},
+        {"q":"What was the problem?","options":["The camera did not work","He forgot his password","The screen broke","He lost the phone"],"answer":1,"explain":"\"I could not open my email, because I forgot my password.\"","explainAr":"نسي كلمة السر."},
+        {"q":"Where does he keep his password book?","options":["In his bag","In a drawer at home","In the office","On the phone"],"answer":1,"explain":"\"... I keep the book in a drawer.\"","explainAr":"بيحفظ الكتاب في درج."},
+        {"q":"Which app does he say is the best?","options":["The map","The dictionary","The learning app","The camera"],"answer":2,"explain":"\"... the best app on it is the one that teaches me ten new words a day.\"","explainAr":"أحسن تطبيق هو اللي بيعلمه عشر كلمات كل يوم."}
+      ]
+    },
+    {
+      "id": "the-rainy-day",
+      "title": "The Rainy Day",
+      "summary": "Rain, a cancelled plan and a better afternoon than expected.",
+      "minutes": 2,
+      "accent": "en-GB",
+      "words": ["rain", "wind", "tea", "friend", "bread"],
+      "paragraphs": [
+        "On Friday I planned to go to the park with my friend Hana. We wanted to walk near the river and take photos. I woke up at nine and looked out of the window. The sky was grey and the wind was strong.",
+        "At ten the rain started. It was heavy, and the street was soon full of water. I sent Hana a message: \"The park is a bad idea today.\" She answered, \"Come to my flat. I have tea and a new book.\"",
+        "I took my umbrella and I walked to her flat. It was only ten minutes, but I was very wet when I arrived. Hana laughed and gave me a towel and a hot cup of tea.",
+        "We sat near the window all afternoon. We read, we talked, and we watched the rain. In the evening the sky was clear, and we went out for bread and cheese. It was not the day we planned, but it was a good day."
+      ],
+      "questions": [
+        {"q":"What did they plan to do on Friday?","options":["Go to the cinema","Walk in the park","Study English","Visit a museum"],"answer":1,"explain":"\"... I planned to go to the park with my friend Hana.\"","explainAr":"كانوا ناويين يمشوا في الحديقة."},
+        {"q":"What was the weather like in the morning?","options":["Sunny and hot","Grey sky and strong wind","Snowy","Warm and quiet"],"answer":1,"explain":"\"The sky was grey and the wind was strong.\"","explainAr":"السما كانت رمادية والريح قوية."},
+        {"q":"What did Hana say in her message?","options":["Come to my flat","Do not come","Wait for the bus","I am busy"],"answer":0,"explain":"\"Come to my flat. I have tea and a new book.\"","explainAr":"قالت له تعالى شقتي."},
+        {"q":"What did Hana give the writer?","options":["An umbrella","A towel and tea","A book and bread","A coat"],"answer":1,"explain":"\"... gave me a towel and a hot cup of tea.\"","explainAr":"أدته فوطة وكوباية شاي سخن."},
+        {"q":"What did they do in the evening?","options":["They went home","They went out for bread and cheese","They slept","They watched a film"],"answer":1,"explain":"\"... we went out for bread and cheese.\"","explainAr":"خرجوا يجيبوا عيش وجبنة."}
+      ]
+    }
+  ]
+}

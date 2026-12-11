@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My dashboard — MOFLUENT</title>
+<meta name="description" content="Your MOFLUENT dashboard: level, progress, words learned, stories read, study time, test scores, daily tasks and badges.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2310325A'/%3E%3Ctext x='32' y='44' font-family='system-ui,sans-serif' font-size='34' font-weight='800' fill='%235CBDEA' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main>
+  <div class="container page-head">
+    <div class="breadcrumb"><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a> <span>/</span> <span data-en="Dashboard" data-ar="لوحة التقدم">Dashboard</span></div>
+    <h1 id="greeting" data-en="My progress" data-ar="تقدمي">My progress</h1>
+    <p class="lede" data-en="Everything you do on MOFLUENT is saved on this device and shown here. No account, no upload, nothing leaves your phone." data-ar="كل حاجة بتعملها على MOFLUENT بتتحفظ على الجهاز ده وبتظهر هنا. مفيش حساب، مفيش رفع، ومفيش حاجة بتخرج من تليفونك.">Everything you do on MOFLUENT is saved on this device and shown here. No account, no upload, nothing leaves your phone.</p>
+  </div>
+
+  <section class="section section--tight">
+    <div class="container">
+      <div class="grid grid-4" id="kpis" style="margin-bottom:20px"></div>
+
+      <div class="split">
+        <div>
+          <div class="card" style="margin-bottom:18px">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px">
+              <h2 style="margin:0;font-size:1.2rem" data-en="A1 completion" data-ar="إنجاز A1">A1 completion</h2>
+              <span class="badge badge--sky" id="pct-badge">0%</span>
+            </div>
+            <div class="progress-track" style="background:var(--sky-100);height:10px"><div class="progress-fill" id="bar" style="background:linear-gradient(90deg,var(--sky-400),var(--sky-600))"></div></div>
+            <div class="grid grid-4" id="parts" style="margin-top:16px;gap:12px"></div>
+          </div>
+
+          <div class="card" style="margin-bottom:18px">
+            <h2 style="font-size:1.2rem;margin-bottom:12px" data-en="Today" data-ar="النهاردة">Today</h2>
+            <div id="tasks"></div>
+          </div>
+
+          <div class="card">
+            <h2 style="font-size:1.2rem;margin-bottom:12px" data-en="Recent activity" data-ar="آخر نشاط">Recent activity</h2>
+            <div id="activity"></div>
+          </div>
+        </div>
+
+        <aside class="sticky-side">
+          <div class="card card--tint" style="margin-bottom:16px">
+            <h3 style="margin-bottom:10px" data-en="Badges" data-ar="الشارات">Badges</h3>
+            <div class="grid grid-2" id="badges" style="gap:10px"></div>
+          </div>
+          <div class="card">
+            <h3 style="margin-bottom:10px" data-en="Quick actions" data-ar="إجراءات سريعة">Quick actions</h3>
+            <a class="btn btn--primary btn--block" href="revision.html" style="margin-bottom:8px" data-en="Review today's words" data-ar="راجع كلمات النهاردة">Review today's words</a>
+            <a class="btn btn--ghost btn--block" href="reading.html" style="margin-bottom:8px" data-en="Read a piece" data-ar="اقرأ قطعة">Read a piece</a>
+            <a class="btn btn--ghost btn--block" href="tests.html" style="margin-bottom:8px" data-en="Take the A1 test" data-ar="اعمل اختبار A1">Take the A1 test</a>
+            <button class="btn btn--soft btn--block" id="reset" data-en="Reset my progress" data-ar="امسح تقدمي">Reset my progress</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+<div id="site-footer" class="footer"></div>
+<script src="assets/js/core.js"></script>
+<script>
+MF.ready(function () {
+  MF.mountChrome("dashboard.html");
+  var TOTAL = { words: 100, reading: 10, listening: 5, grammar: 10, tests: 1 };
+
+  function paint() {
+    var s = MF.store.read();
+    var known = Object.values(s.words).filter(function (w) { return w.status === "known"; }).length;
+    var today = new Date().toISOString().slice(0, 10);
+    var todayAct = (s.activity || []).filter(function (a) { return (a.at || "").slice(0, 10) === today; });
+    var testScores = Object.keys(s.tests).map(function (k) { return s.tests[k]; });
+    var avg = testScores.length ? Math.round(testScores.reduce(function (a, x) { return a + x.score / x.total; }, 0) / testScores.length * 100) : 0;
+
+    document.getElementById("kpis").innerHTML = [
+      [s.xp || 0, MF.t("XP earned", "نقاط الخبرة")],
+      [s.streak.count || 0, MF.t("Day streak", "أيام متتالية")],
+      [known, MF.t("Words known", "كلمات متعلمة")],
+      [Math.round(s.minutes || 0) + "'", MF.t("Study time", "وقت المذاكرة")]
+    ].map(function (k) {
+      return '<div class="card" style="padding:16px"><div class="kpi"><b>' + k[0] + "</b><span>" + k[1] + "</span></div></div>";
+    }).join("");
+
+    var parts = [
+      { label: MF.t("Words", "كلمات"), v: known, t: TOTAL.words, href: "vocabulary.html" },
+      { label: MF.t("Reading", "قراءة"), v: Object.keys(s.reading).length, t: TOTAL.reading, href: "reading.html" },
+      { label: MF.t("Listening", "استماع"), v: Object.keys(s.listening).length, t: TOTAL.listening, href: "listening.html" },
+      { label: MF.t("Grammar", "قواعد"), v: Object.keys(s.grammar).length, t: TOTAL.grammar, href: "grammar.html" }
+    ];
+    var sum = parts.reduce(function (a, p) { return a + Math.min(1, p.v / p.t); }, 0);
+    var testsDone = Math.min(1, Object.keys(s.tests).length / TOTAL.tests);
+    var pct = Math.round((sum + testsDone) / (parts.length + 1) * 100);
+    document.getElementById("bar").style.width = pct + "%";
+    document.getElementById("pct-badge").textContent = pct + "%";
+    document.getElementById("parts").innerHTML = parts.map(function (p) {
+      var w = Math.round(Math.min(1, p.v / p.t) * 100);
+      return '<a href="' + p.href + '" style="text-decoration:none"><div style="font-size:.78rem;color:var(--muted);display:flex;justify-content:space-between;margin-bottom:4px"><span>' + p.label + "</span><span>" + p.v + "/" + p.t + "</span></div>" +
+        '<div class="progress-track" style="background:var(--sky-100);height:6px"><div class="progress-fill" style="width:' + w + '%;background:var(--sky-500)"></div></div></a>';
+    }).join("");
+
+    var tasks = [
+      { id: "words", label: MF.t("Learn 10 words", "اتعلم ١٠ كلمات"), done: todayAct.some(function (a) { return a.type === "vocabulary"; }), href: "vocabulary.html" },
+      { id: "read", label: MF.t("Read one piece", "اقرأ قطعة"), done: todayAct.some(function (a) { return a.type === "reading"; }), href: "reading.html" },
+      { id: "listen", label: MF.t("Listen to one conversation", "اسمع محادثة"), done: todayAct.some(function (a) { return a.type === "listening"; }), href: "listening.html" },
+      { id: "review", label: MF.t("Review what you missed", "راجع اللي فاتك"), done: todayAct.some(function (a) { return a.type === "revision"; }), href: "revision.html" }
+    ];
+    document.getElementById("tasks").innerHTML = tasks.map(function (t) {
+      return '<a href="' + t.href + '" style="display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px dashed var(--line);text-decoration:none;color:inherit">' +
+        '<span style="width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:.72rem;font-weight:800;background:' + (t.done ? "var(--mint-100);color:#0E8A6C" : "var(--sky-50);color:var(--muted)") + '">' + (t.done ? "✓" : "○") + "</span>" +
+        '<span style="flex:1;font-size:.92rem;' + (t.done ? "color:var(--muted);text-decoration:line-through" : "") + '">' + t.label + "</span>" +
+        '<span style="color:var(--sky-600);font-size:.8rem">' + (t.done ? MF.t("done", "خلصت") : MF.t("open →", "افتح ←")) + "</span></a>";
+    }).join("");
+
+    var BADGES = [
+      ["first-step", "🚀", MF.t("First step", "أول خطوة"), MF.t("Earn 20 XP", "اجمع ٢٠ نقطة")],
+      ["word-collector", "📚", MF.t("Word collector", "جامع كلمات"), MF.t("25 words known", "٢٥ كلمة متعلمة")],
+      ["word-master", "🎯", MF.t("Word master", "سيد الكلمات"), MF.t("75 words known", "٧٥ كلمة متعلمة")],
+      ["reader", "📖", MF.t("Reader", "قاريء"), MF.t("3 pieces read", "٣ قطع مقروءة")],
+      ["bookworm", "🐛", MF.t("Bookworm", "دودة كتب"), MF.t("8 pieces read", "٨ قطع مقروءة")],
+      ["streak-3", "🔥", MF.t("Three days", "تلات أيام"), MF.t("3-day streak", "٣ أيام متتالية")],
+      ["streak-7", "🏅", MF.t("One week", "أسبوع"), MF.t("7-day streak", "٧ أيام متتالية")],
+      ["grammar-fan", "🧩", MF.t("Grammar fan", "بتحب القواعد"), MF.t("5 lessons done", "٥ دروس")],
+      ["tester", "✅", MF.t("Tester", "مختبر"), MF.t("Finish one test", "خلّص اختبار")]
+    ];
+    var got = s.badges || [];
+    document.getElementById("badges").innerHTML = BADGES.map(function (b) {
+      var on = got.indexOf(b[0]) !== -1;
+      return '<div style="text-align:center;padding:10px 6px;border-radius:12px;border:1px solid ' + (on ? "var(--sky-200)" : "var(--line)") + ";background:" + (on ? "#fff" : "rgba(255,255,255,.4)") + ';opacity:' + (on ? 1 : .55) + '">' +
+        '<div style="font-size:1.4rem">' + b[1] + "</div>" +
+        '<div style="font-size:.72rem;font-weight:800;color:var(--navy-800);margin-top:2px">' + b[2] + "</div>" +
+        '<div style="font-size:.64rem;color:var(--muted)">' + b[3] + "</div></div>";
+    }).join("");
+
+    var act = (s.activity || []).slice(0, 12);
+    document.getElementById("activity").innerHTML = act.length
+      ? act.map(function (a) {
+          var d = new Date(a.at);
+          return '<div style="display:flex;gap:10px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:.88rem">' +
+            '<span class="badge badge--sky" style="font-size:.62rem">' + MF.escape(a.type) + "</span>" +
+            '<span style="flex:1;color:var(--ink-soft)">' + MF.escape(a.label || a.id) + "</span>" +
+            '<span style="color:var(--muted);font-size:.78rem">' + d.toLocaleDateString() + " " + d.toLocaleTimeString().slice(0, 5) + "</span></div>";
+        }).join("")
+      : '<div class="empty">' + MF.t("Nothing yet. Start with a word or a story.", "لسه مفيش حاجة. ابدأ بكلمة أو قصة.") + "</div>";
+
+    document.getElementById("greeting").textContent = s.name
+      ? MF.t("Welcome back, ", "أهلًا بيك تاني، ") + s.name
+      : MF.t("My progress", "تقدمي");
+  }
+
+  paint();
+  document.addEventListener("mf:store", paint);
+  document.getElementById("reset").onclick = function () {
+    if (confirm(MF.t("This clears your progress on this device. Continue?", "ده هيمسح تقدمك على الجهاز ده. تكمل؟"))) {
+      MF.store.reset(); paint();
+      MF.toast(MF.t("Progress cleared.", "التقدم اتمسح."));
+    }
+  };
+});
+</script>
+</body>
+</html>

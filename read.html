@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Read — MOFLUENT A1</title>
+<meta name="description" content="Read an A1 story with audio that follows every sentence, tap any word for its meaning, then answer five questions.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2310325A'/%3E%3Ctext x='32' y='44' font-family='system-ui,sans-serif' font-size='34' font-weight='800' fill='%235CBDEA' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main>
+  <div class="container page-head">
+    <div class="breadcrumb"><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a> <span>/</span> <a href="reading.html" data-en="Reading" data-ar="القراءة">Reading</a> <span>/</span> <span id="bc"></span></div>
+    <h1 id="title">…</h1>
+    <div class="card-meta" id="meta" style="margin-bottom:6px"></div>
+  </div>
+
+  <section class="section section--tight">
+    <div class="container">
+      <div class="split">
+        <div>
+          <div class="player" id="player">
+            <div class="player-head">
+              <button class="play-btn" id="play" aria-label="Play">
+                <svg id="play-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              </button>
+              <div style="flex:1 1 140px">
+                <p class="player-title" id="now-playing">—</p>
+                <p class="player-sub" id="pos">0 / 0</p>
+              </div>
+              <div class="mode-switch" role="group" aria-label="Mode">
+                <button data-mode="slow" aria-pressed="false" data-en="Slow" data-ar="بطيء">Slow</button>
+                <button data-mode="normal" aria-pressed="true" data-en="Normal" data-ar="عادي">Normal</button>
+                <button data-mode="challenge" aria-pressed="false" data-en="Challenge" data-ar="تحدي">Challenge</button>
+              </div>
+              <button class="icon-btn" id="restart" aria-label="Restart">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12a9 9 0 1015-6.7M3 4v5h5"/></svg>
+              </button>
+            </div>
+            <div class="progress-track" id="track"><div class="progress-fill" id="fill"></div></div>
+            <div class="player-row">
+              <span id="hint" data-en="Press play: the sentence being read lights up." data-ar="دوس تشغيل: الجملة اللي بتتقرأ بتنوّر.">Press play: the sentence being read lights up.</span>
+              <span style="display:flex;gap:8px;align-items:center">
+                <select class="speed-select" id="speed" aria-label="Speed">
+                  <option value="0.7">0.7×</option>
+                  <option value="0.85">0.85×</option>
+                  <option value="1" selected>1×</option>
+                  <option value="1.15">1.15×</option>
+                </select>
+                <button class="icon-btn" id="prev" aria-label="Previous sentence" style="width:32px;height:32px">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg>
+                </button>
+                <button class="icon-btn" id="next" aria-label="Next sentence" style="width:32px;height:32px">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg>
+                </button>
+              </span>
+            </div>
+          </div>
+
+          <div class="notice notice--info" id="challenge-note" hidden style="margin-bottom:16px">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg>
+            <div><b data-en="Challenge mode." data-ar="وضع التحدي.">Challenge mode.</b>
+              <span data-en="The text is hidden. Listen first, answer the questions, then show the text to check yourself." data-ar="النص مخفي. اسمع الأول، جاوب الأسئلة، وبعدين اظهر النص وتأكد من نفسك.">The text is hidden. Listen first, answer the questions, then show the text to check yourself.</span>
+              <button class="btn btn--sm btn--ghost" id="show-text" style="margin-top:8px" data-en="Show the text" data-ar="اظهر النص">Show the text</button>
+            </div>
+          </div>
+
+          <article class="reader" id="text"></article>
+
+          <div style="display:flex;gap:10px;margin-top:18px;flex-wrap:wrap">
+            <button class="btn btn--soft btn--sm" id="read-aloud-para" data-en="Play this paragraph" data-ar="شغّل الفقرة دي">Play this paragraph</button>
+            <a class="btn btn--ghost btn--sm" href="reading.html" data-en="Back to library" data-ar="رجوع للمكتبة">Back to library</a>
+          </div>
+
+          <div class="divider"></div>
+
+          <h2 data-en="Did you understand it?" data-ar="فهمت القطعة؟">Did you understand it?</h2>
+          <p style="color:var(--muted)" data-en="Five questions. Your score is saved to your progress." data-ar="خمس أسئلة. نتيجتك بتتحفظ في تقدمك.">Five questions. Your score is saved to your progress.</p>
+          <div class="quiz" id="quiz"></div>
+        </div>
+
+        <aside class="sticky-side">
+          <div class="card card--tint" style="margin-bottom:14px">
+            <h4 style="margin-bottom:8px" data-en="Words in this piece" data-ar="كلمات في القطعة">Words in this piece</h4>
+            <div id="key-words" style="display:grid;gap:8px"></div>
+          </div>
+          <div class="card">
+            <h4 style="margin-bottom:8px" data-en="Reading tips" data-ar="نصايح للقراءة">Reading tips</h4>
+            <ul style="margin:0;padding-inline-start:18px;font-size:.86rem;color:var(--muted);line-height:1.8">
+              <li data-en="Play the audio once without stopping." data-ar="شغّل الصوت مرة كاملة من غير توقف.">Play the audio once without stopping.</li>
+              <li data-en="Then play again and tap any word you do not know." data-ar="شغّله تاني ودوس على أي كلمة مش عارفها.">Then play again and tap any word you do not know.</li>
+              <li data-en="Answer the questions without looking back first." data-ar="جاوب الأسئلة من غير ما ترجع للنص الأول.">Answer the questions without looking back first.</li>
+              <li data-en="The voice is your device's English voice, so the audio works offline and never breaks." data-ar="الصوت هو صوت الإنجليزي في جهازك، فالتسجيل بيشتغل أوفلاين ومش بيبوظ.">The voice is your device's English voice, so the audio works offline and never breaks.</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+<div id="site-footer" class="footer"></div>
+<script src="assets/js/core.js"></script>
+<script>
+MF.ready(function () {
+  MF.mountChrome("reading.html");
+  var id = new URLSearchParams(location.search).get("id");
+  var piece = null, sentences = [], player = null, sentEls = [];
+
+  MF.loadJSON("data/a1/vocabulary.json").then(function (v) { MF.setDict(v.words); });
+  MF.loadJSON("data/a1/reading.json").then(function (data) {
+    piece = data.pieces.find(function (p) { return p.id === id; }) || data.pieces[0];
+    document.title = piece.title + " — MOFLUENT";
+    document.getElementById("bc").textContent = piece.title;
+    document.getElementById("title").textContent = piece.title;
+    document.getElementById("meta").innerHTML =
+      '<span class="badge badge--sky">A1</span><span>' + piece.minutes + " " + MF.t("min read", "دقايق قراءة") +
+      "</span><span>" + piece.accent.replace("en-", "") + "</span><span>" + piece.paragraphs.join(" ").split(/\s+/).length + " " + MF.t("words", "كلمة") + "</span>";
+
+    /* build sentences + word spans */
+    piece.paragraphs.forEach(function (para) {
+      var ss = MF.splitSentences(para);
+      ss.forEach(function (s) { sentences.push(s); });
+    });
+
+    var idx = 0;
+    document.getElementById("text").innerHTML = piece.paragraphs.map(function (para) {
+      var ss = MF.splitSentences(para);
+      return '<p class="para">' + ss.map(function (s) {
+        var html = '<span class="sentence" data-i="' + idx + '">' + MF.markWords(s) + "</span>";
+        idx++;
+        return html;
+      }).join(" ") + "</p>";
+    }).join("");
+    sentEls = [].slice.call(document.querySelectorAll(".sentence"));
+
+    player = MF.Player({
+      sentences: sentences,
+      accent: piece.accent,
+      onIndex: function (i, total) {
+        sentEls.forEach(function (el) { el.classList.remove("is-active"); });
+        var el = sentEls[i];
+        if (el) {
+          el.classList.add("is-active");
+          var r = el.getBoundingClientRect();
+          if (r.top < 90 || r.bottom > window.innerHeight - 60) el.scrollIntoView({ behavior: "smooth", block: "center" });
+        }
+        document.getElementById("pos").textContent = (i + 1) + " / " + total;
+        document.getElementById("fill").style.width = ((i + 1) / total * 100) + "%";
+        document.getElementById("now-playing").textContent = (el ? el.textContent : "").slice(0, 70);
+      },
+      onState: function (playing) {
+        document.getElementById("play-icon").innerHTML = playing
+          ? '<path d="M7 5h4v14H7zM13 5h4v14h-4z"/>'
+          : '<path d="M8 5v14l11-7z"/>';
+      },
+      onEnd: function () {
+        MF.progress.minutes(piece.minutes);
+      }
+    });
+
+    player.seek(0); /* paint the first sentence before the user presses play */
+    document.getElementById("play").onclick = function () { player.toggle(); };
+    document.getElementById("restart").onclick = function () { player.stop(); };
+    document.getElementById("prev").onclick = function () { player.seek(player.index - 1); };
+    document.getElementById("next").onclick = function () { player.seek(player.index + 1); };
+    document.getElementById("speed").onchange = function (e) { player.setRate(parseFloat(e.target.value)); };
+    document.getElementById("track").onclick = function (e) {
+      var r = e.currentTarget.getBoundingClientRect();
+      var p = (e.clientX - r.left) / r.width;
+      player.seek(Math.floor(p * sentences.length));
+    };
+    sentEls.forEach(function (el) {
+      el.addEventListener("click", function (e) {
+        if (e.target.classList.contains("word")) return;
+        player.seek(+el.dataset.i);
+      });
+    });
+
+    /* modes */
+    var textEl = document.getElementById("text");
+    document.querySelectorAll("[data-mode]").forEach(function (b) {
+      b.onclick = function () {
+        document.querySelectorAll("[data-mode]").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+        var m = b.dataset.mode;
+        if (m === "slow") { player.setRate(0.7); document.getElementById("speed").value = "0.7"; textEl.classList.remove("mode-challenge"); document.getElementById("challenge-note").hidden = true; }
+        if (m === "normal") { player.setRate(1); document.getElementById("speed").value = "1"; textEl.classList.remove("mode-challenge"); document.getElementById("challenge-note").hidden = true; }
+        if (m === "challenge") { textEl.classList.add("mode-challenge"); document.getElementById("challenge-note").hidden = false; }
+      };
+    });
+    document.getElementById("show-text").onclick = function () {
+      textEl.classList.remove("mode-challenge");
+      this.hidden = true;
+    };
+    document.getElementById("read-aloud-para").onclick = function () {
+      var el = document.querySelector(".sentence.is-active") || sentEls[0];
+      player.seek(+el.dataset.i);
+      player.play();
+    };
+
+    /* click a word */
+    textEl.addEventListener("click", function (e) {
+      if (e.target.classList.contains("word")) MF.popup.show(e.target.textContent, e.target);
+    });
+
+    /* key words */
+    document.getElementById("key-words").innerHTML = (piece.words || []).map(function (w) {
+      var entry = MF.lookup(w);
+      if (!entry) return "";
+      return '<div style="display:flex;align-items:center;justify-content:space-between;gap:8px">' +
+        '<span style="font-weight:700;color:var(--navy-800)">' + MF.escape(entry.word) + "</span>" +
+        '<span style="font-family:var(--font-ar);direction:rtl;font-size:.85rem;color:var(--muted)">' + MF.escape(entry.ar) + "</span>" +
+        '<button class="mini-btn" data-say="' + MF.escape(entry.word) + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M16 9a4 4 0 010 6"/></svg></button>' +
+      "</div>";
+    }).join("");
+    document.getElementById("key-words").addEventListener("click", function (e) {
+      var b = e.target.closest("[data-say]");
+      if (b) MF.speech.say(b.dataset.say, { rate: 0.9 });
+    });
+
+    /* quiz */
+    MF.quiz(document.getElementById("quiz"), piece.questions, function (score, total) {
+      MF.store.patch(function (s) {
+        var prev = s.reading[piece.id];
+        if (!prev || score >= prev.score) s.reading[piece.id] = { done: true, score: score, total: total, at: new Date().toISOString() };
+      });
+      MF.progress.xp(score * 3);
+      MF.progress.activity("reading", piece.id, piece.title + " " + score + "/" + total);
+      piece.words.forEach(function (w) { if (MF.lookup(w)) MF.progress.word(w, score >= 3); });
+      MF.toast(MF.t("Saved to your progress. +", "اتحفظ في تقدمك. +") + (score * 3) + " XP");
+    });
+  }).catch(function (e) {
+    document.getElementById("text").innerHTML = '<div class="notice">' + MF.t("Could not load this piece.", "مش قادر أحمل القطعة.") + "</div>";
+  });
+});
+</script>
+</body>
+</html>
